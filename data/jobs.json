@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-28T19:06:21.660Z",
- "count": 268,
+ "updated": "2026-11-29T01:27:32.484Z",
+ "count": 254,
  "items": [
   {
    "title": "এনএসআইয়ের নিয়োগ বিজ্ঞপ্তি, ৭৪৬ জনের সরকারি চাকরির সুযোগ",
@@ -42,6 +42,19 @@
    "cat": "bank"
   },
   {
+   "title": "পদ্মা ব্যাংকের নিয়োগ বিজ্ঞপ্তি, ঢাকায় কাজের সুযোগ",
+   "org": "Jagonews24",
+   "loc": "বাংলাদেশ",
+   "type": "bd",
+   "src": "নিয়োগ সংবাদ",
+   "date": "2026-11-28",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBiTU80clBuT3U2UWtKQnVPUFhOM24wZk1PeWdNNVB1SGtocElaYVFCMVhVX2cyeHZsTXdtMlRDd19qNVVFcnJUcTB3SWVJUV94ZUJwS2RhaWZPR2x5c0E?oc=5",
+   "tags": [
+    "সংবাদ"
+   ],
+   "cat": "bank"
+  },
+  {
    "title": "যমুনা গ্রুপে নিয়োগ, যারা আবেদন করতে পারবেন",
    "org": "Jugantor",
    "loc": "বাংলাদেশ",
@@ -68,26 +81,13 @@
    "cat": "bank"
   },
   {
-   "title": "পদ্মা ব্যাংকের নিয়োগ বিজ্ঞপ্তি, ঢাকায় কাজের সুযোগ",
-   "org": "Jagonews24",
+   "title": "ওয়ান ব্যাংকে অফিসার নিয়োগ",
+   "org": "সকালের সময়",
    "loc": "বাংলাদেশ",
    "type": "bd",
    "src": "নিয়োগ সংবাদ",
    "date": "2026-11-28",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBiTU80clBuT3U2UWtKQnVPUFhOM24wZk1PeWdNNVB1SGtocElaYVFCMVhVX2cyeHZsTXdtMlRDd19qNVVFcnJUcTB3SWVJUV94ZUJwS2RhaWZPR2x5c0E?oc=5",
-   "tags": [
-    "সংবাদ"
-   ],
-   "cat": "bank"
-  },
-  {
-   "title": "এসবিএসি ব্যাংকে নিয়োগ, স্নাতক পাসেই আবেদন",
-   "org": "Jagonews24",
-   "loc": "বাংলাদেশ",
-   "type": "bd",
-   "src": "নিয়োগ সংবাদ",
-   "date": "2026-11-28",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5FRVA2OU9RSGRmcDVDUF9qbERmTVNUcTZnZENuRG1qOXgtMGZvbXlyTXpFa3ZhVWRockVVamxVOFFGeXhfYVFmSEtvZG93WXNpRkM3a19qZUN2ekZFSHc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE40Z01neEp0U094MDFHRDhRdXluaGttU0psVXpPVEJ6aXE3c0x0c0JqY0dmUTZmbkswb3dQSVg0cHJtaUQyLXROZzcyTUI3eXZkZDFweG04NU0?oc=5",
    "tags": [
     "সংবাদ"
    ],
@@ -101,6 +101,32 @@
    "src": "নিয়োগ সংবাদ",
    "date": "2026-11-28",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5yaWxZZ21wTnlHQnhKdmFWN0hkOGNnWk15aW1KYXhGdGZHQWJOemY4RXJ1aHJkUnFOUW45ZHFFeEFKdUlPeVhJUHl3U0RvUldCVHfSAVdBVV95cUxNOVYwd0d5UGhRRXNYaTRubU5Qak1nbjYzT3FKZkt4c2hGeklxZ3pzcFlrUHBHeXk3ajRWS1VsNzhwWmo0T2hwZ1BjV2xka3FZU1ZOXzRmTlk?oc=5",
+   "tags": [
+    "সংবাদ"
+   ],
+   "cat": "other"
+  },
+  {
+   "title": "স্নাতক পাসেই কেয়ার বাংলাদেশে চাকরি",
+   "org": "Dhaka Mail",
+   "loc": "বাংলাদেশ",
+   "type": "bd",
+   "src": "নিয়োগ সংবাদ",
+   "date": "2026-11-28",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE54RmUyc2YybDdCazRjSFZDTWZrNGcyQmc5d0VvbHh5MGdEdUJRYnc5N3BJa1ZRdkZkVnprWGcxdFJIMWM4eDktZXFFLWpDWURCbFHSAVdBVV95cUxQd1hEZ09mb0hxMlpjd1puTGJ6X3pqTlJtMXA5cVRjNmE0eklTRDl3ZmYxTE0xOHJLLWZlNzBMMV9BVEhTUDRwbnVEZUttcXdtX3pJTVpVYWM?oc=5",
+   "tags": [
+    "সংবাদ"
+   ],
+   "cat": "other"
+  },
+  {
+   "title": "চাকরি দেবে আড়ং, পাবেন বিমা, প্রভিডেন্ট ফান্ড ও গ্র্যাচুইটি",
+   "org": "Dhaka Mail",
+   "loc": "বাংলাদেশ",
+   "type": "bd",
+   "src": "নিয়োগ সংবাদ",
+   "date": "2026-11-28",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBmUENPWkh1bnZQSVBZQVlIZzFnaXR5U3JIZGNfZ0tCYlZtWEN6LXZUTjhYSWJoVXlhMnRiS0JDVVkya2o2cFBpOTRoWVBpTXBCaXfSAVdBVV95cUxOZzFaYzhjZ29IdmVCVEsxX25LaGVhWm5jc0dMU2wzbExWWVUyVDNYZnJqYVh1eWI4YU9EOHBMM1JYdGtPUUxjR1hjeEVoQkl4NS00WlMyM1E?oc=5",
    "tags": [
     "সংবাদ"
    ],
@@ -140,6 +166,19 @@
    "src": "নিয়োগ সংবাদ",
    "date": "2026-11-28",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8yczlydXNSRkxhWUVESUpUNTdSWlY1dzdTN0xTUjRRbk4zajl1YUlmZ1g1eTIzVXlsdEZsWlVqdWNUTE05ajY3cmM4VlBBMThyblJZQVI5QmFxVGhEMXQwTktCNA?oc=5",
+   "tags": [
+    "সংবাদ"
+   ],
+   "cat": "other"
+  },
+  {
+   "title": "প্রধানমন্ত্রীর কার্যালয়ে ৭৪৬ পদে বড় নিয়োগ",
+   "org": "কালের কণ্ঠ",
+   "loc": "বাংলাদেশ",
+   "type": "bd",
+   "src": "নিয়োগ সংবাদ",
+   "date": "2026-11-28",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9WLUM2OVo1TDZoNTNaWjJmcnkwSnc1eDFZNDdFNEdCRjIwZkN2NWZaOUh3aS1ma2ZfNEdBUE1NMi1CeUdXNTBYaTRlM0dyX3pJREQ2Sy1od0VaNDU3TERPVEVtMk11RzNpb0E?oc=5",
    "tags": [
     "সংবাদ"
    ],
@@ -198,45 +237,6 @@
    "cat": "bank"
   },
   {
-   "title": "২০২৭ সালে চাঙা হবে চাকরির বাজার, সুযোগ পেলেই চাকরি ছাড়বেন ২১ শতাংশ কর্মী",
-   "org": "বাংলার আলো নিউজ",
-   "loc": "বাংলাদেশ",
-   "type": "bd",
-   "src": "নিয়োগ সংবাদ",
-   "date": "2026-11-27",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9GUHh3OGlwRnRfOWFuelpNY3I4dzI5eWxkekUwOURXYkF2dy14N0FuS0o4UmdrT2FJNWtmeG5kWVlZVm5Uc0U2eVpGRDNDa3N5VXBIeQ?oc=5",
-   "tags": [
-    "সংবাদ"
-   ],
-   "cat": "other"
-  },
-  {
-   "title": "চাকরির সুযোগ দিচ্ছে সিঙ্গার, কর্মস্থল ঢাকা",
-   "org": "Jagonews24",
-   "loc": "বাংলাদেশ",
-   "type": "bd",
-   "src": "নিয়োগ সংবাদ",
-   "date": "2026-11-27",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1XZFF1cHlfYUdXdUltU1JKMmI1WWNEeXc0ZTZEWERzb2FJMXRYX3RBMFhwTGNfUEVNb21IQ1NDVldIMkd0WW5saENLYWVJMXFMZXhIam1CMXRsTDhLOFE?oc=5",
-   "tags": [
-    "সংবাদ"
-   ],
-   "cat": "other"
-  },
-  {
-   "title": "অমর একুশে বইমেলায় পার্ট টাইম চাকরি দেবে ঐতিহ্য প্রকাশনী",
-   "org": "Dhaka Mail",
-   "loc": "বাংলাদেশ",
-   "type": "bd",
-   "src": "নিয়োগ সংবাদ",
-   "date": "2026-11-27",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqYUJIOVU0SUZLaXpncXRnZWE0a0daWWVQQ0Z0X0syRENDSnBXZlBvNm9hbHRyd0tvVDJRTlRyTE5LcE1xQ2JGRUZhSkM3cF9jNGfSAVdBVV95cUxOakxmX05HeHhtLUVaOW8zb2szMV9lTHEyLUVpTEYzQXBVTndlNnB4ZW83aVRiektnWVhYTm1zWE1Fa1NyVDVWXzZmWEpmVlBKckxFUHdQb0U?oc=5",
-   "tags": [
-    "সংবাদ"
-   ],
-   "cat": "other"
-  },
-  {
    "title": "সপ্তাহের সেরা চাকরি: ২৭ নভেম্বর ২০২৬",
    "org": "Jagonews24",
    "loc": "বাংলাদেশ",
@@ -261,19 +261,6 @@
     "সংবাদ"
    ],
    "cat": "other"
-  },
-  {
-   "title": "সেনাবাহিনীর নিয়োগ বিজ্ঞপ্তি প্রকাশ, আবেদন করবেন যেভাবে",
-   "org": "Ekushey TV",
-   "loc": "বাংলাদেশ",
-   "type": "bd",
-   "src": "নিয়োগ সংবাদ",
-   "date": "2026-11-26",
-   "url": "https://news.google.com/rss/articles/CBMinwVBVV95cUxNWm5Gei00b2xTNVNUS25yakp5VjEwS0tnQVBYUTVJOFFDVjM4LVNKQTBkeklSTVRaeXVJME43eUI3MFFTbHBuUGhJVG9WbG9ibk13Si1Bei1JWlp2SGVYSHR3WnNaZEN0RHlwWkpQeldkTHFmYldpYjFZeDRmWjMyR3lob1RoZURmVDgxcGFpV1Z2WEkxV1dZd2o3WWlMdzI1a2FNSlFsejc4eVM1Vl9mQl9QdElNSURMN2lXc1h6ZVlKTW5zTzNNUmVuRjZtOXRjZmFPNlhVcGo4Z2hGejhYYWkxMlUzRjZwcUZ1RWx3X05hN0kwdE9ldzNhcHpINF9pdEI0eHlpUERleW9nTDk1Zzl4U0gyaUFpNHJNMndRMlREbWtrWUFfRUtaQUxXN04talRjR1BYczFaWGQ1ODh3U2FJdGZXSDZYQjQ0NFFfOWo5eFNwVy0tQ2ZGRWE4aUdCRE5rX0xhUlhJWHZIajFhVjdfMXo4WGJ3cjhvek1kMjF0enVzcjRkY2pQYXh2WW5LVm0zd3JEbTVWeUZsR1pOZmx5eHRSU2c5NE02THhzX2ZMUlU2MUt5V1pfSGtnNTcwT1YyV1EyaGk0SzBpaThjSXR5NE5JcGxfTVVSS2lqTW9wYTNSSGZOMVVzUmFkSnNDQjRkVlBidHpBZF9yNDBHOXRqdDZYeXNFbmM3R01WdzhPSVJzVm5OSnBFQ0JWcThBbWxWY3lQZlVnUDlmRGtLYTdBN2F4Q1UwT0o0TnpTaFJyMGdVRWZwZG5aSHRkVDIxOEdoREROaDA4b0VfWmxEOE9Gb2VwZ2NYOFZoOHRWcFhiU092T19xcEJ0WkZrZkN2VkRtOHMzSFA0V1NRbXRaTWNWQk1NTDllMjBMQWc1Yw?oc=5",
-   "tags": [
-    "সংবাদ"
-   ],
-   "cat": "govt"
   },
   {
    "title": "৪৮তম বিসিএস: নাহিদুর রহমানকে নিয়োগ দিয়ে প্রজ্ঞাপন",
@@ -315,13 +302,13 @@
    "cat": "bank"
   },
   {
-   "title": "কেয়ার বাংলাদেশে জনবল নিয়োগ, থাকতে হবে স্নাতক পাস",
-   "org": "Jagonews24",
+   "title": "সূর্যের হাসি ক্লিনিকে চাকরি, কর্মস্থল ভৈরব",
+   "org": "Dhaka Mail",
    "loc": "বাংলাদেশ",
    "type": "bd",
    "src": "নিয়োগ সংবাদ",
    "date": "2026-11-26",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBzOUxlNUpScUZsOG44RGNYRWcxdnZNR0ViN1Y0ZmNuODVzZFA5Zl9DbjRzeEhfX3dHRm8xbC0zeXJPOGlNOEF0YkhpTjBYV0Y4U2c1V1ZyTmJEMGk0S3c?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1KVHpnSk1YLWg2M0xjRF9aSXVNSElPV0ZuVEl5a3pyUXptV1A0bmFuNUx6aEhkOENBNWNQVXN0Zk5fZFZSejRRV1FhTHVjN1Z4U2fSAVdBVV95cUxNMW9KdnZUQ1BJZFZjM29rMHhaM0FIYkJSaGNFNjNOTEFSbGNQRXJlQ0U0aUVCeW9RVFZyY3k3ZWh3TWlfVlRUdzlaY1ZCYlBqai1yR0dGZ0U?oc=5",
    "tags": [
     "সংবাদ"
    ],
@@ -341,30 +328,17 @@
    "cat": "edu"
   },
   {
-   "title": "আনোয়ার গ্রুপে চাকরি, ফ্রেশার প্রার্থীদের আবেদন",
-   "org": "Ekushey Sangbad",
+   "title": "ঢাকা বিশ্ববিদ্যালয়ে লেকচারার নিয়োগ",
+   "org": "বাংলা টেলিগ্রাফ",
    "loc": "বাংলাদেশ",
    "type": "bd",
    "src": "নিয়োগ সংবাদ",
    "date": "2026-11-26",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA3WlJBZTVSM29oRmQ5cHNXa29MY3ZBQUtJbFctZm52NTF6cjM3NUVFNzAxZ2VqSW9VZF9qTk5LcnJEMl9sWFdnYTQ4WGhTMG8yZjh3dU1oM2d2Qm11eHREVg?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1WdmR2dEFac0NVOU0zYmxiaC1VcUV4TmhwWmpPR0p4SVVQeWpRY3VLSExnME9QMUQ1NFBtbHdEZUd6UHpCY0hvZTBIcWU2cVhrOVZHOVNObW0xdw?oc=5",
    "tags": [
     "সংবাদ"
    ],
-   "cat": "other"
-  },
-  {
-   "title": "প্রাণ গ্রুপের নিয়োগ বিজ্ঞপ্তি, ফ্রেশার প্রার্থীদের আবেদন",
-   "org": "Jagonews24",
-   "loc": "বাংলাদেশ",
-   "type": "bd",
-   "src": "নিয়োগ সংবাদ",
-   "date": "2026-11-26",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1KX0c3cG5GTnJKZTlrSW9IeG83V1pRa3BzSm5pMzgwYkxoN2loREYzT25CWmJOU05neF9DaHNXV1lwTjZwOUxWR3lmbUhsWTdKOUVYZDF6T2NFNTZDSVE?oc=5",
-   "tags": [
-    "সংবাদ"
-   ],
-   "cat": "other"
+   "cat": "edu"
   },
   {
    "title": "এসএসসি পাসেই ৮৭৯ জনকে নিয়োগ দেবে পানি উন্নয়ন বোর্ড",
@@ -378,6 +352,19 @@
     "সংবাদ"
    ],
    "cat": "govt"
+  },
+  {
+   "title": "প্রাণ গ্রুপের নিয়োগ বিজ্ঞপ্তি, ফ্রেশার প্রার্থীদের আবেদন",
+   "org": "Jagonews24",
+   "loc": "বাংলাদেশ",
+   "type": "bd",
+   "src": "নিয়োগ সংবাদ",
+   "date": "2026-11-26",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1KX0c3cG5GTnJKZTlrSW9IeG83V1pRa3BzSm5pMzgwYkxoN2loREYzT25CWmJOU05neF9DaHNXV1lwTjZwOUxWR3lmbUhsWTdKOUVYZDF6T2NFNTZDSVE?oc=5",
+   "tags": [
+    "সংবাদ"
+   ],
+   "cat": "other"
   },
   {
    "title": "বিভাগীয় কমিশনারের কার্যালয়ের নিয়োগ বিজ্ঞপ্তি, কর্মস্থল বরিশাল",
@@ -432,19 +419,6 @@
    "cat": "govt"
   },
   {
-   "title": "২৫ হাজার বেতনে ইজি ফ্যাশনে বড় নিয়োগ, এইচএইসসি পাশেই আবেদন",
-   "org": "Jugantor",
-   "loc": "বাংলাদেশ",
-   "type": "bd",
-   "src": "নিয়োগ সংবাদ",
-   "date": "2026-11-25",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9MdzhIS184TFNiZjFPMEdkZlAyeS12NDNmSUYyLTBISlR1TF8ybklvVW9oOC1RTElTbG8wWGRVZ3E0UG5jQVdLYWtkS3E4bWZBOFl3?oc=5",
-   "tags": [
-    "সংবাদ"
-   ],
-   "cat": "other"
-  },
-  {
    "title": "ন্যাশনাল ব্যাংকে নিয়োগ বিজ্ঞপ্তি, আবেদন অনলাইনে",
    "org": "Ajker Patrika",
    "loc": "বাংলাদেশ",
@@ -495,32 +469,6 @@
     "সংবাদ"
    ],
    "cat": "ngo"
-  },
-  {
-   "title": "ব্র্যাক এনজিওতে চাকরি: একাধিক সুবিধা ও যোগ্যতার বিস্তারিত",
-   "org": "Talash BD",
-   "loc": "বাংলাদেশ",
-   "type": "bd",
-   "src": "নিয়োগ সংবাদ",
-   "date": "2026-11-25",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1yX0FGUVFkXzZtdmVjRW03YTZhQXo1VWNoWHJYWmhRTUR3b0J6TGEwdFNJS3FzNXRPYVZVY2VNRXhYRHRLdUtXNDZfY1RxVnNiQTB3RA?oc=5",
-   "tags": [
-    "সংবাদ"
-   ],
-   "cat": "ngo"
-  },
-  {
-   "title": "ওয়ালটনে নিয়োগ বিজ্ঞপ্তি, আবেদন করতে পারবেন যারা",
-   "org": "RTV News",
-   "loc": "বাংলাদেশ",
-   "type": "bd",
-   "src": "নিয়োগ সংবাদ",
-   "date": "2026-11-25",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBuT2I1VFM2YThCR2tUMkUwaU1jZWdtQVA0Ny1fUVZHWGhJMGY4d243Y3lncm8wOUkxbnlYZTJSLURNM19OQ01xRQ?oc=5",
-   "tags": [
-    "সংবাদ"
-   ],
-   "cat": "other"
   },
   {
    "title": "এইচএসসি পাসে ৩০০ জনকে নিয়োগ দেবে ইজি ফ্যাশন",
@@ -588,19 +536,6 @@
    "cat": "other"
   },
   {
-   "title": "ঢাবিতে চার প্রভাষক নিয়োগ, আবেদন করবেন যেভাবে",
-   "org": "Jugantor",
-   "loc": "বাংলাদেশ",
-   "type": "bd",
-   "src": "নিয়োগ সংবাদ",
-   "date": "2026-11-25",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9xYUxFWlVUaldodTdVeUROd3JJbXBvZmFWQWlTSGc4YUs1bUxHX295SmtfeDZMb3lhTVJiOGFzaElaV0RaNGl4NVJ6c3dkLVBkQjhr?oc=5",
-   "tags": [
-    "সংবাদ"
-   ],
-   "cat": "edu"
-  },
-  {
    "title": "আনোয়ার গ্রুপে জনবল নিয়োগ, ফ্রেশার প্রার্থীদের আবেদন",
    "org": "Jagonews24",
    "loc": "বাংলাদেশ",
@@ -666,6 +601,19 @@
    "cat": "govt"
   },
   {
+   "title": "হাজী ইয়াসিন বানু হাই স্কুলে শিক্ষক নিয়োগ বিজ্ঞপ্তি",
+   "org": "Dainik Shiksha",
+   "loc": "বাংলাদেশ",
+   "type": "bd",
+   "src": "নিয়োগ সংবাদ",
+   "date": "2026-11-24",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNS0lZYVUxcHgtTG5mVnVNODcxRm40c0VDSFZNVnFrQ1RrUnZrOWZzLXdEallDcEN1T3B1b0cwNnBiRFVLOGpVVUJ0aXJiY2o1aEhZWEYwZnptTjJrLUxrVjFvQXJDcVVndy0xN2k4M1pabmhMbmE2dEEwZ1ZaU2lGUDI3QWdhdTc2Nmx0QU0zZThXcUNYZW1QRzhpNXFMeDZQbUZGdg?oc=5",
+   "tags": [
+    "সংবাদ"
+   ],
+   "cat": "edu"
+  },
+  {
    "title": "ব্র্যাক ব্যাংকে নিয়োগ, থাকছে না বয়সসীমা",
    "org": "Jugantor",
    "loc": "বাংলাদেশ",
@@ -718,19 +666,6 @@
    "cat": "ngo"
   },
   {
-   "title": "জোনাল ম্যানেজার পদে ব্র্যাকে চাকরি, থাকছে যেসব সুবিধা",
-   "org": "Jugantor",
-   "loc": "বাংলাদেশ",
-   "type": "bd",
-   "src": "নিয়োগ সংবাদ",
-   "date": "2026-11-24",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBfbXljM0F0dXg5eGxQVXNqZ1NWUnJrU2djaEo3VERWY1d0MnR1YXJDektmVUROLWhqSUtjUlZac1hCZkhwdTNKRnFYMFpfMWdPb1hR?oc=5",
-   "tags": [
-    "সংবাদ"
-   ],
-   "cat": "ngo"
-  },
-  {
    "title": "নিয়োগ দেবে ব্র্যাক এনজিও, আবেদন শেষ ৩ ডিসেম্বর",
    "org": "dhakapost.com",
    "loc": "বাংলাদেশ",
@@ -742,32 +677,6 @@
     "সংবাদ"
    ],
    "cat": "ngo"
-  },
-  {
-   "title": "বেগম রোকেয়া বিশ্ববিদ্যালয়ে কর্মকর্তা-কর্মচারী পদে চাকরির সুযোগ",
-   "org": "Newszonebd",
-   "loc": "বাংলাদেশ",
-   "type": "bd",
-   "src": "নিয়োগ সংবাদ",
-   "date": "2026-11-24",
-   "url": "https://news.google.com/rss/articles/CBMi7gVBVV95cUxOaGNzTGdzNjlhX292bVZVM1FfRUswQ3pTby1kVklNbWFIWkVxN0FrM012TTFURUFPYkxwRlQ2dXEzOHhEQ2xPOC1MMk9sMnctZWRBU0lTNnZZZlppOHlRT0FoY1B2R2NjQzlJdEd0Q1lFa2FZZDBKMFNuTVRxeG5jODhJX204QkVKRE5acjdES1c4RDAyWS16bkJUQjdfNkUzcktlNkJkMmdiLUgtNzM5bVJrdE9lR2ZHZGxVUzNRUFpZNzFuUDk1QkJiQkR5VjJKQWtZd3NvbUJPSEZ1Zl9mdXFvOHFkTU1ITmdhSEJ6b09vejhBVXlaY0JNVEU5ZUE0Y196X05waVBibldGX3NsenBfTFhlcmtaZ3FvUjd2QlJyMmU5X3FmUV84MHFYU3ZweXc1d0IwVUVSblJaWVVHNmxQVG02bmltOEVTUmYxQmVUVUc1TTYxNkhJbFhVeE03M084aTlkaFFEUFVIa0JKNS1ueG1jdVFlSmdhSU9tejJUVEQ3UVFISEQ2ejBCZndxZTRZVzVaaDhIeFpwOVVzRTZuYWlOd2NGWFpZS2QzcGgwWWU3REpxVkFITWlUSVJvcXM3ZDB2dzlYbEctdTNLYlFtTkczclN1RkRhclFTTHNwQ1puZUNYeEZOTjRtZE8weEEzS2syTS1vbXF0UjRFLW83ZVdaeWdqSEpteTNlTGl5MmNJRmNMclhFQmkyOVM2OXY5TDlnVTBYcEs1OU5pN01fT0RxTEFEaVNkeUsxVWVwZVJHbWZVSVd4eXR4bkRfTjUtZ0JHdFlNeEFJYzB2VDRSbnhNbE1yWndDRFg1NGo5SlVmM256RTRyR2E5SHBiNWhPamY4U21jbmptVkpnTlp2U3F2cUxiY1oySTZFZl9oakpxN3dCWmtoY0ZycDZkVDM4anRWQnotT1BqcElmNGJEMjlSengyUzE1bGwzMUV0RmJteVc0MDRnd3hLd3dKMlNoMDBFNjRIVFROaUHSAe4FQVVfeXFMTmhjc0xnczY5YV9vdm1WVTNRX0VLMEN6U28tZFZJTW1hSFpFcTdBazNNdk0xVEVBT2JMcEZUNnVxMzh4RENsTzgtTDJPbDJ3LWVkQVNJUzZ2WWZaaTh5UU9BaGNQdkdjY0M5SXRHdENZRWthWWQwSjBTbk1UcXhuYzg4SV9tOEJFSkROWnI3REtXOEQwMlktem5CVEI3XzZFM3JLZTZCZDJnYi1ILTczOW1Sa3RPZUdmR2RsVVMzUVBaWTcxblA5NUJCYkJEeVYySkFrWXdzb21CT0hGdWZfZnVxbzhxZE1NSE5nYUhCem9Pb3o4QVV5WmNCTVRFOWVBNGNfel9OcGlQYm5XRl9zbHpwX0xYZXJrWmdxb1I3dkJScjJlOV9xZlFfODBxWFN2cHl3NXdCMFVFUm5SWllVRzZsUFRtNm5pbThFU1JmMUJlVFVHNU02MTZISWxYVXhNNzNPOGk5ZGhRRFBVSGtCSjUtbnhtY3VRZUpnYUlPbXoyVFREN1FRSEhENnowQmZ3cWU0WVc1Wmg4SHhacDlVc0U2bmFpTndjRlhaWUtkM3BoMFllN0RKcVZBSE1pVElSb3FzN2Qwdnc5WGxHLXUzS2JRbU5HM3JTdUZEYXJRU0xzcENabmVDWHhGTk40bWRPMHhBM0trMk0tb21xdFI0RS1vN2VXWnlnakhKbXkzZUxpeTJjSUZjTHJYRUJpMjlTNjl2OUw5Z1UwWHBLNTlOaTdNX09EcUxBRGlTZHlLMVVlcGVSR21mVUlXeHl0eG5EX041LWdCR3RZTXhBSWMwdlQ0Um54TWxNclp3Q0RYNTRqOUpVZjNuekU0ckdhOUhwYjVoT2pmOFNtY25qbVZKZ05adlNxdnFMYmNaMkk2RWZfaGpKcTd3QlpraGNGcnA2ZFQzOGp0VkJ6LU9QanBJZjRiRDI5Unp4MlMxNWxsMzFFdEZibXlXNDA0Z3d4S3d3SjJTaDAwRTY0SFRUTmlB?oc=5",
-   "tags": [
-    "সংবাদ"
-   ],
-   "cat": "other"
-  },
-  {
-   "title": "২০২৭ সালে চাঙা হবে চাকরির বাজার, তবে সুযোগ পেলেই চাকরি ছাড়বেন ২১%",
-   "org": "প্রথম আলো",
-   "loc": "বাংলাদেশ",
-   "type": "bd",
-   "src": "নিয়োগ সংবাদ",
-   "date": "2026-11-24",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5aXzBpTm5Kd1hhMlgxYjRGQXpuc0pEbGhLaGxGUEMwT2E1ZWk5RWYza2ppbmVSRFI1alYyUjFoSk9ubGcwT2JxSVRnSjA0eXpYeWFPMkpia1JDLUlVQ0hySGpyWGkzMUXSAXRBVV95cUxQNGtWX09Cb1Roa21iZWs4NW5NU3lvdW1DNk9aM0dkbjMyZW1tbk9MV3lWTW1JUG5uMW9sbWpkUW9STjFzc1B2LVZHQmZHYm01Qjc2UGd2a2lMWWRkUWdNa3VRMFpLZWhtQVBGZzNaM1VvOS1pMA?oc=5",
-   "tags": [
-    "সংবাদ"
-   ],
-   "cat": "other"
   },
   {
    "title": "কৃষি তথ্য সার্ভিসে সরকারি চাকরি, আবেদন ৩ ডিসেম্বর পর্যন্ত",
@@ -809,13 +718,13 @@
    "cat": "other"
   },
   {
-   "title": "আল-আরাফাহ ইসলামী ব্যাংকে নিয়োগ বিজ্ঞপ্তি",
-   "org": "lastnewsbd",
+   "title": "মিউচুয়াল ট্রাস্ট ব্যাংকের নিয়োগ বিজ্ঞপ্তি, কর্মস্থল ঢাকা",
+   "org": "Jagonews24",
    "loc": "বাংলাদেশ",
    "type": "bd",
    "src": "নিয়োগ সংবাদ",
    "date": "2026-11-23",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE14WDNtMUNCLVVIdFVLeDYyTWJZYnE0TnBZTnlrMGhmRG1sOXZYRVhlTnA4ZC1wbXBwYlpPYmMwT0VWeGt1SU5CUzJMb09CTTdxVUdXSzQ4RF9FdWN1?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9MTmdybGR5dG9WYlNlQml2YmlVcjRqUXZYVFgtV2JsMnFhVFRUYUJoM2VhSXpxWUJLa0lsQlI4bzdLZ3g0WkRaQnU2Z0VfQ3lXN1h1VHhCekZGanFXV0E?oc=5",
    "tags": [
     "সংবাদ"
    ],
@@ -829,19 +738,6 @@
    "src": "নিয়োগ সংবাদ",
    "date": "2026-11-23",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1BY3U1emxxUzJ1dDBQb2drMzdnWjh0RE9qY2FMTUN1UFpwQ256MmxGQjZaUjZiQmxyOUt4Z082UlYzdVFkNWRESU5DbjlQNHhwc2NMZHRRYWtiZXJFN0E?oc=5",
-   "tags": [
-    "সংবাদ"
-   ],
-   "cat": "bank"
-  },
-  {
-   "title": "মিউচুয়াল ট্রাস্ট ব্যাংকের নিয়োগ বিজ্ঞপ্তি, কর্মস্থল ঢাকা",
-   "org": "Jagonews24",
-   "loc": "বাংলাদেশ",
-   "type": "bd",
-   "src": "নিয়োগ সংবাদ",
-   "date": "2026-11-23",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9MTmdybGR5dG9WYlNlQml2YmlVcjRqUXZYVFgtV2JsMnFhVFRUYUJoM2VhSXpxWUJLa0lsQlI4bzdLZ3g0WkRaQnU2Z0VfQ3lXN1h1VHhCekZGanFXV0E?oc=5",
    "tags": [
     "সংবাদ"
    ],
@@ -874,6 +770,19 @@
    "cat": "edu"
   },
   {
+   "title": "বেগম রোকেয়া বিশ্ববিদ্যালয়ে কর্মকর্তা-কর্মচারী পদে চাকরির সুযোগ",
+   "org": "Jagonews24",
+   "loc": "বাংলাদেশ",
+   "type": "bd",
+   "src": "নিয়োগ সংবাদ",
+   "date": "2026-11-23",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5CSkw5SUN1VF9naFlxOGVCcFhYWjc1aHIwRGVWbkVxbXlRb3Zjbk5aeGZyTWNyTTNJRmNZRlFlN19JcFlRTGpXdGE5c2Q1Znc4cmdvSHpobEltZGRRYlE?oc=5",
+   "tags": [
+    "সংবাদ"
+   ],
+   "cat": "edu"
+  },
+  {
    "title": "বুয়েটের নিয়োগ বিজ্ঞপ্তি, আবেদন অনলাইনে",
    "org": "Jagonews24",
    "loc": "বাংলাদেশ",
@@ -900,6 +809,19 @@
    "cat": "govt"
   },
   {
+   "title": "শিক্ষকদের চাকরি স্থায়ীকরণের উদ্যোগ, তথ্য আহ্বান",
+   "org": "Dainik Shiksha",
+   "loc": "বাংলাদেশ",
+   "type": "bd",
+   "src": "নিয়োগ সংবাদ",
+   "date": "2026-11-22",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdkl2b05oM0pNWmhfZmxncGlqNHZGRnhLZVZYYzZZVDEtOG02R1lzX2s0eEZHbG02M2lxRE9zWUI1SmEta0EwVmlSZVBGcXVseTVnWU4tZVZSMk84VE5uVjVKRWJ4ZGFKVVhQRUdCcmExZTZxUTdDd0Y4cEZDWVVEYkt2Nk1MSVFLNFhkbDVLUWNlSzVWOUdlOUt3ajJfMjBmM2xWckdOSndVZ2ctTjZWeA?oc=5",
+   "tags": [
+    "সংবাদ"
+   ],
+   "cat": "edu"
+  },
+  {
    "title": "পার্বতীপুর মহিলা ডিগ্রি কলেজে নিয়োগ বিজ্ঞপ্তি",
    "org": "Dainik Shiksha",
    "loc": "বাংলাদেশ",
@@ -913,17 +835,30 @@
    "cat": "edu"
   },
   {
-   "title": "শিক্ষকদের চাকরি স্থায়ীকরণের উদ্যোগ, তথ্য আহ্বান",
-   "org": "Dainik Shiksha",
+   "title": "মধুমতি ব্যাংকের নিয়োগ বিজ্ঞপ্তি, ঢাকায় চাকরির সুযোগ",
+   "org": "Jagonews24",
    "loc": "বাংলাদেশ",
    "type": "bd",
    "src": "নিয়োগ সংবাদ",
    "date": "2026-11-22",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdkl2b05oM0pNWmhfZmxncGlqNHZGRnhLZVZYYzZZVDEtOG02R1lzX2s0eEZHbG02M2lxRE9zWUI1SmEta0EwVmlSZVBGcXVseTVnWU4tZVZSMk84VE5uVjVKRWJ4ZGFKVVhQRUdCcmExZTZxUTdDd0Y4cEZDWVVEYkt2Nk1MSVFLNFhkbDVLUWNlSzVWOUdlOUt3ajJfMjBmM2xWckdOSndVZ2ctTjZWeA?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1iRlliSXdjaUNNVnNrTHh5ZHFUTy0tUzlraDI1SV92bmpHY01xOVd0bWVEVXNiX2NKZFBhZ3haWktaMWlBUFpodHRwWmRGTU1KY2ZyRWsyQVAtMFh0T0E?oc=5",
    "tags": [
     "সংবাদ"
    ],
-   "cat": "edu"
+   "cat": "bank"
+  },
+  {
+   "title": "আল-আরাফাহ ইসলামী ব্যাংকে চাকরির সুযোগ",
+   "org": "Shomoyer Alo",
+   "loc": "বাংলাদেশ",
+   "type": "bd",
+   "src": "নিয়োগ সংবাদ",
+   "date": "2026-11-22",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBBUEFrZVQzZ3N6YURMVVNmV3E1bW92NzNuZWJ0bm9uSWl5Mzc1TGh0RGxtRDVkMnpEQUQ1Z3NCRGhNYnpwcHQ4YmNhUXphZS03?oc=5",
+   "tags": [
+    "সংবাদ"
+   ],
+   "cat": "bank"
   },
   {
    "title": "মাঠ পর্যায়ে ব্র্যাক এনজিওতে চাকরি, আবেদন শেষ ২৮ নভেম্বর",
@@ -939,17 +874,17 @@
    "cat": "ngo"
   },
   {
-   "title": "প্ল্যান ইন্টারন্যাশনালে নিয়োগ, বেতন ৩ লাখ ৮৬ হাজার",
-   "org": "Jagonews24",
+   "title": "রংপুর বর্ডার গার্ড পাবলিক স্কুল এন্ড কলেজে নিয়ােগ বিজ্ঞপ্তি",
+   "org": "Dainik Shiksha",
    "loc": "বাংলাদেশ",
    "type": "bd",
    "src": "নিয়োগ সংবাদ",
    "date": "2026-11-22",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBEZUZEMGtVekVJb1BWWkxBTEhJRnpXR1k0ZXVFbzAwSHBWRlRNNVpwVXYzWjJWbGxKWkNjcEh5M2dNeUpBSkJXMXJabkZOaG1Fd2U0Mmp3NnYzVlp6Rnc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbmM1dW1xTmZNcDVHRm1CM1hISDNYblpFV1lMOEd6aHc1MmhtUHB1dmZtYW5kUFZkN1dZTDE1R3M4LTcyNmlmOGYyeDhSSUVmV3BwUy1Dd3oyVU5zTmFzNDFEellBLTZMRTNwUkhUSU11T0FUZXFBS3lwZHVwRUxxdTBCcXlPU1VLOFVFVkx0R1NFeEtISWdyT3Q5VFJEV0dmemo5aW5fYk42R0JHcUtMRlh5Rkc?oc=5",
    "tags": [
     "সংবাদ"
    ],
-   "cat": "other"
+   "cat": "edu"
   },
   {
    "title": "বিষ্ণুরামপুর দারুস সুন্নাহ নূরানিয়া হাফিজিয়া ইবতেদায়ি মডেল মাদ্রাসায় নিয়োগ বিজ্ঞপ্তি",
@@ -959,19 +894,6 @@
    "src": "নিয়োগ সংবাদ",
    "date": "2026-11-22",
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVUp6MFZCVzh3dU5jUTFETEdPbGtjbGVlekhPa3BOVFNpZE1nZUZNa2RZX1pvQlZhRnlWbGpfdFh2cVRDWTFfenRqb3dqM2pTX3BRZGtNTDh2N1hsRzA1eThPSC1LZ0lSejRyM2RrLTNObllaZndMZ1JrNVptWDdUMmZiLWp2OWxZX3FiSkxNNG9XSFAxNmN0NjFNNDBNcHNiWWg5bzFVajJMSjhSQjlDME5xTkxFSTdoZS00cVFUaTBiYUhDRmJreUFRWFpmUQ?oc=5",
-   "tags": [
-    "সংবাদ"
-   ],
-   "cat": "edu"
-  },
-  {
-   "title": "রংপুর বর্ডার গার্ড পাবলিক স্কুল এন্ড কলেজে নিয়ােগ বিজ্ঞপ্তি",
-   "org": "Dainik Shiksha",
-   "loc": "বাংলাদেশ",
-   "type": "bd",
-   "src": "নিয়োগ সংবাদ",
-   "date": "2026-11-22",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbmM1dW1xTmZNcDVHRm1CM1hISDNYblpFV1lMOEd6aHc1MmhtUHB1dmZtYW5kUFZkN1dZTDE1R3M4LTcyNmlmOGYyeDhSSUVmV3BwUy1Dd3oyVU5zTmFzNDFEellBLTZMRTNwUkhUSU11T0FUZXFBS3lwZHVwRUxxdTBCcXlPU1VLOFVFVkx0R1NFeEtISWdyT3Q5VFJEV0dmemo5aW5fYk42R0JHcUtMRlh5Rkc?oc=5",
    "tags": [
     "সংবাদ"
    ],
@@ -989,6 +911,19 @@
     "সংবাদ"
    ],
    "cat": "govt"
+  },
+  {
+   "title": "স্নাতক পাশেই আল-আরাফাহ ইসলামী ব্যাংকে নিয়োগ",
+   "org": "Jugantor",
+   "loc": "বাংলাদেশ",
+   "type": "bd",
+   "src": "নিয়োগ সংবাদ",
+   "date": "2026-11-21",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1lVW9GTVJvMkRFVTFLRFNBSVNyU29WVHdUUmQwUXBmNWZNMVpqekhLR1FVTGg2OXg1LVYwNHQyRUVKaVZ6YkxiaHhoQkQwOGlzb2JJ?oc=5",
+   "tags": [
+    "সংবাদ"
+   ],
+   "cat": "bank"
   },
   {
    "title": "আইএফআইসি ব্যাংকে নিয়োগ, আবেদন করবেন যেভাবে",
@@ -1030,19 +965,6 @@
    "cat": "bank"
   },
   {
-   "title": "কমিউনিটি ব্যাংকে নিয়োগ, স্নাতক পাসেই আবেদন",
-   "org": "Jagonews24",
-   "loc": "বাংলাদেশ",
-   "type": "bd",
-   "src": "নিয়োগ সংবাদ",
-   "date": "2026-11-21",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBxcnBnUl9nbjlBdHQtQzYtWU1LQ2VZRXZuaGhFeGFqWkxjZWU5NEUyRXZZZ1k3NVVKVzRBdXVfTzVpMjlLbl9HNU1JbFp0WmI2WEdfX2lxMTd5Qml4ZlE?oc=5",
-   "tags": [
-    "সংবাদ"
-   ],
-   "cat": "bank"
-  },
-  {
    "title": "রোহিঙ্গা ক্যাম্পে নিয়োগ দেবে প্ল্যান ইন্টারন্যাশনাল",
    "org": "dhakapost.com",
    "loc": "বাংলাদেশ",
@@ -1050,32 +972,6 @@
    "src": "নিয়োগ সংবাদ",
    "date": "2026-11-21",
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE44Y0RaZVctZzd3OXJEVmR4bzBLZUdhWU9lc2cybllsQjNma0RhNWh5c0l2MzFHQU9Wd1lwME5kRG9zMlRRN1F6aEloVlRvVkZxQkstQTh6Zw?oc=5",
-   "tags": [
-    "সংবাদ"
-   ],
-   "cat": "other"
-  },
-  {
-   "title": "চাঁদপুর বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়ে চাকরি",
-   "org": "Ajker Patrika",
-   "loc": "বাংলাদেশ",
-   "type": "bd",
-   "src": "নিয়োগ সংবাদ",
-   "date": "2026-11-21",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ieXVOdnYzcEhTaHY2M1l4WWo1VDU0OTJXV3QwVFVwX2d2UjZYUlh1X3pUZkJPZTF6UVVWWkxMTUJoUjJQV2tjRVRyV1pJX09YZ2hjS3ZYOHNLRzdwa3FSNVdsdWJGY2fSAWxBVV95cUxPM0ZSeW5hVXd4LVZuX3E0MHF1anBCN3kwS2xFbWVxM3RNMmdsVTRVQ05OM1M2V1BHS2w5b3BjRG1Ec3BUNm9ZSDgyTFRGYXlqSld6ZVBhNkpxRVhmUFpjMTlxRFlGMnNnWkhMb0I?oc=5",
-   "tags": [
-    "সংবাদ"
-   ],
-   "cat": "edu"
-  },
-  {
-   "title": "গ্রিন ইউনিভার্সিটির ক্যারিয়ার এক্সপো ২০২৬ অনুষ্ঠিত",
-   "org": "Channel i Online",
-   "loc": "বাংলাদেশ",
-   "type": "bd",
-   "src": "নিয়োগ সংবাদ",
-   "date": "2026-11-21",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1HSEhCcUhoY1dlUHV6S2NiTXgzQmptdjZmbzhFMDNfWl9EeGQzMTJPT0hzWTVORUdnUXpVWFltaF9aSHVDRnk5WWJHQW1sSXpEdy1PVkZESi15cmRHMXRfOFdsS0hRejBoT0lMSHV0UGFNMjRURzc3bTBB?oc=5",
    "tags": [
     "সংবাদ"
    ],
@@ -1095,6 +991,19 @@
    "cat": "other"
   },
   {
+   "title": "চাঁদপুর বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়ে চাকরি",
+   "org": "Ajker Patrika",
+   "loc": "বাংলাদেশ",
+   "type": "bd",
+   "src": "নিয়োগ সংবাদ",
+   "date": "2026-11-21",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ieXVOdnYzcEhTaHY2M1l4WWo1VDU0OTJXV3QwVFVwX2d2UjZYUlh1X3pUZkJPZTF6UVVWWkxMTUJoUjJQV2tjRVRyV1pJX09YZ2hjS3ZYOHNLRzdwa3FSNVdsdWJGY2fSAWxBVV95cUxPM0ZSeW5hVXd4LVZuX3E0MHF1anBCN3kwS2xFbWVxM3RNMmdsVTRVQ05OM1M2V1BHS2w5b3BjRG1Ec3BUNm9ZSDgyTFRGYXlqSld6ZVBhNkpxRVhmUFpjMTlxRFlGMnNnWkhMb0I?oc=5",
+   "tags": [
+    "সংবাদ"
+   ],
+   "cat": "edu"
+  },
+  {
    "title": "বেপজায় ৩৩২ পদে সরকারি চাকরির সুযোগ, আবেদন অনলাইনে",
    "org": "প্রথম আলো",
    "loc": "বাংলাদেশ",
@@ -1108,43 +1017,17 @@
    "cat": "govt"
   },
   {
-   "title": "চাকরি দিচ্ছে ব্র্যাক এনজিও, বেতন ছাড়াও আছে পিএফ-গ্র্যাচুইটি",
-   "org": "Channel 24",
+   "title": "মাইক্রোফাইন্যান্স বিভাগে চাকরি দেবে সাজেদা ফাউন্ডেশন",
+   "org": "Dhaka Mail",
    "loc": "বাংলাদেশ",
    "type": "bd",
    "src": "নিয়োগ সংবাদ",
    "date": "2026-11-20",
-   "url": "https://news.google.com/rss/articles/CBMivgVBVV95cUxQc1ZJS3NoOEp5VGZxZDZVM2JGaHhhQU1XX0ZVZTlTQzNvWC00ZW1pWmJVdFRpT0EzOFd6bXBSWjhNaXVxWERRa0pySV9tUXZPVW1OS0wwQzJqaDhvdWxITzZGY3VKTnAxeDlCQXJHcDdHZVRjU2RGR1QxUmh5UHZPNTkwMGFUTFdyUUp3VVRuM29IYXprWW81WERCN28teHNrYUxWLWl4M0dvbEVscHZtUlVGQVlsWnFjeHozT19PY1ktWUY5Q29Tb0xIZi0ycTFVSGlxb0k0NG1kSlhyODY0YTd3YklzWUhRQXdFS3ZlX251ZXlaQTc3S1p3NnJpaWM1ZDFRdzRWYVhfbWxfb0FRODVkN0s4djAwa1RLZGJYMVF0aDNTa0hwMmVyYmpZZUNndzRQWUtvQVJfYS1kMHJoeC11UnloUVJBaVlhUDdLeFdPcFNENzVwYkF1N0MxOEZtUXBqcUlhcC02MXJjZ25KVDBvbE9uTW1qLXVXRW5yU0tvSjRBekcwZ3I3NElDejI0V3VyQTB6d1Bkb01NWTZ2dWRtZTRQclNRTzdjMHl1eWFhX2NkM3FIaHA5OXdabnM0QTVEU1o4TGJNTS1mTFN1RzRYajJmRjR2UXVVQ3p2RzBWQVVSekw5czkxV0ptOXk0MXhyYXB4SnY1b01EcTg5YWxsOWZCMVNHenR3M1k0aXlTeFJJOHpDMElhTGR5UWR4TW1xMHJuN2dzYWE3aUcxOG5fcmFDSWNDZ0VXS25mWEpOTHYyUEhBMlJpc1BqMXlEcl9oLWd0Q1VTcm5ybWJsRWYybUN2RUpLc096dlNZTTR5cHlNOVdKdEZBcUwzenNJTWszckxqejhMbVdwS294ZGpmdlhpSFFDc3ZmaVZuSkEtZ2JnMlZUMHJsd1U0QkZWMjJQY1BxMVM2RUZDYlE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1MZ0hZR29GdFFyRHRvU1JSdHdpakFfZjNBNklBc3lGcXB3T3hzTDI5eFlUTXBCZ2RFS00wQ0ZaUXQwU3hnb0hYRG42bFV5bV9sYVHSAVdBVV95cUxQQXg4LTJPNEVaQkpQVnNseUltTG1SR290QXNnc2FoUGloeWxGbTk3S3ZpVmwzbjhFdFQwTk9jNzFFRk1WTEVUTHdMNzNUUHVUbmNoYkJ6TWc?oc=5",
    "tags": [
     "সংবাদ"
    ],
-   "cat": "ngo"
-  },
-  {
-   "title": "প্ল্যান ইন্টারন্যাশনালে চাকরির সুযোগ, মাসিক বেতন সর্বোচ্চ ৩ লাখ ৮৬ হাজার",
-   "org": "Ajker Patrika",
-   "loc": "বাংলাদেশ",
-   "type": "bd",
-   "src": "নিয়োগ সংবাদ",
-   "date": "2026-11-20",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9QYnl3bm1sQ0tZWDhwWXFST1N3ZzNxSDF4eTVidDhSbGxHdlYxSDIxbktpWVhoZmRPYWhDOVh1QS01SDJyMjNhWlRhNC1zbzg0ZE9Nb0t2V0dYLXE0cmZj0gFkQVVfeXFMTVhQd2dhaGhpZFhnRTEwWVE1Ymw1RVktNW5pODV5SzJGSlZFZUZwSGU0Vy1fVUI4Qy1Mdm9XVDlBelpFVVBNSU0yejN0QWhuMWdjOTVBa3lUalA0LTNIbG85RElfWA?oc=5",
-   "tags": [
-    "সংবাদ"
-   ],
-   "cat": "other"
-  },
-  {
-   "title": "৩৩২ জনকে নিয়োগ দেবে বেপজা, ২৪ ডিসেম্বর পর্যন্ত আবেদন",
-   "org": "Jagonews24",
-   "loc": "বাংলাদেশ",
-   "type": "bd",
-   "src": "নিয়োগ সংবাদ",
-   "date": "2026-11-20",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5IbEFBcG1mSEdWd1Z3ZVE4Mi02a2YydmZDc05oai1wT2JpWkYteFlhTG1Zc29kUTVYSFNlWFU1b1ZRekNxUjZ4WXdHWlZSX3YyLUJETWgyN0FkVGdBZDM4SHdR?oc=5",
-   "tags": [
-    "সংবাদ"
-   ],
-   "cat": "other"
+   "cat": "bank"
   },
   {
    "title": "ঢাকায় সরকারি চাকরির সুযোগ, ৫৪ পদে নিয়োগ দেবে কর অঞ্চল-১০",
@@ -1173,19 +1056,6 @@
    "cat": "other"
   },
   {
-   "title": "নিয়োগ দেবে ব্র্যাক এনজিও, প্রভিডেন্ট ফান্ডসহ রয়েছে স্বাস্থ্য ও জীবন বিমা",
-   "org": "dhakapost.com",
-   "loc": "বাংলাদেশ",
-   "type": "bd",
-   "src": "নিয়োগ সংবাদ",
-   "date": "2026-11-19",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5Mb2cxdVoyWWdkM1BHdmU3M29Ob3V2QTYwQkhRS2VVTmRoSEJEejlhblREU1VIMHZfOXNlWVFldjBTNTJtUGx4RUhQeGI5RDhZOHlYU0F1NA?oc=5",
-   "tags": [
-    "সংবাদ"
-   ],
-   "cat": "ngo"
-  },
-  {
    "title": "ব্র্যাক নিয়োগ বিজ্ঞপ্তি ২০২৬, আবেদন শেষ ২৮ নভেম্বর",
    "org": "24updatenews",
    "loc": "বাংলাদেশ",
@@ -1193,6 +1063,19 @@
    "src": "নিয়োগ সংবাদ",
    "date": "2026-11-19",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1MRDAweVdiN21OdEJNYnpMdTBwS0lkb2x4NnY3OUtHMTJGenZkbFpCeEpPbjNiRFJfLURGV0tBTFY0U0ZqWDExekVjU29nX0NKTm0wWldn?oc=5",
+   "tags": [
+    "সংবাদ"
+   ],
+   "cat": "ngo"
+  },
+  {
+   "title": "নিয়োগ দেবে ব্র্যাক এনজিও, প্রভিডেন্ট ফান্ডসহ রয়েছে স্বাস্থ্য ও জীবন বিমা",
+   "org": "dhakapost.com",
+   "loc": "বাংলাদেশ",
+   "type": "bd",
+   "src": "নিয়োগ সংবাদ",
+   "date": "2026-11-19",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5Mb2cxdVoyWWdkM1BHdmU3M29Ob3V2QTYwQkhRS2VVTmRoSEJEejlhblREU1VIMHZfOXNlWVFldjBTNTJtUGx4RUhQeGI5RDhZOHlYU0F1NA?oc=5",
    "tags": [
     "সংবাদ"
    ],
@@ -1225,6 +1108,19 @@
    "cat": "govt"
   },
   {
+   "title": "চাকরি দেবে দৈনিক আমাদের সময়, আবেদন করতে পারবেন যারা",
+   "org": "Dhaka Mail",
+   "loc": "বাংলাদেশ",
+   "type": "bd",
+   "src": "নিয়োগ সংবাদ",
+   "date": "2026-11-19",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE91VndkY3NzZm5idXNqM3RCYnRrYVQ2VWtRTFFPbXJ5WTZEYlBmcVdtNWlFMHB6eEFWaWt2VEVsdVhGTENRaWN6dTNWbEJQb1lsQWfSAVdBVV95cUxOLXhQRVdLcEtnNGtLclBuZW9ZQTEzRVNOTDgyY0V2bEc1TGRoV2tpc0JDeGtFYWJpWWVlVFVydE9wUTRrRjBTNzFWSXFsQzJLYjJVLXZNaDQ?oc=5",
+   "tags": [
+    "সংবাদ"
+   ],
+   "cat": "other"
+  },
+  {
    "title": "৫ পদে ১০ জনকে চাকরি দেবে টিসিবি",
    "org": "Dhaka Mail",
    "loc": "বাংলাদেশ",
@@ -1251,6 +1147,19 @@
    "cat": "govt"
   },
   {
+   "title": "বুয়েটে ৮ বিভাগে ১৫ শিক্ষক নিয়োগ",
+   "org": "Jugantor",
+   "loc": "বাংলাদেশ",
+   "type": "bd",
+   "src": "নিয়োগ সংবাদ",
+   "date": "2026-11-18",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1HejZxN1duOWYzYmVfRE1tTzlFLWlYSl9YYnRCSzhPMlpSMm4xUTlqQmdZaHgwbDZqV3RINGVMaDNmMV9BMFl1VzhtcENyYkE5b24w?oc=5",
+   "tags": [
+    "সংবাদ"
+   ],
+   "cat": "edu"
+  },
+  {
    "title": "আল-আরাফাহ ইসলামী ব্যাংকে নিয়োগ বিজ্ঞপ্তি",
    "org": "CZN24",
    "loc": "বাংলাদেশ",
@@ -1275,6 +1184,32 @@
     "সংবাদ"
    ],
    "cat": "bank"
+  },
+  {
+   "title": "প্ল্যান ইন্টারন্যাশনালে চাকরি, বেতন ছাড়াও রয়েছে অন্যান্য সুবিধা",
+   "org": "dhakapost.com",
+   "loc": "বাংলাদেশ",
+   "type": "bd",
+   "src": "নিয়োগ সংবাদ",
+   "date": "2026-11-18",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBWSk1BUi1NbFIxdlBIU0lSRnJTZjBoVHhqdVlBWUdDYnV5a3hQU1JHRWVySWNscWdremxaQXJvSmFKUWFlZDhzc1pvM284TTJHVjBBZzhiMA?oc=5",
+   "tags": [
+    "সংবাদ"
+   ],
+   "cat": "other"
+  },
+  {
+   "title": "১০০ জনকে চাকরি দেবে পল্লী বিকাশ কেন্দ্র, ভাতাসহ আছে প্রভিডেন্ট ফান্ড",
+   "org": "dhakapost.com",
+   "loc": "বাংলাদেশ",
+   "type": "bd",
+   "src": "নিয়োগ সংবাদ",
+   "date": "2026-11-18",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB2RTBCTkFMRnRlN1hMVENpNWk0M29yYk5qOVU3SDdFdlp2aERsYUgxRENnLWhrVlBPZDZsLVBieUVMUm45UDM4TlZ4cFRqVXFDMmE1U2FRQQ?oc=5",
+   "tags": [
+    "সংবাদ"
+   ],
+   "cat": "other"
   },
   {
    "title": "দেশে আড়াই লাখ শিক্ষকের পদ শূন্য, শিগগিরই নিয়োগ বিজ্ঞপ্তি: শিক্ষামন্ত্রী",
@@ -1314,58 +1249,6 @@
     "সংবাদ"
    ],
    "cat": "edu"
-  },
-  {
-   "title": "চাঁদপুর বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়ে ৯ থেকে ২০ গ্রেডে চাকরির সুযোগ",
-   "org": "প্রথম আলো",
-   "loc": "বাংলাদেশ",
-   "type": "bd",
-   "src": "নিয়োগ সংবাদ",
-   "date": "2026-11-18",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB0ZEQxSlp0R2tPWXY1RHJYQ1hBaVMtRjd2b1duWTJJeDZZZTE0Qkl5clFCSXJvLWl3ZWFSTlhUdVNJWWtGMXZuNWhmY3JRN0RXT3RkcnE2ZVZ3SGpmV01LQzAxWVBQUdIBc0FVX3lxTE9KVUxGTFREOEVUcFhjY3hEX292QXM1RTF2Rm0zakRiajZkVWVVYm1GOUZpdktuYUlCOTg5NnV5MF96R3F2d2g2NlY1ZDItWHhpb1hIZkpvR0N0SW40XzExcE1YdzUtcEhUTXpyNWhJYU0xaFE?oc=5",
-   "tags": [
-    "সংবাদ"
-   ],
-   "cat": "other"
-  },
-  {
-   "title": "ইসলামী বিশ্ববিদ্যালয়ে ১২ বিভাগে ১৮ শিক্ষক নিয়োগ",
-   "org": "Dhaka Xpress",
-   "loc": "বাংলাদেশ",
-   "type": "bd",
-   "src": "নিয়োগ সংবাদ",
-   "date": "2026-11-18",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE05ckhZMVowbW9YR1RySnpqNmFaeFd6QjNjY1plVXhya2VrOC1nblpRMWo2OFU2VUdCRl83V2tKQVZ6RDVBZWxXYURlek5sdUZpWWdhRGh5c1g?oc=5",
-   "tags": [
-    "সংবাদ"
-   ],
-   "cat": "edu"
-  },
-  {
-   "title": "আইডিএলসি ফাইন্যান্সে নিয়োগ, ফ্রেশার প্রার্থীদের আবেদনের সুযোগ",
-   "org": "Ekushey Sangbad",
-   "loc": "বাংলাদেশ",
-   "type": "bd",
-   "src": "নিয়োগ সংবাদ",
-   "date": "2026-11-18",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1FSmExMmNNald3ZzY0dmFwbXJLekxDeWlwSE9XVWMyQ2Y4MU5ObGl1R3U2eGtuZ1FSVDVRclcyQmxWTVNncGlXTE5BdzFfSmhBSGxGY09YZWpNTHZrQ2VhTg?oc=5",
-   "tags": [
-    "সংবাদ"
-   ],
-   "cat": "bank"
-  },
-  {
-   "title": "আরএফএল গ্রুপে নিয়োগ, ফ্রেশার প্রার্থীদের আবেদনের সুযোগ",
-   "org": "Jagonews24",
-   "loc": "বাংলাদেশ",
-   "type": "bd",
-   "src": "নিয়োগ সংবাদ",
-   "date": "2026-11-18",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE16NktOczJEN0FnSzgzeTVMbEh0eUJaS2ljblU4Y2YxaWRvRmxsS05LdFhrSkVUWldSQW0zejFhQnVRMkpIYXBuekxHYkx5U2NhMy1obTZ6bUpnTl85clE?oc=5",
-   "tags": [
-    "সংবাদ"
-   ],
-   "cat": "other"
   },
   {
    "title": "কমিউনিটি ব্যাংকে চাকরি, লাগবে স্নাতক",
@@ -1420,6 +1303,19 @@
    "cat": "bank"
   },
   {
+   "title": "এনজিও ফোরামে ২০ জন Data Enumerator পদে নিয়োগ, কর্মস্থল, কক্সবাজার",
+   "org": "UkhiyaNews.Com",
+   "loc": "বাংলাদেশ",
+   "type": "bd",
+   "src": "নিয়োগ সংবাদ",
+   "date": "2026-11-17",
+   "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNX0JhcTV5SmU0Qk84OGFRZ0RhU3VFdWlJeU1RRFo3MVFBVmJlblk0TzFqSWNhaE5SeEg0Yl9RZjRRSTFWUnYzMkVnQkZXWjEzOEpGeDl4bkt6TEpCNVk4dFkxUUE4Nk9DeE0tSmpZSmRYUFFHa2lvbjJ4clh0ZHpmMkRzd3U0OWZoN3htUEdqVUdtRGllWmtJbXc4Q1FqR3BDWXp0aXM4TllaaWxFRGlReFRSX0dnT1p2aC1VVUhWbWpKYlNISTdIUy0xYndOV1VVWHJ3dU5tLUFveEdONzZESlN5ZjNDRm9TTlNMRFY0TVBQbEptUVYxUVFXc0FUakEzSjZhYXpBYzUybVAzRGowUkg5ZVkyUHN1QnJ2R2FnSWJJNXdwRGk1X1otWGQxVERuV2FsVzBYS0cwMllnUFZ6dGt3?oc=5",
+   "tags": [
+    "সংবাদ"
+   ],
+   "cat": "ngo"
+  },
+  {
    "title": "মাসকট স্কুল এন্ড কলেজে নিয়োগ বিজ্ঞপ্তি",
    "org": "Dainik Shiksha",
    "loc": "বাংলাদেশ",
@@ -1446,6 +1342,19 @@
    "cat": "other"
   },
   {
+   "title": "ইসলামী বিশ্ববিদ্যালয়ে ১২ বিভাগে শিক্ষক নিয়োগ",
+   "org": "Jugantor",
+   "loc": "বাংলাদেশ",
+   "type": "bd",
+   "src": "নিয়োগ সংবাদ",
+   "date": "2026-11-17",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE00WEo4N0hQLUNEUS1nZTRpSVE3TDNxSVZVVVFKSExwNGRUTWJxUHRTN3cwWDliTlhReVVUWUZxNlhWTy1PdnluZ0JoRjRSUE9DVXBv?oc=5",
+   "tags": [
+    "সংবাদ"
+   ],
+   "cat": "edu"
+  },
+  {
    "title": "রাজশাহী বিশ্ববিদ্যালয়ে ১৮ পদে চাকরির সুযোগ",
    "org": "Samakal",
    "loc": "বাংলাদেশ",
@@ -1459,26 +1368,26 @@
    "cat": "edu"
   },
   {
-   "title": "কারিগরি শিক্ষকদের চাকরির তথ্য ২৮ নভেম্বরের মধ্যে পাঠানোর নির্দেশ",
-   "org": "Channel i Online",
+   "title": "এসিআই মটরসে জনবল নিয়োগ, থাকছে না বয়সসীমা",
+   "org": "Jagonews24",
    "loc": "বাংলাদেশ",
    "type": "bd",
    "src": "নিয়োগ সংবাদ",
    "date": "2026-11-17",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVFJHc1o0U0kxRExlZXZjSExEcE0wbEtrZHRGdnRLa3BEdE1VSDBQTkp3TDFZbk41NFNNQk05VFFPa1VaeHdnMUNxdmdFM0cyZWlXcEhvMy1vUE1fVTlta1FpbzZnWU92d1hpYklNVDUzRnRkWXhIWkozVEhNV2ROeS01VVRjc29rbVpUR0ppWUVPcHI3SU9ySGJzb2xfNGVxd2tj?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1iZEtrOWF5UU96di1VR1RGZlJQX1RPZThwSkV5YkFhOUo5NzJMUHZJWnhNajdNTjhSZXJJVHNUX05sTDkxY19tWWVSUzBDTDYyN0lWdzFseFJZS2o4YXc?oc=5",
    "tags": [
     "সংবাদ"
    ],
-   "cat": "edu"
+   "cat": "other"
   },
   {
-   "title": "জনবল নিয়োগ দেবে মেঘনা গ্রুপ, কর্মস্থল ঢাকা",
-   "org": "Times Today",
+   "title": "বাংলাদেশ প্রতিযোগিতা কমিশনে চাকরি, বয়স ১৮ হলেই আবেদন",
+   "org": "প্রথম আলো",
    "loc": "বাংলাদেশ",
    "type": "bd",
    "src": "নিয়োগ সংবাদ",
    "date": "2026-11-17",
-   "url": "https://news.google.com/rss/articles/CBMi9ANBVV95cUxOVjlTZm1hVUhWcWlwaUwxVDNoTU9qVmtlZTRRZHJzNHByN3RYTzdMWHh3R215empGa2FBT241a19HM3ZiQUU3M09qcU5lYjlRd3BoZWpzRmFrU0MyeEZKeVFwYVQ4NzZweFN1ejVYbWtLSVV3bzEtb0twN2hwQWlGLVNLSzlLbWp3ck0xaGx3SXhpYm9oTk82ajB0ZzNqcmFfRkk3bUtYc3ZIYTRqdFRfRzFRREZzUW9qc2huM2NNR1VkYmlSR0lSUGhtajVOcW9DQzdYdUM0TU5hM0laQUJ4X2Q4Q2hSSVRCZkNaOEp0TlAwRktmR0twbGFuTWxIUVBlSFdBdVpaRms2TXRGZnV4OVZsaHE2Sl80U1doZGdoY3lSZlQza0R6blBaZXNnMndEdS1JcV9Ca0NpSE9YRTRYLUQ2WDZoOXZjQVBTdVI3bFI5SFpUZFRGbEJmeVdCdTZudmIzWWM0NGozNGlxU0lQMEFWdkV2MWFlVENvdTJwbUUwOWE5bXdpQi03MjJYM2FKZUJuTTZhal95bEt5Z0Jja1U2eFlFYjMwWkJEaEtvQnVlVzVuMHh6b0tTdk9yalFtSVZUd0N4d1RIclZ5bkk0a3B1NDQ3c045bG1OMUZGWUVXMjRKVUd2VW4zOFhVQ3ZINC1oRg?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9XMGVXRFN4dW93VWdRbEd5UTJhTWMyMmJ0a25SekgyRkdEZ0RFT09oeE1QdGZVVHo1ZkZEOHNsNC1nd3RXS0FrWWI0WkFINGR5MkY4cGg2Y3hXOHRpeTgxdVlwUjdOUdIBc0FVX3lxTE11NjdPMmQ1RndGLUhhX283cWdtU280TFQ5emxoWWVwZDU2SlpNc2RMeTk0OUxnOHBMZjZSZGRWNXVMN0JRNHVPVlJnX2dnS0hRRk1PdDNhOTBkUTU4WTBuTVVvSmpZVjZDMl93SC1DcjdRUTA?oc=5",
    "tags": [
     "সংবাদ"
    ],
@@ -1492,32 +1401,6 @@
    "src": "নিয়োগ সংবাদ",
    "date": "2026-11-17",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ka0FfV3FEMWNaaEQ4MHo1WlAwN0VBdmhlbHdBSXBpYUllNjVLV2pWVjBFcnBFbFh0aXlrWDFnVFBhQkRxM0JKRFRHOHFzQjNNOVRNWGlMQ3RDTkhvNFV5Zg?oc=5",
-   "tags": [
-    "সংবাদ"
-   ],
-   "cat": "other"
-  },
-  {
-   "title": "অফিসার নিয়োগ দেবে অ্যাকশনএইড, লাগবে স্নাতক পাস",
-   "org": "Jagonews24",
-   "loc": "বাংলাদেশ",
-   "type": "bd",
-   "src": "নিয়োগ সংবাদ",
-   "date": "2026-11-17",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8wS0ZkOG5fYy1McGVybGMtenRaaUJmSWxfWTE1OVhOXzJxVzdLaG1TZ1diMHdoTGV0QnhCQjEzTThhcVVHTS1KTHpVeUJBS1ZLb0RYVHZXd2J4TUptbmc?oc=5",
-   "tags": [
-    "সংবাদ"
-   ],
-   "cat": "other"
-  },
-  {
-   "title": "মীনা বাজারে ম্যানেজার নিয়োগ, ঢাকায় কাজের সুযোগ",
-   "org": "Jagonews24",
-   "loc": "বাংলাদেশ",
-   "type": "bd",
-   "src": "নিয়োগ সংবাদ",
-   "date": "2026-11-17",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1sRjRIVFpfem9CSDZTSy05SlJQRlZXclMxU1hiYnFicWtpckxBZk9veDV5VkNjREV1cVRCVXZmS0JFX1d3TzF3ZS1IRW5YaDJsMkZKNDNCSTRwOFk0aHc?oc=5",
    "tags": [
     "সংবাদ"
    ],
@@ -1563,19 +1446,6 @@
    "cat": "govt"
   },
   {
-   "title": "জেলা প্রশাসকের কার্যালয়ের নিয়োগ বিজ্ঞপ্তি, আবেদন ফি ১১২ টাকা",
-   "org": "Jagonews24",
-   "loc": "বাংলাদেশ",
-   "type": "bd",
-   "src": "নিয়োগ সংবাদ",
-   "date": "2026-11-16",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9pSmFMTGR2U1BwVE9qZU9USkFtdWRITmVveExSRVJpUlNnS0YxTDRtVTlMSTFOQWZwWWhFcTNTUExJRGZLcmVuMGdDNFFLaUppaUxtQWJmTDNnTmVnZmc?oc=5",
-   "tags": [
-    "সংবাদ"
-   ],
-   "cat": "govt"
-  },
-  {
    "title": "চট্টগ্রাম ইস্পাহানি পাবলিক স্কুল এন্ড কলেজে শিক্ষক পদে চাকরি",
    "org": "Dainik Shiksha",
    "loc": "বাংলাদেশ",
@@ -1596,32 +1466,6 @@
    "src": "নিয়োগ সংবাদ",
    "date": "2026-11-16",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE91WHA1aG8yRkRONy1KTG80bXdOcFEybmRoNmpyV0JTVThMYWVCTDJzYTl0d2hCbHoxLVRzMXpDMzM3TXJsU3hrUnp0NWlNU2VW?oc=5",
-   "tags": [
-    "সংবাদ"
-   ],
-   "cat": "edu"
-  },
-  {
-   "title": "ইবিতে ১৮ পদে শিক্ষক নিয়োগ বিজ্ঞপ্তি, আবেদন শেষ ৩০ নভেম্বর | চাকরি | বাংলা এডিশন",
-   "org": "Bangla Edition",
-   "loc": "বাংলাদেশ",
-   "type": "bd",
-   "src": "নিয়োগ সংবাদ",
-   "date": "2026-11-16",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5aQ05PV2tObEtXMlVlZ1ZnWkwwVDhscVB1YmZtSk5adVJTZzh4U2tCUGdUVjZjaUZid1h3WHh4Z3dzNG4zYTJPN3FzTFRTeExoVWtBbXBtWGxMaXBKZktDVVZ3?oc=5",
-   "tags": [
-    "সংবাদ"
-   ],
-   "cat": "edu"
-  },
-  {
-   "title": "বুয়েটে নতুন জব সার্কুলার, শিক্ষক-কর্মকর্তা নিয়োগ",
-   "org": "CZN24",
-   "loc": "বাংলাদেশ",
-   "type": "bd",
-   "src": "নিয়োগ সংবাদ",
-   "date": "2026-11-16",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBBRGJSM0ZGZ1EwMXAwSElsSzlHVGlXUGRSQVkxdjF0el9WdnRzLUxtWGJMWDVKakRLLWZYY0owYnZqMnBZa3hNWGdaWjJkcDBVMGw4VDdITms?oc=5",
    "tags": [
     "সংবাদ"
    ],
@@ -1654,19 +1498,6 @@
    "cat": "other"
   },
   {
-   "title": "সরকারি খরচে হোটেল ও পর্যটন বিষয়ে প্রশিক্ষণ, রয়েছে ভাতা ও চাকরির সুযোগ",
-   "org": "Dhaka Mail",
-   "loc": "বাংলাদেশ",
-   "type": "bd",
-   "src": "নিয়োগ সংবাদ",
-   "date": "2026-11-16",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5JVUdjSlRXdkxqcFlSTklsNkJtZ0NSMUFOLXh3ck91allZaTJDZGlGSFowOWFBc3NVM1ZwajVrYjdGZHdITXpBMU9fZUNVTC1kNmfSAVdBVV95cUxPTHNBcG1JMWQyV0hXSUROMXVBY0lkNXMzY3hGVjNNZFdVS2xCcHlzTnN5anFUTmljb0NwTWYxTGtvR3NBd1hUWXM2bTgyM1U1eDFqanJqZ0k?oc=5",
-   "tags": [
-    "সংবাদ"
-   ],
-   "cat": "govt"
-  },
-  {
    "title": "দিনাজপুরে সরকারি চাকরি, আবেদন ফি ১১২ টাকা",
    "org": "Jagonews24",
    "loc": "বাংলাদেশ",
@@ -1693,26 +1524,13 @@
    "cat": "bank"
   },
   {
-   "title": "ব্র্যাকে চাকরির সুযোগ, আবেদন করুন আজই",
-   "org": "Daily Bangla Post",
+   "title": "মাইক্রোফিনান্স প্রোগ্রামে ব্রাঞ্চ ম্যানেজার পদে চাকরি দেবে ব্র্যাক",
+   "org": "Dhaka Mail",
    "loc": "বাংলাদেশ",
    "type": "bd",
    "src": "নিয়োগ সংবাদ",
    "date": "2026-11-15",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBaY01MOVYyYy1hM1ZJZ3NXaWFmcWYwMl9JWW93bzNNeGZrOEt2OUlrenlCLU1IQ2FCdElPYmdIbXBVTDhNR0piQjZyU3ZzWk0?oc=5",
-   "tags": [
-    "সংবাদ"
-   ],
-   "cat": "ngo"
-  },
-  {
-   "title": "ব্রাঞ্চ ম্যানেজার পদে জনবল নেবে ব্র্যাক",
-   "org": "Jugantor",
-   "loc": "বাংলাদেশ",
-   "type": "bd",
-   "src": "নিয়োগ সংবাদ",
-   "date": "2026-11-15",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1BNDNmSlhFQjVXcGZUanFRWDJoamN6YzFrQ09UMm9faFp3amZhQnJRSnF0NVVxSy1IRzVJNUR2QUx5cUNnTk9FQ3lFLUNkMnFDdkJN?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBGRkowR0oxbHJ0ZEdyNEZlNEl1eDdobHI0UDJmSi1RWE5CT1B5a0RsU2Rld05Bb3BLLTZ0RVJQY21Jem5pb0hveHJMSGJDQi1Ub1HSAVdBVV95cUxNTWJPbEc2VmtNblJielp1RU1JeHVGVVlPYVduR1ZUem5BVUlIaU9HZ0tWTFA2VWQ5QWJaUmJEVGNWN0ZZM2dGMm9BbzA4MVRvS2REa1JWRjQ?oc=5",
    "tags": [
     "সংবাদ"
    ],
@@ -1726,19 +1544,6 @@
    "src": "নিয়োগ সংবাদ",
    "date": "2026-11-15",
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBhSmpqY2xiQmNiWGVGMVNvS2dUVlFQbFI3OUZUNmNJYUJ0bUpWZ19qTDBaRjBHSkVSdVdXLVljVlhLd21QeHZQZGFWdHEtN3REb3FReW9PTQ?oc=5",
-   "tags": [
-    "সংবাদ"
-   ],
-   "cat": "ngo"
-  },
-  {
-   "title": "মাইক্রোফিনান্স প্রোগ্রামে ব্রাঞ্চ ম্যানেজার পদে চাকরি দেবে ব্র্যাক",
-   "org": "Dhaka Mail",
-   "loc": "বাংলাদেশ",
-   "type": "bd",
-   "src": "নিয়োগ সংবাদ",
-   "date": "2026-11-15",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBGRkowR0oxbHJ0ZEdyNEZlNEl1eDdobHI0UDJmSi1RWE5CT1B5a0RsU2Rld05Bb3BLLTZ0RVJQY21Jem5pb0hveHJMSGJDQi1Ub1HSAVdBVV95cUxNTWJPbEc2VmtNblJielp1RU1JeHVGVVlPYVduR1ZUem5BVUlIaU9HZ0tWTFA2VWQ5QWJaUmJEVGNWN0ZZM2dGMm9BbzA4MVRvS2REa1JWRjQ?oc=5",
    "tags": [
     "সংবাদ"
    ],
@@ -1784,17 +1589,253 @@
    "cat": "edu"
   },
   {
-   "title": "চাকরির বাজারের উপযোগী বিশ্ববিদ্যালয়ের শিক্ষা নিশ্চিতের আহ্বান রাষ্ট্রপতির",
-   "org": "Channel i Online",
+   "title": "আইটি পেশাজীবীদের জন্য ভিসা ও চাকরির সুযোগ দিচ্ছে যে ৮ দেশ",
+   "org": "Dhaka Tribune Bangla",
    "loc": "বাংলাদেশ",
    "type": "bd",
    "src": "নিয়োগ সংবাদ",
    "date": "2026-11-15",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUi05dTBkb2szNWU1MDdRU3hJc2VDMEhoeHJNMERGR0xqdXNZTTFjNFBIX1FGX09EMFY0dFdCM053VElIUmJ5N0ZBdkZhNkNJZ3NNMUdMU0VjS1E2VXdHeXlzbnVmbFktdnJxRl8yRk5KLTF2MUZ5WG03WEhmTzh2WGF2aDJtaXlMT2EyVWx3d2dOT0JvNDROZ1RZQTY2WnhIenc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTFMzaU9vLWYtcENFZ1RObURwYV82WTM0MlhycVBNWDNfeGc3WmtpS2szcUFweUU2ejlfbVIwZVFod21TeU5Hc1pEYWNud3RSRkdreWdFTXh1clJBTXdVeTNjcXBnQ2lBOXgydkJycmZ2SlRIUWFJd0xubnVraHdIUkFTdVdsWWhvWGZsTWVxSmHSAZYBQVVfeXFMUGZYS3VpalZiMzc0TXlnbWstSTJOYWNZNUFHcnNYbXhlVHM3Sm1NdW84Z0FoVzZoMjZCaTc0cDZvYUpfcUkzREFwSXoxQzYyWjAyMERUa1FNbXBWdXBvU2ZlN0Z5eThHY21pUWR1TXAxNVUtTDRIMFVfUC1EdllLVV9iekhrck4xdXVFYUltOTNIcG5Hc1RR?oc=5",
    "tags": [
     "সংবাদ"
    ],
-   "cat": "edu"
+   "cat": "it"
+  },
+  {
+   "title": "উৎসব ভাতা ও মাতৃত্ব-পিতৃত্বকালীন ছুটিসহ ব্র্যাকে চাকরির সুযোগ, আবেদন ২১ নভেম্বর পর্যন্ত",
+   "org": "প্রথম আলো",
+   "loc": "বাংলাদেশ",
+   "type": "bd",
+   "src": "নিয়োগ সংবাদ",
+   "date": "2026-11-15",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE52TUl3Q3FBN24xaElPeUkzaWxrV3pWSXlneW9xbWdFT0VCb3VfWjVFUHVNZXZBVlNQR1ozaFlXR3lIY3puSkR4SjF1MWpieVNRRGRKZHN0VjZMMlF2Q29nSXVjODlmZ9IBc0FVX3lxTE8zTmFZN1dzVUJ3VGcyNUlnQjY1VHZuaEJrcmVhanJPMVZQLUZXTFBvV1Z4cGIzUXBQZ0Uyb1BlcDBNWkJ6RTliSWx1QnZqMWdjMmtURWdudXN5Y29aV05Sb3JsNkJUWHZESXkxYmRXZ1ZrbTQ?oc=5",
+   "tags": [
+    "সংবাদ"
+   ],
+   "cat": "ngo"
+  },
+  {
+   "title": "Qualitätsmanagementbeauftragte/r (QMB) – AZAV, Maßnahmenprüfung & Ausschreibungen (m/w/d)",
+   "org": "EuBiA",
+   "loc": "Düsseldorf",
+   "type": "abroad",
+   "src": "Arbeitnow",
+   "date": "2026-11-28",
+   "url": "https://www.arbeitnow.com/jobs/companies/eubia/qualitatsmanagementbeauftragte-r-qmb-azav-massnahmenprufung-ausschreibungen-dusseldorf-398447",
+   "tags": [
+    "Quality Management"
+   ],
+   "cat": "other"
+  },
+  {
+   "title": "Senior Solutions Architect",
+   "org": "mongodb",
+   "loc": "",
+   "type": "abroad",
+   "src": "Arbeitnow",
+   "date": "2026-11-28",
+   "url": "https://www.arbeitnow.com/jobs/companies/mongodb/senior-solutions-architect-46499",
+   "tags": [
+    "Solutions Architecture",
+    "Growth EMEA"
+   ],
+   "cat": "ngo"
+  },
+  {
+   "title": "Customer Success Internship (f/m/d)",
+   "org": "bunch",
+   "loc": "Hamburg",
+   "type": "abroad",
+   "src": "Arbeitnow",
+   "date": "2026-11-28",
+   "url": "https://www.arbeitnow.com/jobs/companies/bunch/customer-success-internship-hamburg-292409",
+   "tags": [
+    "Delivery"
+   ],
+   "cat": "other"
+  },
+  {
+   "title": "Digital Content Creator (f/m/d)",
+   "org": "Focused",
+   "loc": "Berlin, DE",
+   "type": "abroad",
+   "src": "Arbeitnow",
+   "date": "2026-11-28",
+   "url": "https://www.arbeitnow.com/jobs/companies/focused/digital-content-creator-berlin-93617",
+   "tags": [
+    "Corporate Affairs"
+   ],
+   "cat": "other"
+  },
+  {
+   "title": "Principal Control Systems Engineer (f/m/d)",
+   "org": "Focused",
+   "loc": "Darmstadt, DE",
+   "type": "abroad",
+   "src": "Arbeitnow",
+   "date": "2026-11-28",
+   "url": "https://www.arbeitnow.com/jobs/companies/focused/principal-control-systems-engineer-darmstadt-240098",
+   "tags": [
+    "Engineering"
+   ],
+   "cat": "it"
+  },
+  {
+   "title": "Customer Success Manager - Renewable Supply",
+   "org": "trawa",
+   "loc": "Berlin HQ",
+   "type": "abroad",
+   "src": "Arbeitnow",
+   "date": "2026-11-28",
+   "url": "https://www.arbeitnow.com/jobs/companies/trawa/customer-success-manager-renewable-supply-berlin-138445",
+   "tags": [
+    "Business Operations"
+   ],
+   "cat": "other"
+  },
+  {
+   "title": "Customer Operations Engineer 24/7 (w/m/d)",
+   "org": "IONOS SE",
+   "loc": "Berlin",
+   "type": "abroad",
+   "src": "Arbeitnow",
+   "date": "2026-11-28",
+   "url": "https://www.arbeitnow.com/jobs/companies/ionos-se/customer-operations-engineer-24-7-berlin-377418",
+   "tags": [
+    "IT"
+   ],
+   "cat": "it"
+  },
+  {
+   "title": "Linux System Administrator (w/m/d) Defense Products",
+   "org": "IONOS SE",
+   "loc": "Karlsruhe",
+   "type": "abroad",
+   "src": "Arbeitnow",
+   "date": "2026-11-28",
+   "url": "https://www.arbeitnow.com/jobs/companies/ionos-se/linux-system-administrator-defense-products-karlsruhe-340416",
+   "tags": [
+    "System and Network Administration"
+   ],
+   "cat": "other"
+  },
+  {
+   "title": "Medical Research & Content Marketing (m/w/d) Praktikum",
+   "org": "GETHR",
+   "loc": "Berlin",
+   "type": "abroad",
+   "src": "Arbeitnow",
+   "date": "2026-11-28",
+   "url": "https://www.arbeitnow.com/jobs/companies/gethr/medical-research-content-marketing-praktikum-berlin-372524",
+   "tags": [
+    "Social Media Manager"
+   ],
+   "cat": "other"
+  },
+  {
+   "title": "Creative Content – Ästhetik & Longevity (m/w/d) Pflichtpraktikum",
+   "org": "GETHR",
+   "loc": "Berlin",
+   "type": "abroad",
+   "src": "Arbeitnow",
+   "date": "2026-11-28",
+   "url": "https://www.arbeitnow.com/jobs/companies/gethr/creative-content-asthetik-longevity-pflichtpraktikum-berlin-266836",
+   "tags": [
+    "Social Media Manager"
+   ],
+   "cat": "other"
+  },
+  {
+   "title": "B2B Marketing Manager (m/w/d) – Leadgenerierung für Shopify & E-Commerce",
+   "org": "ABxpert GmbH",
+   "loc": "Berlin",
+   "type": "abroad",
+   "src": "Arbeitnow",
+   "date": "2026-11-28",
+   "url": "https://www.arbeitnow.com/jobs/companies/abxpert-gmbh/b2b-marketing-manager-leadgenerierung-fur-shopify-e-commerce-berlin-362985",
+   "tags": [
+    "Remote",
+    "Marketing Manager"
+   ],
+   "cat": "other"
+  },
+  {
+   "title": "Social Media & Content Creation Pflichtpraktikum",
+   "org": "GETHR",
+   "loc": "Berlin",
+   "type": "abroad",
+   "src": "Arbeitnow",
+   "date": "2026-11-28",
+   "url": "https://www.arbeitnow.com/jobs/companies/gethr/social-media-content-creation-pflichtpraktikum-berlin-170386",
+   "tags": [
+    "Social Media Manager"
+   ],
+   "cat": "other"
+  },
+  {
+   "title": "Pflichtpraktikum Content Marketing & Medical Writing (m/w/d)",
+   "org": "GETHR",
+   "loc": "Berlin",
+   "type": "abroad",
+   "src": "Arbeitnow",
+   "date": "2026-11-28",
+   "url": "https://www.arbeitnow.com/jobs/companies/gethr/pflichtpraktikum-content-marketing-medical-writing-berlin-334531",
+   "tags": [
+    "Social Media Manager"
+   ],
+   "cat": "other"
+  },
+  {
+   "title": "Solutions Engineer: ERP Integrations Expert (d/f/m)",
+   "org": "Luminovo GmbH",
+   "loc": "🇪🇺 Europe (remote)",
+   "type": "abroad",
+   "src": "Arbeitnow",
+   "date": "2026-11-28",
+   "url": "https://www.arbeitnow.com/jobs/companies/luminovo-gmbh/remote-solutions-engineer-erp-integrations-expert-149931",
+   "tags": [
+    "Revenue"
+   ],
+   "cat": "it"
+  },
+  {
+   "title": "Partnership Lead | German Market (Berlin)",
+   "org": "Lexroom",
+   "loc": "Berlin",
+   "type": "abroad",
+   "src": "Arbeitnow",
+   "date": "2026-11-28",
+   "url": "https://www.arbeitnow.com/jobs/companies/lexroom/partnership-lead-german-market-berlin-140324",
+   "tags": [
+    "Partnership"
+   ],
+   "cat": "other"
+  },
+  {
+   "title": "Senior Strategic Procurement Engineer (m/f/d)",
+   "org": "TYTAN Technologies GmbH",
+   "loc": "Munich, Bayern, Germany",
+   "type": "abroad",
+   "src": "Arbeitnow",
+   "date": "2026-11-28",
+   "url": "https://www.arbeitnow.com/jobs/companies/tytan-technologies-gmbh/senior-strategic-procurement-engineer-munich-26119",
+   "tags": [
+    "Operations"
+   ],
+   "cat": "it"
+  },
+  {
+   "title": "Praktikant*in Brand & Product Marketing (m/w/d)",
+   "org": "Amperecloud GmbH",
+   "loc": "Berlin , Berlin, Germany",
+   "type": "abroad",
+   "src": "Arbeitnow",
+   "date": "2026-11-28",
+   "url": "https://www.arbeitnow.com/jobs/companies/amperecloud-gmbh/praktikantin-brand-product-marketing-berlin-160456",
+   "tags": [
+    "Marketing"
+   ],
+   "cat": "other"
   },
   {
    "title": "Software Engineer (m/w/d) Backend, Security und Infrastruktur, 100 % remote",
@@ -1813,7 +1854,7 @@
   {
    "title": "Senior Frontend Developer React/TypeScript – Designsystem, Web Components, Barrierefreiheit (m/w/d)",
    "org": "Rockstardevelopers GmbH",
-   "loc": "Stuttgart",
+   "loc": "Berlin",
    "type": "abroad",
    "src": "Arbeitnow",
    "date": "2026-11-28",
@@ -2368,222 +2409,207 @@
    "cat": "other"
   },
   {
-   "title": "DevOps/ML Engineer (m/f/d)",
-   "org": "Machine Learning Reply",
-   "loc": "Munich, Bayern, Germany",
-   "type": "abroad",
-   "src": "Arbeitnow",
+   "title": "Senior Data Engineer - Real Estate",
+   "org": "Truelogic Software",
+   "loc": "Latin America",
+   "type": "remote",
+   "src": "RemoteOK",
    "date": "2026-11-28",
-   "url": "https://www.arbeitnow.com/jobs/companies/machine-learning-reply/devops-ml-engineer-munich-426412",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-data-engineer-real-estate-truelogic-software-1138237",
    "tags": [
-    "Machine Learning Engineering"
+    "exec"
    ],
    "cat": "it"
   },
   {
-   "title": "Senior Backend Engineer (Kotlin) - Cards",
-   "org": "SumUp",
-   "loc": "Berlin, Germany",
-   "type": "abroad",
-   "src": "Arbeitnow",
+   "title": "Senior Data Engineer - Real Estate - Brazil",
+   "org": "Truelogic Software",
+   "loc": "Latin America",
+   "type": "remote",
+   "src": "RemoteOK",
    "date": "2026-11-28",
-   "url": "https://www.arbeitnow.com/jobs/companies/sumup/senior-backend-engineer-kotlin-cards-berlin-317120",
-   "tags": [],
-   "cat": "it"
-  },
-  {
-   "title": "Ehrenamtliche/r Mitarbeiter:innen Projektmanagement Städtepartnerschaften (m/w/d) für \"Live Peace\"",
-   "org": "Go For Climate e.V.",
-   "loc": "Beckingen",
-   "type": "abroad",
-   "src": "Arbeitnow",
-   "date": "2026-11-28",
-   "url": "https://www.arbeitnow.com/jobs/companies/go-for-climate-ev/ehrenamtliche-r-mitarbeiterinnen-projektmanagement-stadtepartnerschaften-fur-live-peace-beckingen-318471",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-data-engineer-real-estate-brazil-truelogic-software-1138236",
    "tags": [
-    "Remote",
-    "Business Development"
-   ],
-   "cat": "other"
-  },
-  {
-   "title": "Forward Deployed Engineer",
-   "org": "Auterion",
-   "loc": "Munich",
-   "type": "abroad",
-   "src": "Arbeitnow",
-   "date": "2026-11-28",
-   "url": "https://www.arbeitnow.com/jobs/companies/auterion/forward-deployed-engineer-munich-241073",
-   "tags": [
-    "Engineering"
+    "exec"
    ],
    "cat": "it"
   },
   {
-   "title": "Senior Project Manager (m/w/d) – SaaS Healthcare",
-   "org": "Intus Workforce Solutions B.V.",
-   "loc": "Berlin, Berlin, Germany",
-   "type": "abroad",
-   "src": "Arbeitnow",
+   "title": "Lead Product Manager, Financial Institutions",
+   "org": "TRM Labs",
+   "loc": "US Only",
+   "type": "remote",
+   "src": "RemoteOK",
    "date": "2026-11-28",
-   "url": "https://www.arbeitnow.com/jobs/companies/intus-workforce-solutions-bv/senior-project-manager-saas-healthcare-berlin-264597",
+   "url": "https://remoteOK.com/remote-jobs/remote-lead-product-manager-financial-institutions-trm-labs-1138235",
    "tags": [
-    "Swisio"
+    "product"
    ],
    "cat": "other"
   },
   {
-   "title": "Java Software Engineer (m/w/d)",
-   "org": "Intus Workforce Solutions B.V.",
-   "loc": "Berlin, Berlin, Germany",
-   "type": "abroad",
-   "src": "Arbeitnow",
+   "title": "Senior Product Manager, Offers & Loyalty Partnerships",
+   "org": "Hopper",
+   "loc": "Canada Only",
+   "type": "remote",
+   "src": "RemoteOK",
    "date": "2026-11-28",
-   "url": "https://www.arbeitnow.com/jobs/companies/intus-workforce-solutions-bv/java-software-engineer-berlin-308317",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-offers-loyalty-partnerships-hopper-1138234",
    "tags": [
-    "Swisio"
+    "product"
+   ],
+   "cat": "other"
+  },
+  {
+   "title": "Threat Intelligence Analyst, Crypto (Transnational Crime Organizations)",
+   "org": "TRM Labs",
+   "loc": "US Only",
+   "type": "remote",
+   "src": "RemoteOK",
+   "date": "2026-11-28",
+   "url": "https://remoteOK.com/remote-jobs/remote-threat-intelligence-analyst-crypto-transnational-crime-organizations-trm-labs-1138233",
+   "tags": [
+    "programming"
    ],
    "cat": "it"
   },
   {
-   "title": "(Senior) Technical Partnerships Manager - Corporate Travel (all genders)",
-   "org": "Distribusion Technologies",
-   "loc": "Berlin, Berlin, Germany",
-   "type": "abroad",
-   "src": "Arbeitnow",
+   "title": "Senior AI Infrastructure Systems Engineer (R&D / GPU / AI)",
+   "org": "Nebius",
+   "loc": "Europe",
+   "type": "remote",
+   "src": "Jobicy",
    "date": "2026-11-28",
-   "url": "https://www.arbeitnow.com/jobs/companies/distribusion-technologies/senior-technical-partnerships-manager-corporate-travel-all-genders-berlin-463235",
+   "url": "https://jobicy.com/jobs/164721-senior-ai-infrastructure-systems-engineer-r-d-gpu-ai",
    "tags": [
-    "Partnerships"
+    "DevOps & Infrastructure",
+    "Full-Time"
+   ],
+   "cat": "it"
+  },
+  {
+   "title": "Sales Development Representative (Permanent work from home)",
+   "org": "Lightspeed Commerce",
+   "loc": "Philippines",
+   "type": "remote",
+   "src": "Jobicy",
+   "date": "2026-11-28",
+   "url": "https://jobicy.com/jobs/164720-sales-development-representative-permanent-work-from-home",
+   "tags": [
+    "Sales",
+    "Full-Time"
    ],
    "cat": "other"
   },
   {
-   "title": "Fachinformatiker Systemintegration (m/w/d)",
-   "org": "Lamm HR GmbH",
-   "loc": "Zell, Rheinland-Pfalz, Deutschland",
-   "type": "abroad",
-   "src": "Arbeitnow",
+   "title": "Partner Solutions Architect",
+   "org": "Nebius",
+   "loc": "Europe",
+   "type": "remote",
+   "src": "Jobicy",
    "date": "2026-11-28",
-   "url": "https://www.arbeitnow.com/jobs/companies/lamm-hr-gmbh/fachinformatiker-systemintegration-zell-305956",
+   "url": "https://jobicy.com/jobs/164719-partner-solutions-architect-3",
    "tags": [
-    "IT"
+    "Business Development",
+    "Full-Time"
    ],
    "cat": "other"
   },
   {
-   "title": "SPS-Programmierer (m/w/d) Twincat-3",
-   "org": "Lamm HR GmbH",
-   "loc": "Mannheim, Rheinland-Pfalz, Deutschland",
-   "type": "abroad",
-   "src": "Arbeitnow",
+   "title": "Actuary, UK",
+   "org": "Lemonade",
+   "loc": "UK",
+   "type": "remote",
+   "src": "Jobicy",
    "date": "2026-11-28",
-   "url": "https://www.arbeitnow.com/jobs/companies/lamm-hr-gmbh/sps-programmierer-twincat-3-mannheim-360945",
+   "url": "https://jobicy.com/jobs/164718-actuary-uk-3",
    "tags": [
-    "IT"
-   ],
-   "cat": "other"
-  },
-  {
-   "title": "Project Manager (m/f/d)",
-   "org": "Statista",
-   "loc": "Hamburg",
-   "type": "abroad",
-   "src": "Arbeitnow",
-   "date": "2026-11-28",
-   "url": "https://www.arbeitnow.com/jobs/companies/statista/project-manager-hamburg-285210",
-   "tags": [
-    "Revenue"
-   ],
-   "cat": "other"
-  },
-  {
-   "title": "Working Student Finance (f/m/d)",
-   "org": "Moss",
-   "loc": "Berlin",
-   "type": "abroad",
-   "src": "Arbeitnow",
-   "date": "2026-11-28",
-   "url": "https://www.arbeitnow.com/jobs/companies/moss/working-student-finance-berlin-394263",
-   "tags": [
-    "Enablement"
+    "Finance & Accounting",
+    "Full-Time"
    ],
    "cat": "bank"
   },
   {
-   "title": "Forward Deployed Engineer",
-   "org": "Rematiq Gmbh",
-   "loc": "Berlin",
-   "type": "abroad",
-   "src": "Arbeitnow",
+   "title": "Director, Power Procurement",
+   "org": "Nebius",
+   "loc": "Europe",
+   "type": "remote",
+   "src": "Jobicy",
    "date": "2026-11-28",
-   "url": "https://www.arbeitnow.com/jobs/companies/rematiq-gmbh/forward-deployed-engineer-berlin-424002",
+   "url": "https://jobicy.com/jobs/164717-director-power-procurement",
    "tags": [
-    "Tech"
+    "Product & Operations",
+    "Full-Time"
+   ],
+   "cat": "other"
+  },
+  {
+   "title": "Staff Software Engineer",
+   "org": "Pleo",
+   "loc": "Denmark, Germany, Netherlands, Portugal, Spain, UK",
+   "type": "remote",
+   "src": "Jobicy",
+   "date": "2026-11-28",
+   "url": "https://jobicy.com/jobs/164716-staff-software-engineer-20",
+   "tags": [
+    "Software Engineering",
+    "Full-Time"
    ],
    "cat": "it"
   },
   {
-   "title": "Implementation Specialist",
-   "org": "Hawk",
-   "loc": "Munich",
-   "type": "abroad",
-   "src": "Arbeitnow",
+   "title": "Actuarial Associate, UK",
+   "org": "Lemonade",
+   "loc": "UK",
+   "type": "remote",
+   "src": "Jobicy",
    "date": "2026-11-28",
-   "url": "https://www.arbeitnow.com/jobs/companies/hawk/implementation-specialist-munich-114896",
+   "url": "https://jobicy.com/jobs/164715-actuarial-associate-uk-4",
    "tags": [
-    "Customer"
+    "Finance & Accounting",
+    "Full-Time"
+   ],
+   "cat": "bank"
+  },
+  {
+   "title": "Email Deliverability Consultant",
+   "org": "Braze",
+   "loc": "France",
+   "type": "remote",
+   "src": "Jobicy",
+   "date": "2026-11-28",
+   "url": "https://jobicy.com/jobs/164714-email-deliverability-consultant",
+   "tags": [
+    "Customer Support & Success",
+    "Full-Time"
    ],
    "cat": "other"
   },
   {
-   "title": "Senior Financial Systems Engineer (m/f/d)",
-   "org": "Berlitz",
-   "loc": "Germany Remote",
-   "type": "abroad",
-   "src": "Arbeitnow",
+   "title": "Account Executive, Enterprise - Financial Services",
+   "org": "Braze",
+   "loc": "Australia",
+   "type": "remote",
+   "src": "Jobicy",
    "date": "2026-11-28",
-   "url": "https://www.arbeitnow.com/jobs/companies/berlitz/remote-senior-financial-systems-engineer-9820",
+   "url": "https://jobicy.com/jobs/164713-account-executive-enterprise-financial-services-2",
    "tags": [
-    "Engineering"
-   ],
-   "cat": "it"
-  },
-  {
-   "title": "Key Account Success Consultant (x/f/m)",
-   "org": "Doctolib",
-   "loc": "Berlin",
-   "type": "abroad",
-   "src": "Arbeitnow",
-   "date": "2026-11-28",
-   "url": "https://www.arbeitnow.com/jobs/companies/doctolib/key-account-success-consultant-berlin-321126",
-   "tags": [
-    "Sales"
+    "Sales",
+    "Full-Time"
    ],
    "cat": "other"
   },
   {
-   "title": "Praktikum Sales Development Representative (SDR) – Hospital Sales (x/f/m)",
-   "org": "Doctolib",
-   "loc": "Berlin",
-   "type": "abroad",
-   "src": "Arbeitnow",
+   "title": "Sales Manager - France",
+   "org": "Cloudbeds",
+   "loc": "France",
+   "type": "remote",
+   "src": "Jobicy",
    "date": "2026-11-28",
-   "url": "https://www.arbeitnow.com/jobs/companies/doctolib/praktikum-sales-development-representative-sdr-hospital-sales-berlin-75330",
+   "url": "https://jobicy.com/jobs/164712-sales-manager-france",
    "tags": [
-    "Sales"
-   ],
-   "cat": "other"
-  },
-  {
-   "title": "IT Working Student",
-   "org": "Kertos",
-   "loc": "Munich",
-   "type": "abroad",
-   "src": "Arbeitnow",
-   "date": "2026-11-28",
-   "url": "https://www.arbeitnow.com/jobs/companies/kertos/it-working-student-munich-165542",
-   "tags": [
-    "Product & Tech"
+    "Sales",
+    "Full-Time"
    ],
    "cat": "other"
   },
@@ -3148,142 +3174,15 @@
    "cat": "it"
   },
   {
-   "title": "Clinical Research Associate II/ Senior Clinical Research Associate",
-   "org": "Precision Medicine Group",
-   "loc": "France",
+   "title": "Data Scientist, Enterprise Analytics",
+   "org": "GitLab",
+   "loc": "UK Only",
    "type": "remote",
-   "src": "Jobicy",
-   "date": "2026-11-28",
-   "url": "https://jobicy.com/jobs/164669-clinical-research-associate-ii-senior-clinical-research-associate-2",
+   "src": "RemoteOK",
+   "date": "2026-11-27",
+   "url": "https://remoteOK.com/remote-jobs/remote-data-scientist-enterprise-analytics-gitlab-1138232",
    "tags": [
-    "Healthcare & Medical",
-    "Full-Time"
-   ],
-   "cat": "other"
-  },
-  {
-   "title": "Customer Success Manager - Nordic Speaker",
-   "org": "Instructure",
-   "loc": "Sweden",
-   "type": "remote",
-   "src": "Jobicy",
-   "date": "2026-11-28",
-   "url": "https://jobicy.com/jobs/164667-customer-success-manager-nordic-speaker",
-   "tags": [
-    "Customer Support & Success",
-    "Full-Time"
-   ],
-   "cat": "other"
-  },
-  {
-   "title": "Field Marketing Manager - UK & Ireland (Maternity Cover)",
-   "org": "Five9",
-   "loc": "Ireland, UK",
-   "type": "remote",
-   "src": "Jobicy",
-   "date": "2026-11-28",
-   "url": "https://jobicy.com/jobs/164666-field-marketing-manager-uk-ireland-maternity-cover",
-   "tags": [
-    "Marketing & Sales",
-    "Contract"
-   ],
-   "cat": "other"
-  },
-  {
-   "title": "Staff Developer Relations Engineer",
-   "org": "Chainguard",
-   "loc": "Europe, USA",
-   "type": "remote",
-   "src": "Jobicy",
-   "date": "2026-11-28",
-   "url": "https://jobicy.com/jobs/164665-staff-developer-relations-engineer",
-   "tags": [
-    "Marketing & Sales",
-    "Full-Time"
-   ],
-   "cat": "it"
-  },
-  {
-   "title": "Data Engineer, AI & Analytics (Remote - Contractor)",
-   "org": "Masabi",
-   "loc": "Poland",
-   "type": "remote",
-   "src": "Jobicy",
-   "date": "2026-11-28",
-   "url": "https://jobicy.com/jobs/164664-data-engineer-ai-analytics-remote-contractor",
-   "tags": [
-    "Data Science & Analytics",
-    "Contract"
-   ],
-   "cat": "it"
-  },
-  {
-   "title": "AI Engineer (Remote - Contractor)",
-   "org": "Masabi",
-   "loc": "Romania",
-   "type": "remote",
-   "src": "Jobicy",
-   "date": "2026-11-28",
-   "url": "https://jobicy.com/jobs/164663-ai-engineer-remote-contractor",
-   "tags": [
-    "Software Engineering",
-    "Contract"
-   ],
-   "cat": "it"
-  },
-  {
-   "title": "Strategic Account Executive, Transportation and Logistics",
-   "org": "Databricks",
-   "loc": "Denmark",
-   "type": "remote",
-   "src": "Jobicy",
-   "date": "2026-11-28",
-   "url": "https://jobicy.com/jobs/164662-strategic-account-executive-transportation-and-logistics-2",
-   "tags": [
-    "Sales",
-    "Full-Time"
-   ],
-   "cat": "other"
-  },
-  {
-   "title": "Data Engineer, AI & Analytics (FTC)",
-   "org": "Masabi",
-   "loc": "UK",
-   "type": "remote",
-   "src": "Jobicy",
-   "date": "2026-11-28",
-   "url": "https://jobicy.com/jobs/164661-data-engineer-ai-analytics-ftc",
-   "tags": [
-    "Data Science & Analytics",
-    "Full-Time"
-   ],
-   "cat": "it"
-  },
-  {
-   "title": "Lakebase Sales Specialist, Nordics",
-   "org": "Databricks",
-   "loc": "Denmark",
-   "type": "remote",
-   "src": "Jobicy",
-   "date": "2026-11-28",
-   "url": "https://jobicy.com/jobs/164660-lakebase-sales-specialist-nordics-2",
-   "tags": [
-    "Sales",
-    "Full-Time"
-   ],
-   "cat": "other"
-  },
-  {
-   "title": "AI Engineer (FTC)",
-   "org": "Masabi",
-   "loc": "UK",
-   "type": "remote",
-   "src": "Jobicy",
-   "date": "2026-11-28",
-   "url": "https://jobicy.com/jobs/164659-ai-engineer-ftc",
-   "tags": [
-    "Software Engineering",
-    "Contract"
+    "programming"
    ],
    "cat": "it"
   },
@@ -3468,84 +3367,6 @@
     "customer support"
    ],
    "cat": "other"
-  },
-  {
-   "title": "Subsidiary General Ledger Accountant",
-   "org": "Vultr",
-   "loc": "US Only",
-   "type": "remote",
-   "src": "RemoteOK",
-   "date": "2026-11-27",
-   "url": "https://remoteOK.com/remote-jobs/remote-subsidiary-general-ledger-accountant-vultr-1138214",
-   "tags": [
-    "programming"
-   ],
-   "cat": "other"
-  },
-  {
-   "title": "Founding Engineer",
-   "org": "3Y Health",
-   "loc": "Canada Only",
-   "type": "remote",
-   "src": "RemoteOK",
-   "date": "2026-11-27",
-   "url": "https://remoteOK.com/remote-jobs/remote-founding-engineer-3y-health-1138213",
-   "tags": [
-    "programming"
-   ],
-   "cat": "it"
-  },
-  {
-   "title": "Senior Software Engineer",
-   "org": "3Y Health",
-   "loc": "Canada Only",
-   "type": "remote",
-   "src": "RemoteOK",
-   "date": "2026-11-27",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-3y-health-1138212",
-   "tags": [
-    "programming"
-   ],
-   "cat": "it"
-  },
-  {
-   "title": "Software Engineer - Backend",
-   "org": "Sardine",
-   "loc": "Asia",
-   "type": "remote",
-   "src": "RemoteOK",
-   "date": "2026-11-27",
-   "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-backend-sardine-1138211",
-   "tags": [
-    "programming"
-   ],
-   "cat": "it"
-  },
-  {
-   "title": "Manager, DC Commercial Diligence",
-   "org": "Vultr",
-   "loc": "US Only",
-   "type": "remote",
-   "src": "RemoteOK",
-   "date": "2026-11-27",
-   "url": "https://remoteOK.com/remote-jobs/remote-manager-dc-commercial-diligence-vultr-1138210",
-   "tags": [
-    "programming"
-   ],
-   "cat": "other"
-  },
-  {
-   "title": "Senior Forward Deployed Engineer (United States)",
-   "org": "Coder Technologies Inc.",
-   "loc": "US Only",
-   "type": "remote",
-   "src": "RemoteOK",
-   "date": "2026-11-27",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-forward-deployed-engineer-united-states-coder-technologies-inc-1138209",
-   "tags": [
-    "programming"
-   ],
-   "cat": "it"
   }
  ]
 }
