@@ -1,7 +1,46 @@
 {
- "updated": "2026-12-20T21:37:58.362Z",
- "count": 258,
+ "updated": "2026-12-21T05:42:41.160Z",
+ "count": 259,
  "items": [
+  {
+   "title": "এনএসআই নিয়োগ বিজ্ঞপ্তি ২০২৬",
+   "org": "EyeNews.news",
+   "loc": "বাংলাদেশ",
+   "type": "bd",
+   "src": "নিয়োগ সংবাদ",
+   "date": "2026-12-21",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE95N0R6NC1CSHJCdDJSczUzcGEzME1tdTd5ZDlCdlEzdjBlOHZORVJuWHVtXzd2R2tDX2JNRlgzLU1kSm5udWRKZEpXNGV0ZWhXQWJHWHZENA?oc=5",
+   "tags": [
+    "সংবাদ"
+   ],
+   "cat": "other"
+  },
+  {
+   "title": "ওয়ান ব্যাংকে নতুন নিয়োগ বিজ্ঞপ্তি প্রকাশ, কর্মস্থল চট্টগ্রাম-ঢাকা",
+   "org": "dhakapost.com",
+   "loc": "বাংলাদেশ",
+   "type": "bd",
+   "src": "নিয়োগ সংবাদ",
+   "date": "2026-12-21",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4bVlHTzFMNXpDU0xxWHVXZkxHdzNISGhTcmIwVHFLQjNLOEtUQ3V2bkhpVllnWnV1NTA3dHBVbTA3T2tuVE1FbnYwUWhibEM2dm5kY2wwUQ?oc=5",
+   "tags": [
+    "সংবাদ"
+   ],
+   "cat": "bank"
+  },
+  {
+   "title": "অ্যাসিস্ট্যান্ট অফিসার পদে চাকরি দেবে সেভ দ্য চিলড্রেন",
+   "org": "Dhaka Mail",
+   "loc": "বাংলাদেশ",
+   "type": "bd",
+   "src": "নিয়োগ সংবাদ",
+   "date": "2026-12-21",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB2YklLNmhnZFNMdGp2V1c3Q3RaN0ZSckhjY1NUTHZxSjliYXNEeGtZV1phQ004NFo5RTFVSDYxRzFGRldTQUlfd3VLd0otNFhiWHVpZXhoNA?oc=5",
+   "tags": [
+    "সংবাদ"
+   ],
+   "cat": "other"
+  },
   {
    "title": "১৪০৪ জনকে নিয়োগ দেবে ডিএনসিসি, আবেদন ফি ছাড়াই চাকরির সুযোগ",
    "org": "Jagonews24",
@@ -68,6 +107,19 @@
    "cat": "ngo"
   },
   {
+   "title": "ময়নামতি মিশন স্কুল অ্যান্ড কলেজে সহকারী শিক্ষক নিয়োগ",
+   "org": "Dainik Shiksha",
+   "loc": "বাংলাদেশ",
+   "type": "bd",
+   "src": "নিয়োগ সংবাদ",
+   "date": "2026-12-20",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORGNlbFJNMFdKa3BESWRLbWhBdkxNaC1lb2g4cEZTM09UVFdzTWU3QnBwQ05FZkVENm5YOWJUaDE2T0g1RG1UMmZ3Y3VGWVoyWXhkT0dRWmk5WWJsR3RKN09xb2ZiZjFhVWFDcXNodzBmQTNJZk9BOEQzWkNRYVZ6TTlwUzQyR0U4NmNrcjFDZ2dtRDdJWi1RQWNGYm0zYXlCSmJLaHUzYlk4R3JSZXJNb1VrQ3FiRzdfUlE?oc=5",
+   "tags": [
+    "সংবাদ"
+   ],
+   "cat": "edu"
+  },
+  {
    "title": "ইনজিনিয়ারিং ইউনিভার্সিটি গার্লস স্কুল অ্যান্ড কলেজে শিক্ষক নিয়োগ",
    "org": "Dainik Shiksha",
    "loc": "বাংলাদেশ",
@@ -118,6 +170,19 @@
     "সংবাদ"
    ],
    "cat": "govt"
+  },
+  {
+   "title": "৭৪৬ জনকে নিয়োগ দেবে এনএসআই, এসএসসি পাসে আবেদন",
+   "org": "Jagonews24",
+   "loc": "বাংলাদেশ",
+   "type": "bd",
+   "src": "নিয়োগ সংবাদ",
+   "date": "2026-12-19",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9IRUxkcmJPckxmdm5ZWXhMRkJBV2dmRmYzQllUZ2RUMFRKODdlaXA1Q3Blc2JOVDZLNjNyOXBxRmtkSXg3NEF1dDNoajZtdXB4YXctMG50eXFzZVdpRnc?oc=5",
+   "tags": [
+    "সংবাদ"
+   ],
+   "cat": "other"
   },
   {
    "title": "স্বাস্থ্য অধিদপ্তরের নবম গ্রেডের চাকরির পরীক্ষা ১২ জানুয়ারি",
@@ -172,13 +237,13 @@
    "cat": "bank"
   },
   {
-   "title": "প্রাইম ব্যাংকের নিয়োগ বিজ্ঞপ্তি, কর্মস্থল ঢাকা",
-   "org": "Ekushey Sangbad",
+   "title": "ওয়ান ব্যাংকে চাকরি, আবেদন শেষ ২৪ ডিসেম্বর",
+   "org": "dhakapost.com",
    "loc": "বাংলাদেশ",
    "type": "bd",
    "src": "নিয়োগ সংবাদ",
    "date": "2026-12-19",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5vb3hGaVcxVEdoRDhHTEJIMUVycEhSSzF1d1RTcExfMXhsNHowNGx5SElYSGQxNU9YdVVKSURINDYxT0pHVnUtUHVwSWxiV0k5dmRrdFVIU1hBUlIyd05Pag?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9VVVY3V0NKTTJfVUdOb3BxUFdjRnd5dzZIR1ZrUHliZm1RTkplRVI2djJrYWhPOVFtUTQ2RHU0S2JsSW9aWjZpQmtvSXhQVHdPWGpKN3VIUQ?oc=5",
    "tags": [
     "সংবাদ"
    ],
@@ -196,6 +261,19 @@
     "সংবাদ"
    ],
    "cat": "govt"
+  },
+  {
+   "title": "আল-আরাফাহ ইসলামী ব্যাংকে নিয়োগ, থাকছে না বয়সসীমা",
+   "org": "Jagonews24",
+   "loc": "বাংলাদেশ",
+   "type": "bd",
+   "src": "নিয়োগ সংবাদ",
+   "date": "2026-12-18",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9FYlVQNThxck02a0ZfTmFJZF9BU1BvWktPOXBoQ2VUeVhUWTAzTTJUbzlYU2M0ajBfVFVGVEpsOE45bk5kWmlESHNnNkdFMV9HRU1vZU9Xd1RSbWN6NWc?oc=5",
+   "tags": [
+    "সংবাদ"
+   ],
+   "cat": "bank"
   },
   {
    "title": "অ্যাসিস্ট্যান্ট ডিরেক্টর পদে জনবল নেবে আশা এনজিও",
@@ -328,6 +406,19 @@
    "cat": "bank"
   },
   {
+   "title": "'আপাতত সরকারি চাকরিতে প্রবেশ ও অবসরের বয়স বাড়ানোর চিন্তা সরকারের নেই'",
+   "org": "Dainik Shiksha",
+   "loc": "বাংলাদেশ",
+   "type": "bd",
+   "src": "নিয়োগ সংবাদ",
+   "date": "2026-12-17",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxORUM3WjJMcjBFbkUyTl9GeGhSWUhHSWV4ZlZlc3VRVkp6UzA1UVZGSlpxemNPWUlEdERsLXlxcDk4Q2xLTks4S0VmckZGaEMzU0xOSnRydmFvcFF1SGtYT013ZVNKT0hWc3dKNE5tQzZldlpfVWlIOTg0RWd3VEROYnZwd2ViNk5oT29xbExRQlhGZGk3aDdmcTZrRVFhX3JockhOQmo0U3RFTnpWVkFsbElsdWc5N2h0cXItZ3RsWXJzQVJUczlTSmYxc2ptMm8zYmpsakp5bFJqZlVkVU1nRk1VMk50TDIzLU5uZjVYa01VblNQQ1BnUldhVGNLdw?oc=5",
+   "tags": [
+    "সংবাদ"
+   ],
+   "cat": "govt"
+  },
+  {
    "title": "ব্যাংক এশিয়ার নিয়োগ বিজ্ঞপ্তি, থাকতে হবে স্নাতক পাস",
    "org": "Jagonews24",
    "loc": "বাংলাদেশ",
@@ -341,19 +432,6 @@
    "cat": "bank"
   },
   {
-   "title": "ব্র্যাক ব্যাংকে নিয়োগ বিজ্ঞপ্তি, আবেদন শেষ ২২ ডিসেম্বর",
-   "org": "Newszonebd",
-   "loc": "বাংলাদেশ",
-   "type": "bd",
-   "src": "নিয়োগ সংবাদ",
-   "date": "2026-12-17",
-   "url": "https://news.google.com/rss/articles/CBMijgVBVV95cUxOQWMzemFMc2ViTkVIR1dSWVQyOGs4c1JqdWtxekozc3FXVEYzTFptejFMOFo4RUM3amJhOTIyTmdDSExnYjAwZnlOZWdhT1A1VTNWOXR5ZS1lZVBMbGMzQ3VoUEFiajg0RGFLd3pIUGpfMFBmblBCc2lmaTZpQkQwSTdLRkpJdEFYQjRQUmljWFdEVmt5Z0dRSTFRcmk2c1dma1J6M3JTejU3OVdNRDh3QU5xcXN6TU9RQlFnT3NKZzdVYWhtd3pjZWxrMGNObU1pMDhjNFE2M09TSnpyclI5Z0hWSWxzLVdoUWJhdmhEdlg3SDk3OFM1eHg2NDY2TFdkYzhtaFgwY0h3M1pWYWthWlZaMUJkbFdCbHFyaTVkWE1GNFR2Z0JPZGkzSGVaUlJPSzIzd0ZPMWdEUHhFbW8tMXBOZWVHRlpQVk9WdzhfNm4xSExRWEkzcUVTaFh1b1UyYWU4ZTdQcWtBWndUamJmWDE2Q014OHhPZHVBSmg0Q2lZbnViTExMNk1XbmZRZzNwMlJraEZoLWRaRnI3VnF6ZDczbzhoMkNaNVZnRHMzSWRuNUljRlgwYlZfemp5c2JVWXJpTFNQZFNhRDI4VWprUXpqbVVLLUVJc0R1NWtsRXZEX2haNUNGXy1SQXBFSkFrN3F2TGc0Ynh1RTFpYTV4SEtQTTczeG9wS21rNFg1UVlJTzZTazd0TEFQWnY3b1E5dG1LemJKZzA3enBZckJ5VjU5S3ZHejBBRGowNzFJa2JWdXdHV1JveWltanIwcHlsUUgwc3dwT2ZPLUtwcTRMOFFXN3JtdEQyZHVZUGVveDVqZHBPekUyN0xBTktkd0V1SVd1OFBlRlY1M3NQdGfSAY4FQVVfeXFMTkxhNFM1dzJzYlJmNm5OM3Z5MmxSc2hIVU5lZDVMcXBmbnZnSGJNTmsyRWsyVUFtMXd1QVhqM28xMllTVzZ4cy1YSndfdDVLZFhJN0F5TU9iZ3YxRzFZdWVvSU52aUxISVlnczd4WlIwMEFqVVRUSVFwVlJoOGF3N2JlX2JBNjNZYWtPMHNpM25GWkZQNDYwX3pLNmhiOVZhUkVmcXZFLXN1eWNVdWlXTTJWUEg0U01lTUd0TTdzekkwcGhzOExNVmNBODlVbzdlTHdPYVBvZGh3V1piSjdwd1Y3VThYajN2TlI0Qmk5VF93M1htZUxLdjFTeHRyYUZxN2ZuR25XV0ZlbzZQWWU0TTR1UjJSdkQtaDlUbUI1TjA4X0NKekhheHZfWUlOdXpiamtyNWFoR2FXSmNUV0hIRGJEeUVyaW9fY3ZsRS1tODdFQkVOVldpempsRlhQRjZud3NYLVVydGFvUjgxT0RnZTVudEZUZXRWN2hzSHllYU1fRnFBb2U1NGc1cGZWSDF0NHdrMGFWWlI0MHZUWnl6ZXFKcFF1QWRxN05naDRPZkVSMk5veHBlRlJTd0VGWXNQNkdOT0ZjY1NOV2xQN19ZVlE1TkFNeW5mcmV3OW9oYm1DcHUxLW5VeklteG05dEdKU0ZfT3ZFdTdmWkxDbGg5X2gxdnQtemZZSGxmWTJiaHRGbVdybXpWNkVHV0xvTnVzb1FzUTdVeFlSUGxEbGh0X0Z1ZGYtRlFTS3VDbjJ3Z3BYSFZmb0xpRThqWXhmLXczRUlJNm5nZnVUX2JFNVl0dmFpNWZqWllOcU5OR29abVNaQUxmVS00VDNZUjAwb3pKTUNIYXU1NWdhUzROempn?oc=5",
-   "tags": [
-    "সংবাদ"
-   ],
-   "cat": "bank"
-  },
-  {
    "title": "প্রাইম ব্যাংকের নিয়োগ বিজ্ঞপ্তি, থাকছে না বয়সসীমা",
    "org": "Jagonews24",
    "loc": "বাংলাদেশ",
@@ -361,6 +439,19 @@
    "src": "নিয়োগ সংবাদ",
    "date": "2026-12-17",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ZeEd2cERwTVlCUFczVFk4ZGlCd1JUT1pLMUczcllRR2w3aGJqSW9ENzJfRUJ4aHk0OTBfRlIxdHg1Ry0yMGZ6ZlkwN3dOb1VfTFhXT3ZUZVRNNDB6aHc?oc=5",
+   "tags": [
+    "সংবাদ"
+   ],
+   "cat": "bank"
+  },
+  {
+   "title": "ব্র্যাক ব্যাংকে নিয়োগ বিজ্ঞপ্তি, আবেদন শেষ ২২ ডিসেম্বর",
+   "org": "Newszonebd",
+   "loc": "বাংলাদেশ",
+   "type": "bd",
+   "src": "নিয়োগ সংবাদ",
+   "date": "2026-12-17",
+   "url": "https://news.google.com/rss/articles/CBMijgVBVV95cUxOQWMzemFMc2ViTkVIR1dSWVQyOGs4c1JqdWtxekozc3FXVEYzTFptejFMOFo4RUM3amJhOTIyTmdDSExnYjAwZnlOZWdhT1A1VTNWOXR5ZS1lZVBMbGMzQ3VoUEFiajg0RGFLd3pIUGpfMFBmblBCc2lmaTZpQkQwSTdLRkpJdEFYQjRQUmljWFdEVmt5Z0dRSTFRcmk2c1dma1J6M3JTejU3OVdNRDh3QU5xcXN6TU9RQlFnT3NKZzdVYWhtd3pjZWxrMGNObU1pMDhjNFE2M09TSnpyclI5Z0hWSWxzLVdoUWJhdmhEdlg3SDk3OFM1eHg2NDY2TFdkYzhtaFgwY0h3M1pWYWthWlZaMUJkbFdCbHFyaTVkWE1GNFR2Z0JPZGkzSGVaUlJPSzIzd0ZPMWdEUHhFbW8tMXBOZWVHRlpQVk9WdzhfNm4xSExRWEkzcUVTaFh1b1UyYWU4ZTdQcWtBWndUamJmWDE2Q014OHhPZHVBSmg0Q2lZbnViTExMNk1XbmZRZzNwMlJraEZoLWRaRnI3VnF6ZDczbzhoMkNaNVZnRHMzSWRuNUljRlgwYlZfemp5c2JVWXJpTFNQZFNhRDI4VWprUXpqbVVLLUVJc0R1NWtsRXZEX2haNUNGXy1SQXBFSkFrN3F2TGc0Ynh1RTFpYTV4SEtQTTczeG9wS21rNFg1UVlJTzZTazd0TEFQWnY3b1E5dG1LemJKZzA3enBZckJ5VjU5S3ZHejBBRGowNzFJa2JWdXdHV1JveWltanIwcHlsUUgwc3dwT2ZPLUtwcTRMOFFXN3JtdEQyZHVZUGVveDVqZHBPekUyN0xBTktkd0V1SVd1OFBlRlY1M3NQdGfSAY4FQVVfeXFMTkxhNFM1dzJzYlJmNm5OM3Z5MmxSc2hIVU5lZDVMcXBmbnZnSGJNTmsyRWsyVUFtMXd1QVhqM28xMllTVzZ4cy1YSndfdDVLZFhJN0F5TU9iZ3YxRzFZdWVvSU52aUxISVlnczd4WlIwMEFqVVRUSVFwVlJoOGF3N2JlX2JBNjNZYWtPMHNpM25GWkZQNDYwX3pLNmhiOVZhUkVmcXZFLXN1eWNVdWlXTTJWUEg0U01lTUd0TTdzekkwcGhzOExNVmNBODlVbzdlTHdPYVBvZGh3V1piSjdwd1Y3VThYajN2TlI0Qmk5VF93M1htZUxLdjFTeHRyYUZxN2ZuR25XV0ZlbzZQWWU0TTR1UjJSdkQtaDlUbUI1TjA4X0NKekhheHZfWUlOdXpiamtyNWFoR2FXSmNUV0hIRGJEeUVyaW9fY3ZsRS1tODdFQkVOVldpempsRlhQRjZud3NYLVVydGFvUjgxT0RnZTVudEZUZXRWN2hzSHllYU1fRnFBb2U1NGc1cGZWSDF0NHdrMGFWWlI0MHZUWnl6ZXFKcFF1QWRxN05naDRPZkVSMk5veHBlRlJTd0VGWXNQNkdOT0ZjY1NOV2xQN19ZVlE1TkFNeW5mcmV3OW9oYm1DcHUxLW5VeklteG05dEdKU0ZfT3ZFdTdmWkxDbGg5X2gxdnQtemZZSGxmWTJiaHRGbVdybXpWNkVHV0xvTnVzb1FzUTdVeFlSUGxEbGh0X0Z1ZGYtRlFTS3VDbjJ3Z3BYSFZmb0xpRThqWXhmLXczRUlJNm5nZnVUX2JFNVl0dmFpNWZqWllOcU5OR29abVNaQUxmVS00VDNZUjAwb3pKTUNIYXU1NWdhUzROempn?oc=5",
    "tags": [
     "সংবাদ"
    ],
@@ -497,19 +588,6 @@
    "cat": "other"
   },
   {
-   "title": "আসছে এনটিআরসিএর নিয়োগ বিজ্ঞপ্তি, জানালেন শিক্ষামন্ত্রী",
-   "org": "Ekushey Sangbad",
-   "loc": "বাংলাদেশ",
-   "type": "bd",
-   "src": "নিয়োগ সংবাদ",
-   "date": "2026-12-17",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1tSjFoU0g0SGREaVBIOU9XdXN2eE91QURIQU04VkxkSl9aa1ZIeUhtRFFVS0hNaVJJaGZUajAwUmUtWjZFNlhhZUdLdzBXOVZVeVUyTHVGRVgtUkROZnVlWUZn?oc=5",
-   "tags": [
-    "সংবাদ"
-   ],
-   "cat": "govt"
-  },
-  {
    "title": "২৩ ক্যাম্পাস প্রতিনিধি ও ৩ জন সাব এডিটর নিয়োগ দেবে ঢাকা ডায়েরি",
    "org": "ঢাকা ডায়েরি",
    "loc": "বাংলাদেশ",
@@ -575,6 +653,19 @@
    "cat": "other"
   },
   {
+   "title": "আবুল খায়ের গ্রুপে নিয়োগ, অভিজ্ঞতা ছাড়াই চাকরি",
+   "org": "Jagonews24",
+   "loc": "বাংলাদেশ",
+   "type": "bd",
+   "src": "নিয়োগ সংবাদ",
+   "date": "2026-12-15",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvTmt4UmRTZG5TSWluX0ZQbGROWTh0a2Y1VVRET2R2Vk41TzBXdUVxbG9fWVIxcVJDbS0xc1pCQ3U4NFdvcE90WS14WUVKT2EyRVE5SE1IQmZ6bzJ4emc?oc=5",
+   "tags": [
+    "সংবাদ"
+   ],
+   "cat": "other"
+  },
+  {
    "title": "৫০তম বিসিএসে ১,৪৩৪ জনকে নিয়োগের সুপারিশ | খবর | বাংলাদেশ সংবাদ সংস্থা (বাসস)",
    "org": "Bangladesh Sangbad Sangstha (BSS)",
    "loc": "বাংলাদেশ",
@@ -627,6 +718,19 @@
    "cat": "ngo"
   },
   {
+   "title": "সেভ দ্য চিলড্রেনে নিয়োগ বিজ্ঞপ্তি, আবেদন চলবে আরও ছয়দিন",
+   "org": "dhakapost.com",
+   "loc": "বাংলাদেশ",
+   "type": "bd",
+   "src": "নিয়োগ সংবাদ",
+   "date": "2026-12-15",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1NUEh0Sk5XQ0NUd0pkM1lybFRvNkdBWWFBQVViOFdCZDFzQl9acDduX3hVU21mZ1dVTzRtcTFJOFE0RHB6V2VHMjA1eUF2UWV5WnU1anRORQ?oc=5",
+   "tags": [
+    "সংবাদ"
+   ],
+   "cat": "other"
+  },
+  {
    "title": "চাকরি হারানোর ঝুঁকি থাকলেও এআইকে সাদরে গ্রহণ ইসরাইলি সফটওয়্যার ডেভেলপারের",
    "org": "Bangladesh Sangbad Sangstha (BSS)",
    "loc": "বাংলাদেশ",
@@ -638,19 +742,6 @@
     "সংবাদ"
    ],
    "cat": "it"
-  },
-  {
-   "title": "১৯৬ জনকে নিয়োগ দেবে পরিসংখ্যান ব্যুরো, এসএসসি পাসেই আবেদন",
-   "org": "Jagonews24",
-   "loc": "বাংলাদেশ",
-   "type": "bd",
-   "src": "নিয়োগ সংবাদ",
-   "date": "2026-12-15",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Tekk1Um9tX0QwRmgzNVRpdGxTZWp2dk45aHRjLXJpNWNyUjJQbXVVZGxCU3dRMDFZTV9kMTVnem1YX3ptZFVBMVAwOC0zV1o2dXlWWl9iYVp2XzVwZUE?oc=5",
-   "tags": [
-    "সংবাদ"
-   ],
-   "cat": "other"
   },
   {
    "title": "সরকারি চাকরির সুযোগ, আবেদন ফি ৫৬ টাকা",
@@ -677,19 +768,6 @@
     "সংবাদ"
    ],
    "cat": "other"
-  },
-  {
-   "title": "সাধারণ বীমা করপোরেশনে বিভিন্ন গ্রেডে নিয়োগ, পদ ১৯৯",
-   "org": "প্রথম আলো",
-   "loc": "বাংলাদেশ",
-   "type": "bd",
-   "src": "নিয়োগ সংবাদ",
-   "date": "2026-12-14",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0wa1JLM0VoVW9QNENtQlkwdTllQ0FuMlg0RENEWW9wMUE0SGZmb3A3RlZzWlFtcXo5cUQ0dnlpZHMwT2ZMVF9aSUVuemZleTBxTzdTbnp6cERRNmtrZXJwLXRhMjdJQQ?oc=5",
-   "tags": [
-    "সংবাদ"
-   ],
-   "cat": "bank"
   },
   {
    "title": "রেড ক্রিসেন্টে চাকরি, অনলাইনে আবেদন ২০ ডিসেম্বর পর্যন্ত",
@@ -809,17 +887,30 @@
    "cat": "other"
   },
   {
-   "title": "ইস্টার্ন ব্যাংকে নিয়োগ, অভিজ্ঞতা ছাড়াই চাকরির সুযোগ",
+   "title": "নাবিল গ্রুপের নিয়োগ বিজ্ঞপ্তি, ৪৫ বছরেও আবেদনের সুযোগ",
    "org": "Jagonews24",
    "loc": "বাংলাদেশ",
    "type": "bd",
    "src": "নিয়োগ সংবাদ",
    "date": "2026-12-13",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE85WGZJVS0wV1pQT1RGcXR6WTZYdGJvMFpJS1RJVzYxY0pnSkVHeFdhMEkwVGpjWDJKTzBoWERZV2dIYmphMTRRT0p1b2R0NGlycW5UYzBSemNqaVdqcWc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBRSUY4YjlabGlxYjlkWnpzMTJnNkFaNVRoZGs2SlhKYmJqbXBCTHlkaEFueHdTRVZZYUJnYUY5eDFhd0E4Wmo1aGN2dEw4TXpteU1ieWxfZWxCLTk3T2c?oc=5",
    "tags": [
     "সংবাদ"
    ],
-   "cat": "bank"
+   "cat": "other"
+  },
+  {
+   "title": "বম্বে সুইটসের নিয়োগ বিজ্ঞপ্তি, ৪৫ বছর বয়সেও আবেদন",
+   "org": "Jagonews24",
+   "loc": "বাংলাদেশ",
+   "type": "bd",
+   "src": "নিয়োগ সংবাদ",
+   "date": "2026-12-13",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA5Y3FEWmxUbWlTRW11SGlPM1A3OUo4c2RCWkY4NFMxd2lXRmZCV1l4V3MzN3RzQmdDbGJYZTNvZ3RKa2w0dU5pcWJUcG1GbFFjaG1IbnJiREE3WHM1TlE?oc=5",
+   "tags": [
+    "সংবাদ"
+   ],
+   "cat": "other"
   },
   {
    "title": "৪ জেলায় নিয়োগ দিচ্ছে ব্র্যাক, আবেদন শেষ ১৯ ডিসেম্বর",
@@ -849,7 +940,7 @@
   },
   {
    "title": "শতাধিক বিশ্ববিদ্যালয়ে তৈরি হচ্ছে আইটি গ্র্যাজুয়েট, এআইয়ের চাপে সংকুচিত চাকরির বাজার",
-   "org": "Bonik Barta",
+   "org": "Daily Bonik Barta",
    "loc": "বাংলাদেশ",
    "type": "bd",
    "src": "নিয়োগ সংবাদ",
@@ -887,32 +978,6 @@
    "cat": "govt"
   },
   {
-   "title": "পুলিশ সুপারের কার্যালয়ের নিয়োগ বিজ্ঞপ্তি, আবেদন ফি ১১২ টাকা",
-   "org": "Jagonews24",
-   "loc": "বাংলাদেশ",
-   "type": "bd",
-   "src": "নিয়োগ সংবাদ",
-   "date": "2026-12-12",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9mX3gybmh4ajFmcGM0bllsd1hXWDctZUFfRFRzNWhNYnFTVXpSN0lNWW1kdm9vRkFtVEhGdVplajNBTjFvSmQ1T0gwLWwyUmNQdFEyVXpoQnlhRzNQQlE?oc=5",
-   "tags": [
-    "সংবাদ"
-   ],
-   "cat": "govt"
-  },
-  {
-   "title": "দুর্নীতি দমন কমিশনে নিয়োগ বিজ্ঞপ্তি, নেবে ১৫৯ জন",
-   "org": "dhakapost.com",
-   "loc": "বাংলাদেশ",
-   "type": "bd",
-   "src": "নিয়োগ সংবাদ",
-   "date": "2026-12-12",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1Ud19tS2RKVkxmMldINlktVzAxVDlUY09LS3gxenJBc0I1RVlwQUp0aDcyd0g3VTBVbDhSaHJPSWFfWUtQMFVUU0l3M3d3RGJmdFc0dVlmNA?oc=5",
-   "tags": [
-    "সংবাদ"
-   ],
-   "cat": "other"
-  },
-  {
    "title": "বিসিপিএসের নিয়োগ বিজ্ঞপ্তি, এসএসসি পাসেই আবেদন",
    "org": "Jagonews24",
    "loc": "বাংলাদেশ",
@@ -920,6 +985,19 @@
    "src": "নিয়োগ সংবাদ",
    "date": "2026-12-12",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1uNlJYX210SXhJV093R0xQZXkzM21ZbENQX1duUzhoc2F3R3pneWpJYzIxUjFEYkFSY0JXY3ZjVmJYcnd2TkhCbl9ycGl3eTFKSVRyajhjREdyRGcwT2c?oc=5",
+   "tags": [
+    "সংবাদ"
+   ],
+   "cat": "other"
+  },
+  {
+   "title": "৩০ ম্যানেজার নিয়োগ দেবে মিনিস্টার",
+   "org": "Jagonews24",
+   "loc": "বাংলাদেশ",
+   "type": "bd",
+   "src": "নিয়োগ সংবাদ",
+   "date": "2026-12-12",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ST00wZWROTXkzajdSb19jMXdWanhMLU40cHIxOGd6Q3plMC01dGd5M2czSTVYTkJFejVzeGhkUDRqd2w5bGdnRzNla01GUW5pT1BSRk1Ia0k4TVZUWWc?oc=5",
    "tags": [
     "সংবাদ"
    ],
@@ -1050,19 +1128,6 @@
    "src": "নিয়োগ সংবাদ",
    "date": "2026-12-10",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE81VmJUcnA2Ulp4ZS1wT0pOQ1Zoa3ZKMzY3eGptMmZiZmZSRGRrMUZFbjRRNnB4Wm5iWko5VER6WXpxbnl1eDU4T2hjN0lYWFhxM2JoU2stQTZ1REd2ZlE?oc=5",
-   "tags": [
-    "সংবাদ"
-   ],
-   "cat": "govt"
-  },
-  {
-   "title": "৫ হাজার চিকিৎসক নিয়োগে বিশেষ বিসিএস পরীক্ষা কাল | খবর | বাংলাদেশ সংবাদ সংস্থা (বাসস)",
-   "org": "Bangladesh Sangbad Sangstha (BSS)",
-   "loc": "বাংলাদেশ",
-   "type": "bd",
-   "src": "নিয়োগ সংবাদ",
-   "date": "2026-12-10",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9sYk5LOEhKMHJJaXVEb1ZTV2RUbk0zR0tTMVJ4Mk5YX01mUURYWG9lb3lUR1NaSHQ1Mnd3NTJ1NXcyOTNpNHY0bmpWa0pla2tkZUIyaQ?oc=5",
    "tags": [
     "সংবাদ"
    ],
@@ -1264,6 +1329,19 @@
    "cat": "govt"
   },
   {
+   "title": "মিউচুয়াল ট্রাস্ট ব্যাংকের নিয়োগ বিজ্ঞপ্তি, আবেদন অনলাইনে",
+   "org": "Jagonews24",
+   "loc": "বাংলাদেশ",
+   "type": "bd",
+   "src": "নিয়োগ সংবাদ",
+   "date": "2026-12-09",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE85czJqdkZMWGFqNldtTnhsdGZtYkZaWmw4NkZGMnZaWXJFdEtWRE1ydXY3T0RWYURMbmZfV0pFc0ZlczBUM1dFTmRKSnR0dEtZTW0zc1BZb2loc0s2Y0E?oc=5",
+   "tags": [
+    "সংবাদ"
+   ],
+   "cat": "bank"
+  },
+  {
    "title": "প্রিমিয়ার ব্যাংকে নিয়োগ বিজ্ঞপ্তি, আবেদন করতে পারবেন যারা",
    "org": "RTV News",
    "loc": "বাংলাদেশ",
@@ -1301,32 +1379,6 @@
     "সংবাদ"
    ],
    "cat": "other"
-  },
-  {
-   "title": "মিউচুয়াল ট্রাস্ট ব্যাংকের নিয়োগ বিজ্ঞপ্তি, আবেদন অনলাইনে",
-   "org": "Jagonews24",
-   "loc": "বাংলাদেশ",
-   "type": "bd",
-   "src": "নিয়োগ সংবাদ",
-   "date": "2026-12-09",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE85czJqdkZMWGFqNldtTnhsdGZtYkZaWmw4NkZGMnZaWXJFdEtWRE1ydXY3T0RWYURMbmZfV0pFc0ZlczBUM1dFTmRKSnR0dEtZTW0zc1BZb2loc0s2Y0E?oc=5",
-   "tags": [
-    "সংবাদ"
-   ],
-   "cat": "bank"
-  },
-  {
-   "title": "১৯তম শিক্ষক নিয়োগ বিজ্ঞপ্তি ৩১ ডিসেম্বরের মধ্যে আসতে পারে",
-   "org": "প্রথম আলো",
-   "loc": "বাংলাদেশ",
-   "type": "bd",
-   "src": "নিয়োগ সংবাদ",
-   "date": "2026-12-09",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ORDZiRjBkbEFTNGVxdWs5WlBpeHRUWmVqNlFPY3JYUFZFUWU3ZkRfUnE2UnhHVHR3UXFXWFF0QWlEUWJYZDlGcDFvbEI2TU05RmlYRzB0d3BhQVpHZFR2M2M5RkZjSVXSAXRBVV95cUxNR2VnTUJCSmgya2lYZTl1MGFNemRvZUFudnY0RjFianhndG5PZ2xLTTJVTGNwd2REOTZ3V1VwU0xXS3lMcUVpQmpVUnhDWk5tbkhTUkFybmZ4eDdoN2dkU3dYUk0yeTlCdlNaSFJLYURWVlhrdA?oc=5",
-   "tags": [
-    "সংবাদ"
-   ],
-   "cat": "edu"
   },
   {
    "title": "প্রভাষক নিয়োগ দেবে আফতাব উদ্দিন স্কুল অ্যান্ড কলেজ",
@@ -1368,6 +1420,19 @@
    "cat": "other"
   },
   {
+   "title": "ম্যানেজার নিয়োগ দেবে সিটি ব্যাংক, কর্মস্থল চট্টগ্রাম",
+   "org": "Jagonews24",
+   "loc": "বাংলাদেশ",
+   "type": "bd",
+   "src": "নিয়োগ সংবাদ",
+   "date": "2026-12-09",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1iTEtTcWhvdkVWYzU3eTVxQzlGc3pRd0R4dll5QWVwc2lXc1FVa3JwdjBoT1haZWhNUHJBSC1KeS0wODlzWkw2RUhQTThQZHd2QV9sVDFTWXE4Q0hCVEE?oc=5",
+   "tags": [
+    "সংবাদ"
+   ],
+   "cat": "bank"
+  },
+  {
    "title": "হীড বাংলাদেশের নিয়োগ বিজ্ঞপ্তি, ঢাকায় কাজের সুযোগ",
    "org": "Jagonews24",
    "loc": "বাংলাদেশ",
@@ -1381,6 +1446,19 @@
    "cat": "other"
   },
   {
+   "title": "১৯তম শিক্ষক নিয়োগ বিজ্ঞপ্তি ৩১ ডিসেম্বরের মধ্যে আসতে পারে",
+   "org": "প্রথম আলো",
+   "loc": "বাংলাদেশ",
+   "type": "bd",
+   "src": "নিয়োগ সংবাদ",
+   "date": "2026-12-08",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ORDZiRjBkbEFTNGVxdWs5WlBpeHRUWmVqNlFPY3JYUFZFUWU3ZkRfUnE2UnhHVHR3UXFXWFF0QWlEUWJYZDlGcDFvbEI2TU05RmlYRzB0d3BhQVpHZFR2M2M5RkZjSVXSAXRBVV95cUxNR2VnTUJCSmgya2lYZTl1MGFNemRvZUFudnY0RjFianhndG5PZ2xLTTJVTGNwd2REOTZ3V1VwU0xXS3lMcUVpQmpVUnhDWk5tbkhTUkFybmZ4eDdoN2dkU3dYUk0yeTlCdlNaSFJLYURWVlhrdA?oc=5",
+   "tags": [
+    "সংবাদ"
+   ],
+   "cat": "edu"
+  },
+  {
    "title": "৯ম শিক্ষক নিয়োগ বিজ্ঞপ্তি কবে, যা বলছে মন্ত্রণালয়",
    "org": "https://edutimes.net/",
    "loc": "বাংলাদেশ",
@@ -1392,19 +1470,6 @@
     "সংবাদ"
    ],
    "cat": "govt"
-  },
-  {
-   "title": "ডিসেম্বরের শেষে নবম শিক্ষক নিয়োগ বিজ্ঞপ্তি",
-   "org": "Dinajpur TV",
-   "loc": "বাংলাদেশ",
-   "type": "bd",
-   "src": "নিয়োগ সংবাদ",
-   "date": "2026-12-08",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5PTzJCWkFKRldVczdTQnlUMWFDUG91d3FEMktJdl8tTG9nNzN1QW5iWjdnNHVXU2txakhYNC1QSC1xNmU5bG9Xd1dlUkpqeWRsMDV5YQ?oc=5",
-   "tags": [
-    "সংবাদ"
-   ],
-   "cat": "edu"
   },
   {
    "title": "২৪ কর্মকর্তা নিয়োগ দেবে পটুয়াখালী বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
@@ -1459,19 +1524,6 @@
    "cat": "bank"
   },
   {
-   "title": "জনস্বাস্থ্য প্রকৌশল অধিদপ্তরের নিয়োগ বিজ্ঞপ্তি, আবেদন ফি ১১২ টাকা",
-   "org": "Jagonews24",
-   "loc": "বাংলাদেশ",
-   "type": "bd",
-   "src": "নিয়োগ সংবাদ",
-   "date": "2026-12-07",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8teXZZcXVLYjNWYVJwQWRhUllzUjBVdXlVaE1yTTFxQnNxdGRZS3VGSTN0dGFkZVd2R1FNZ0VPb2tEQnpfcld2WGpLT0hFMjF2RFIxV0lUak4xc0hMRmc?oc=5",
-   "tags": [
-    "সংবাদ"
-   ],
-   "cat": "govt"
-  },
-  {
    "title": "১১২ জনকে নিয়োগ দেবে স্বাস্থ্য প্রকৌশল অধিদপ্তর",
    "org": "Jagonews24",
    "loc": "বাংলাদেশ",
@@ -1485,39 +1537,13 @@
    "cat": "govt"
   },
   {
-   "title": "পলমল গ্রুপে ম্যানেজার নিয়োগ, ৪৫ বছর বয়সেও আবেদন",
-   "org": "Jagonews24",
+   "title": "স্বাস্থ্য প্রকৌশল অধিদপ্তরে ৬ পদে ১১২ জনকে নিয়োগে বিজ্ঞপ্তি",
+   "org": "medivoicebd.com",
    "loc": "বাংলাদেশ",
    "type": "bd",
    "src": "নিয়োগ সংবাদ",
    "date": "2026-12-07",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE96T1p3OHktR3pZQTZrVlFMN2pIVW40Q293QWdGZ0phUmpKalVNN3Y2ZmNVSVZVYUpKWGJBOElXNmwxemFzeUFNWENyQ3ZsUHktTkY5UDlhSEdaeERFWEE?oc=5",
-   "tags": [
-    "সংবাদ"
-   ],
-   "cat": "other"
-  },
-  {
-   "title": "ডাক বিভাগে ১৬৯ জনের নিয়োগ, আবেদন করুন আজই",
-   "org": "Jagonews24",
-   "loc": "বাংলাদেশ",
-   "type": "bd",
-   "src": "নিয়োগ সংবাদ",
-   "date": "2026-12-07",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4wbXNMRzZ0WjZjSEkxZWltUlNIMGdkajUyeklES19KODNqOWRMcDYweUQ4NUIyZFYwR3BKWXZyampzdnNRZ1QtVWlrcnIxVmR4QVktd3VrSDdYcWt5S0E?oc=5",
-   "tags": [
-    "সংবাদ"
-   ],
-   "cat": "other"
-  },
-  {
-   "title": "৩৯৩ জনের সরকারি চাকরি, এসএসসি পাসে আবেদন",
-   "org": "Jagonews24",
-   "loc": "বাংলাদেশ",
-   "type": "bd",
-   "src": "নিয়োগ সংবাদ",
-   "date": "2026-12-07",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9rcGI5SGh0SkRYaUtrbVBXYnB6dWppREJrbko1NGdhRVVWNmVoYjBrb0pXV3Q4akFOZEluemFPUWIzQXh5d21kMElCbG9mWFZQS2s1SFB3UlB2dUhBLXc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1qLVE5TzJIWWdQcERENFRCU3pIZDlGSmFXcHNZUUl1M0dfMmltYVBVSEY2R2VaTFBCTHZuSksxdlNaT1hQQU9nMlJCSkplZw?oc=5",
    "tags": [
     "সংবাদ"
    ],
@@ -1537,19 +1563,6 @@
    "cat": "bank"
   },
   {
-   "title": "স্বাস্থ্য প্রকৌশল অধিদপ্তরে ৬ পদে ১১২ জনকে নিয়োগে বিজ্ঞপ্তি",
-   "org": "medivoicebd.com",
-   "loc": "বাংলাদেশ",
-   "type": "bd",
-   "src": "নিয়োগ সংবাদ",
-   "date": "2026-12-07",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1qLVE5TzJIWWdQcERENFRCU3pIZDlGSmFXcHNZUUl1M0dfMmltYVBVSEY2R2VaTFBCTHZuSksxdlNaT1hQQU9nMlJCSkplZw?oc=5",
-   "tags": [
-    "সংবাদ"
-   ],
-   "cat": "govt"
-  },
-  {
    "title": "সিটি ব্যাংকে নিয়োগ বিজ্ঞপ্তি, আবেদন অনলাইনে",
    "org": "Ajker Patrika",
    "loc": "বাংলাদেশ",
@@ -1557,6 +1570,19 @@
    "src": "নিয়োগ সংবাদ",
    "date": "2026-12-07",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE50S08zWXB1c1RucXZmTllNd2RoSkNhbHV3bUxHRHJrR1lzTGh1UXItVnpWQjdzVzI1bUp1dXRsUFY1dFhHY25Hd0lFY042b3p2Sk1OM3A1QkdqaHI2YW96WtIBZkFVX3lxTE5RRUV4aklGeC1PWFhSeElJTDVOUS13WDdjY0JPX1UyZGVYRks1bGJLN1FBWEJ6YWdqYkZ5VDI1bk5fd2t6QTJQZWZpNVdkbE5yNVVWV3BWRGxpTXJVRXlRZW5sNGVTQQ?oc=5",
+   "tags": [
+    "সংবাদ"
+   ],
+   "cat": "bank"
+  },
+  {
+   "title": "প্রিমিয়ার ব্যাংকের নিয়োগ বিজ্ঞপ্তি, বেতন ছাড়াও রয়েছে বিভিন্ন সুযোগ-সুবিধা",
+   "org": "Somoy News",
+   "loc": "বাংলাদেশ",
+   "type": "bd",
+   "src": "নিয়োগ সংবাদ",
+   "date": "2026-12-07",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iLUMwY3NQT0VvbXdqREpKbzJJOUdvY2dDQklmZUZ6bkhNd0VZZHNESTFCb0g1WkxBNHlBNUVxel9HMlNtWW5ZbGx1cTlaV1FubzBoMWhvOEx5Qnc?oc=5",
    "tags": [
     "সংবাদ"
    ],
@@ -1628,19 +1654,6 @@
    "cat": "other"
   },
   {
-   "title": "এইচএসসি পাসেই নিয়োগ দিচ্ছে ব্র্যাক, আবেদন শেষ ৯ ডিসেম্বর",
-   "org": "Khaborer Kagoj-খবরের কাগজ",
-   "loc": "বাংলাদেশ",
-   "type": "bd",
-   "src": "নিয়োগ সংবাদ",
-   "date": "2026-12-07",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9vVHJZa1FZSjhiVEJqMXhSQ3Y0b1dYSlpRR1UyN1ozVDhkQzFwdVFMcWtLMVpOYW91dURKcXBQUFd3X0ExR25BQUl5MDlFV3cyemNyWXh2RDQ3TEU?oc=5",
-   "tags": [
-    "সংবাদ"
-   ],
-   "cat": "ngo"
-  },
-  {
    "title": "ধর্মীয় শিক্ষক নিয়োগ নিয়ে আলোচনা চলছে: শিক্ষামন্ত্রী",
    "org": "Dainik Shiksha",
    "loc": "বাংলাদেশ",
@@ -1665,6 +1678,572 @@
     "সংবাদ"
    ],
    "cat": "govt"
+  },
+  {
+   "title": "Business Development Manager (m/w/d)",
+   "org": "Iwoca.co.uk",
+   "loc": "Frankfurt",
+   "type": "abroad",
+   "src": "Arbeitnow",
+   "date": "2026-12-21",
+   "url": "https://www.arbeitnow.com/jobs/companies/iwocacouk/business-development-manager-frankfurt-10580",
+   "tags": [
+    "Sales and Business Development"
+   ],
+   "cat": "other"
+  },
+  {
+   "title": "Business Development Representative - German Speaking (all genders)",
+   "org": "Kertos",
+   "loc": "Munich",
+   "type": "abroad",
+   "src": "Arbeitnow",
+   "date": "2026-12-21",
+   "url": "https://www.arbeitnow.com/jobs/companies/kertos/business-development-representative-german-speaking-all-genders-munich-169422",
+   "tags": [
+    "Growth"
+   ],
+   "cat": "other"
+  },
+  {
+   "title": "Data Scientist",
+   "org": "Hawk",
+   "loc": "Munich",
+   "type": "abroad",
+   "src": "Arbeitnow",
+   "date": "2026-12-21",
+   "url": "https://www.arbeitnow.com/jobs/companies/hawk/data-scientist-munich-378043",
+   "tags": [
+    "Customer"
+   ],
+   "cat": "it"
+  },
+  {
+   "title": "Seeker System Engineer",
+   "org": "Hypersonica",
+   "loc": "Munich",
+   "type": "abroad",
+   "src": "Arbeitnow",
+   "date": "2026-12-21",
+   "url": "https://www.arbeitnow.com/jobs/companies/hypersonica/seeker-system-engineer-munich-454978",
+   "tags": [
+    "System Engineering"
+   ],
+   "cat": "it"
+  },
+  {
+   "title": "Ground Segment System Engineer",
+   "org": "Hypersonica",
+   "loc": "Munich",
+   "type": "abroad",
+   "src": "Arbeitnow",
+   "date": "2026-12-21",
+   "url": "https://www.arbeitnow.com/jobs/companies/hypersonica/ground-segment-system-engineer-munich-343324",
+   "tags": [
+    "System Engineering"
+   ],
+   "cat": "it"
+  },
+  {
+   "title": "Flight Control System Engineer",
+   "org": "Hypersonica",
+   "loc": "Munich",
+   "type": "abroad",
+   "src": "Arbeitnow",
+   "date": "2026-12-21",
+   "url": "https://www.arbeitnow.com/jobs/companies/hypersonica/flight-control-system-engineer-munich-87127",
+   "tags": [
+    "System Engineering"
+   ],
+   "cat": "it"
+  },
+  {
+   "title": "Communication System Engineer",
+   "org": "Hypersonica",
+   "loc": "Munich",
+   "type": "abroad",
+   "src": "Arbeitnow",
+   "date": "2026-12-21",
+   "url": "https://www.arbeitnow.com/jobs/companies/hypersonica/communication-system-engineer-munich-401769",
+   "tags": [
+    "System Engineering"
+   ],
+   "cat": "it"
+  },
+  {
+   "title": "Chief Engineer",
+   "org": "Hypersonica",
+   "loc": "Munich",
+   "type": "abroad",
+   "src": "Arbeitnow",
+   "date": "2026-12-21",
+   "url": "https://www.arbeitnow.com/jobs/companies/hypersonica/chief-engineer-munich-304786",
+   "tags": [
+    "Engineering"
+   ],
+   "cat": "it"
+  },
+  {
+   "title": "Avionics System Engineer",
+   "org": "Hypersonica",
+   "loc": "Munich",
+   "type": "abroad",
+   "src": "Arbeitnow",
+   "date": "2026-12-21",
+   "url": "https://www.arbeitnow.com/jobs/companies/hypersonica/avionics-system-engineer-munich-6911",
+   "tags": [
+    "System Engineering"
+   ],
+   "cat": "it"
+  },
+  {
+   "title": "AI & Analytics Solution Architect",
+   "org": "Jobgether",
+   "loc": "Germany",
+   "type": "abroad",
+   "src": "Arbeitnow",
+   "date": "2026-12-21",
+   "url": "https://www.arbeitnow.com/jobs/companies/jobgether/ai-analytics-solution-architect-germany-123083",
+   "tags": [
+    "IT"
+   ],
+   "cat": "other"
+  },
+  {
+   "title": "Account Executive – French speaking",
+   "org": "Jobgether",
+   "loc": "Germany",
+   "type": "abroad",
+   "src": "Arbeitnow",
+   "date": "2026-12-21",
+   "url": "https://www.arbeitnow.com/jobs/companies/jobgether/account-executive-french-speaking-germany-237054",
+   "tags": [
+    "Account Executive"
+   ],
+   "cat": "other"
+  },
+  {
+   "title": "(Senior) UX/UI Design",
+   "org": "Jobgether",
+   "loc": "Germany",
+   "type": "abroad",
+   "src": "Arbeitnow",
+   "date": "2026-12-21",
+   "url": "https://www.arbeitnow.com/jobs/companies/jobgether/senior-ux-ui-design-germany-212028",
+   "tags": [
+    "Design"
+   ],
+   "cat": "other"
+  },
+  {
+   "title": "Senior Influencer Marketing Manager US (m/w/d)",
+   "org": "Doonails",
+   "loc": "Deutschland",
+   "type": "abroad",
+   "src": "Arbeitnow",
+   "date": "2026-12-21",
+   "url": "https://www.arbeitnow.com/jobs/companies/doonails/senior-influencer-marketing-manager-us-deutschland-83999",
+   "tags": [
+    "Influencer Marketing"
+   ],
+   "cat": "other"
+  },
+  {
+   "title": "Product Manager - B2B SaaS (Martech) - Europe",
+   "org": "Insider One",
+   "loc": "Berlin, Germany",
+   "type": "abroad",
+   "src": "Arbeitnow",
+   "date": "2026-12-21",
+   "url": "https://www.arbeitnow.com/jobs/companies/insider-one/product-manager-b2b-saas-martech-europe-berlin-germany-175710",
+   "tags": [
+    "Product Management"
+   ],
+   "cat": "other"
+  },
+  {
+   "title": "Enterprise Account Executive - DACH",
+   "org": "Insider One",
+   "loc": "Berlin, Germany",
+   "type": "abroad",
+   "src": "Arbeitnow",
+   "date": "2026-12-21",
+   "url": "https://www.arbeitnow.com/jobs/companies/insider-one/enterprise-account-executive-dach-berlin-germany-216591",
+   "tags": [
+    "Sales"
+   ],
+   "cat": "other"
+  },
+  {
+   "title": "Senior Security Consultant (m/w/d)",
+   "org": "Skaylink",
+   "loc": "Garching bei München, Bayern",
+   "type": "abroad",
+   "src": "Arbeitnow",
+   "date": "2026-12-21",
+   "url": "https://www.arbeitnow.com/jobs/companies/skaylink/senior-security-consultant-garching-bei-munchen-bayern-208991",
+   "tags": [
+    "Cyber Defense"
+   ],
+   "cat": "other"
+  },
+  {
+   "title": "DevOps Engineer (m/w/d)",
+   "org": "Skaylink",
+   "loc": "Leipzig, Sachsen",
+   "type": "abroad",
+   "src": "Arbeitnow",
+   "date": "2026-12-21",
+   "url": "https://www.arbeitnow.com/jobs/companies/skaylink/devops-engineer-leipzig-sachsen-350520",
+   "tags": [
+    "Managed Cloud Services"
+   ],
+   "cat": "it"
+  },
+  {
+   "title": "Azure Cloud Architect (m/w/d)",
+   "org": "Skaylink",
+   "loc": "Hamburg",
+   "type": "abroad",
+   "src": "Arbeitnow",
+   "date": "2026-12-21",
+   "url": "https://www.arbeitnow.com/jobs/companies/skaylink/azure-cloud-architect-hamburg-48126",
+   "tags": [
+    "Azure Professional Services"
+   ],
+   "cat": "other"
+  },
+  {
+   "title": "Sales Director / Enterprise Sales Account Executive - DACH",
+   "org": "Zimperium",
+   "loc": "Germany (Remote)",
+   "type": "abroad",
+   "src": "Arbeitnow",
+   "date": "2026-12-21",
+   "url": "https://www.arbeitnow.com/jobs/companies/zimperium/remote-sales-director-enterprise-sales-account-executive-dach-358606",
+   "tags": [
+    "Sales"
+   ],
+   "cat": "other"
+  },
+  {
+   "title": "Senior Frontend Engineer - React",
+   "org": "Researchgate",
+   "loc": "Berlin",
+   "type": "abroad",
+   "src": "Arbeitnow",
+   "date": "2026-12-21",
+   "url": "https://www.arbeitnow.com/jobs/companies/researchgate/senior-frontend-engineer-react-berlin-276551",
+   "tags": [
+    "Engineering"
+   ],
+   "cat": "it"
+  },
+  {
+   "title": "Forward Deployed Engineer",
+   "org": "Auterion",
+   "loc": "Munich",
+   "type": "abroad",
+   "src": "Arbeitnow",
+   "date": "2026-12-21",
+   "url": "https://www.arbeitnow.com/jobs/companies/auterion/forward-deployed-engineer-munich-449268",
+   "tags": [
+    "Engineering"
+   ],
+   "cat": "it"
+  },
+  {
+   "title": "Enterprise Account Executive - FR/BNL/SE (m/f/x)",
+   "org": "Makersite GmbH",
+   "loc": "Remote job",
+   "type": "abroad",
+   "src": "Arbeitnow",
+   "date": "2026-12-21",
+   "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-enterprise-account-executive-fr-bnl-se-berlin-326402",
+   "tags": [
+    "Sales",
+    "Remote"
+   ],
+   "cat": "other"
+  },
+  {
+   "title": "Enterprise Account Executive - UKI/Nordics (m/f/x)",
+   "org": "Makersite GmbH",
+   "loc": "Remote job",
+   "type": "abroad",
+   "src": "Arbeitnow",
+   "date": "2026-12-21",
+   "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-enterprise-account-executive-uki-nordics-berlin-487260",
+   "tags": [
+    "Sales",
+    "Remote"
+   ],
+   "cat": "other"
+  },
+  {
+   "title": "Engineering Lead (m/w/d) TS, React, Next.js & AI 100% Remote",
+   "org": "notara GmbH",
+   "loc": "Berlin",
+   "type": "abroad",
+   "src": "Arbeitnow",
+   "date": "2026-12-21",
+   "url": "https://www.arbeitnow.com/jobs/companies/notara-gmbh/engineering-lead-ts-react-nextjs-ai-100-remote-berlin-105216",
+   "tags": [
+    "Remote",
+    "Software Development"
+   ],
+   "cat": "it"
+  },
+  {
+   "title": "Junior Product Engineer (m/w/d) TS, React, Next.js & AI 100% Remote",
+   "org": "notara GmbH",
+   "loc": "Berlin",
+   "type": "abroad",
+   "src": "Arbeitnow",
+   "date": "2026-12-21",
+   "url": "https://www.arbeitnow.com/jobs/companies/notara-gmbh/junior-product-engineer-ts-react-nextjs-ai-100-remote-berlin-423653",
+   "tags": [
+    "Remote",
+    "Software Development"
+   ],
+   "cat": "it"
+  },
+  {
+   "title": "Full-Stack Entwickler (m/w/d) – Flutter & Java | KI-getriebene Softwareentwicklung",
+   "org": "viatolea",
+   "loc": "Nuremberg",
+   "type": "abroad",
+   "src": "Arbeitnow",
+   "date": "2026-12-20",
+   "url": "https://www.arbeitnow.com/jobs/companies/viatolea/full-stack-entwickler-flutter-java-ki-getriebene-softwareentwicklung-nuremberg-416811",
+   "tags": [
+    "Software Development"
+   ],
+   "cat": "it"
+  },
+  {
+   "title": "Senior Product Builder - Hub",
+   "org": "Camunda",
+   "loc": "Remote",
+   "type": "abroad",
+   "src": "Arbeitnow",
+   "date": "2026-12-20",
+   "url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-senior-product-builder-hub-20717",
+   "tags": [
+    "Products"
+   ],
+   "cat": "other"
+  },
+  {
+   "title": "FRANKFURT - Customer Care Manager (m/w/d)",
+   "org": "Roadsurfer",
+   "loc": "Frankfurt",
+   "type": "abroad",
+   "src": "Arbeitnow",
+   "date": "2026-12-20",
+   "url": "https://www.arbeitnow.com/jobs/companies/roadsurfer/frankfurt-customer-care-manager-frankfurt-am-main-54406",
+   "tags": [
+    "Regional Station Management Europe"
+   ],
+   "cat": "other"
+  },
+  {
+   "title": "NÜRNBERG - Standortleitung (m/w/d)",
+   "org": "Roadsurfer",
+   "loc": "Nürnberg",
+   "type": "abroad",
+   "src": "Arbeitnow",
+   "date": "2026-12-20",
+   "url": "https://www.arbeitnow.com/jobs/companies/roadsurfer/nurnberg-standortleitung-furth-194450",
+   "tags": [
+    "Regional Station Management Europe"
+   ],
+   "cat": "other"
+  },
+  {
+   "title": "NÜRNBERG - Station Manager (m/w/d)",
+   "org": "Roadsurfer",
+   "loc": "Nürnberg",
+   "type": "abroad",
+   "src": "Arbeitnow",
+   "date": "2026-12-20",
+   "url": "https://www.arbeitnow.com/jobs/companies/roadsurfer/nurnberg-station-manager-furth-381863",
+   "tags": [
+    "Regional Station Management Europe"
+   ],
+   "cat": "other"
+  },
+  {
+   "title": "Account Executive - KMU (all genders)",
+   "org": "Integral De",
+   "loc": "Berlin",
+   "type": "abroad",
+   "src": "Arbeitnow",
+   "date": "2026-12-20",
+   "url": "https://www.arbeitnow.com/jobs/companies/integral-de/account-executive-kmu-all-genders-berlin-468651",
+   "tags": [
+    "Go-to-Market"
+   ],
+   "cat": "other"
+  },
+  {
+   "title": "AI Engineer (m/w/d)",
+   "org": "Presales Unleashed GmbH",
+   "loc": "Berlin",
+   "type": "abroad",
+   "src": "Arbeitnow",
+   "date": "2026-12-20",
+   "url": "https://www.arbeitnow.com/jobs/companies/presales-unleashed-gmbh/ai-engineer-berlin-87342",
+   "tags": [
+    "Remote",
+    "Data Scientist"
+   ],
+   "cat": "it"
+  },
+  {
+   "title": "Technical SAP Enterprise Architect (w/m/d)",
+   "org": "Westernacher",
+   "loc": "Heidelberg, Germany",
+   "type": "abroad",
+   "src": "Arbeitnow",
+   "date": "2026-12-20",
+   "url": "https://www.arbeitnow.com/jobs/companies/westernacher/technical-sap-enterprise-architect-heidelberg-germany-349397",
+   "tags": [
+    "Europe"
+   ],
+   "cat": "other"
+  },
+  {
+   "title": "Solution Architect SAP EWM (m/f/d)",
+   "org": "Westernacher",
+   "loc": "Heidelberg, Germany",
+   "type": "abroad",
+   "src": "Arbeitnow",
+   "date": "2026-12-20",
+   "url": "https://www.arbeitnow.com/jobs/companies/westernacher/solution-architect-sap-ewm-heidelberg-germany-65030",
+   "tags": [
+    "Europe"
+   ],
+   "cat": "other"
+  },
+  {
+   "title": "Senior SAP Master Data Management Consultant (m/w/d)",
+   "org": "Westernacher",
+   "loc": "Heidelberg, Germany",
+   "type": "abroad",
+   "src": "Arbeitnow",
+   "date": "2026-12-20",
+   "url": "https://www.arbeitnow.com/jobs/companies/westernacher/senior-sap-master-data-management-consultant-heidelberg-germany-92620",
+   "tags": [
+    "Europe"
+   ],
+   "cat": "it"
+  },
+  {
+   "title": "Practice Director (m/f/d) - SAP Supply Chain Planning",
+   "org": "Westernacher",
+   "loc": "Heidelberg, Germany",
+   "type": "abroad",
+   "src": "Arbeitnow",
+   "date": "2026-12-20",
+   "url": "https://www.arbeitnow.com/jobs/companies/westernacher/practice-director-sap-supply-chain-planning-heidelberg-germany-202647",
+   "tags": [
+    "Europe"
+   ],
+   "cat": "other"
+  },
+  {
+   "title": "Security Engineer (EU Remote)",
+   "org": "Gurobioptimization",
+   "loc": "Germany",
+   "type": "abroad",
+   "src": "Arbeitnow",
+   "date": "2026-12-20",
+   "url": "https://www.arbeitnow.com/jobs/companies/gurobioptimization/security-engineer-eu-remote-germany-137267",
+   "tags": [
+    "R&D"
+   ],
+   "cat": "it"
+  },
+  {
+   "title": "Working Student - Talent Acquisition",
+   "org": "Netlight",
+   "loc": "Hamburg",
+   "type": "abroad",
+   "src": "Arbeitnow",
+   "date": "2026-12-20",
+   "url": "https://www.arbeitnow.com/jobs/companies/netlight/working-student-talent-acquisition-hamburg-161661",
+   "tags": [
+    "Germany"
+   ],
+   "cat": "other"
+  },
+  {
+   "title": "Backend Developer (Java/Spring Boot, AWS) – Internal (m/f/d) | Munich | Hybrid",
+   "org": "Netlight",
+   "loc": "Munich",
+   "type": "abroad",
+   "src": "Arbeitnow",
+   "date": "2026-12-20",
+   "url": "https://www.arbeitnow.com/jobs/companies/netlight/backend-developer-java-spring-boot-aws-internal-munich-hybrid-218480",
+   "tags": [
+    "Munich"
+   ],
+   "cat": "it"
+  },
+  {
+   "title": "Teamassistenz Personal & vorbereitende Buchhaltung (m/w/d)",
+   "org": "Hensslers Schnelle Nummer GmbH",
+   "loc": "Hamburg",
+   "type": "abroad",
+   "src": "Arbeitnow",
+   "date": "2026-12-20",
+   "url": "https://www.arbeitnow.com/jobs/companies/hensslers-schnelle-nummer-gmbh/teamassistenz-personal-vorbereitende-buchhaltung-hamburg-16743",
+   "tags": [
+    "Administration"
+   ],
+   "cat": "other"
+  },
+  {
+   "title": "Geschäftsführer (m/w/d) | Firmenwagen | 30 Tage Urlaub",
+   "org": "BasedBuilders Ltd.",
+   "loc": "Munich",
+   "type": "abroad",
+   "src": "Arbeitnow",
+   "date": "2026-12-20",
+   "url": "https://www.arbeitnow.com/jobs/companies/basedbuilders-ltd/geschaftsfuhrer-firmenwagen-30-tage-urlaub-munich-76490",
+   "tags": [
+    "Directors",
+    "Chief Executives"
+   ],
+   "cat": "other"
+  },
+  {
+   "title": "Growth Marketing Manager (m/w/d) – Denken. Bauen. Wachsen.",
+   "org": "viatolea",
+   "loc": "Nuremberg",
+   "type": "abroad",
+   "src": "Arbeitnow",
+   "date": "2026-12-20",
+   "url": "https://www.arbeitnow.com/jobs/companies/viatolea/growth-marketing-manager-denken-bauen-wachsen-nuremberg-354619",
+   "tags": [
+    "Online Marketing"
+   ],
+   "cat": "other"
+  },
+  {
+   "title": "Werkstudent (m/w/d) im Bereich Wirtschaftsinformatik / Wirtschaft / Agrarwissenschaften",
+   "org": "Carl Stratz GmbH & Co. KG",
+   "loc": "Melsdorf",
+   "type": "abroad",
+   "src": "Arbeitnow",
+   "date": "2026-12-20",
+   "url": "https://www.arbeitnow.com/jobs/companies/carl-stratz-gmbh-co-kg/werkstudent-im-bereich-wirtschaftsinformatik-wirtschaft-agrarwissenschaften-melsdorf-205480",
+   "tags": [
+    "SAP/ERP Consulting",
+    "Development"
+   ],
+   "cat": "other"
   },
   {
    "title": "Account Director",
@@ -1889,751 +2468,153 @@
    "cat": "other"
   },
   {
-   "title": "Staff Technical Program Manager (f/m/d)",
-   "org": "Orbem",
-   "loc": "Munich",
-   "type": "abroad",
-   "src": "Arbeitnow",
-   "date": "2026-12-20",
-   "url": "https://www.arbeitnow.com/jobs/companies/orbem/staff-technical-program-manager-munich-242271",
+   "title": "Software Engineering Manager - Sustaining Engineering",
+   "org": "Canonical",
+   "loc": "LATAM, Canada, USA",
+   "type": "remote",
+   "src": "Jobicy",
+   "date": "2026-12-21",
+   "url": "https://jobicy.com/jobs/163582-software-engineering-manager-sustaining-engineering",
    "tags": [
-    "Product & Technology"
-   ],
-   "cat": "other"
-  },
-  {
-   "title": "Werkstudent Office & Team Management - Köln (F/M/*)",
-   "org": "Amber",
-   "loc": "Köln",
-   "type": "abroad",
-   "src": "Arbeitnow",
-   "date": "2026-12-20",
-   "url": "https://www.arbeitnow.com/jobs/companies/amber/werkstudent-office-team-management-koln-f-m-70330",
-   "tags": [
-    "Administration"
-   ],
-   "cat": "other"
-  },
-  {
-   "title": "Junior Sales Manager (m/w/d) – 100 % Inbound, SaaS | Berlin (Hybrid)",
-   "org": "Pennylane",
-   "loc": "Berlin Office",
-   "type": "abroad",
-   "src": "Arbeitnow",
-   "date": "2026-12-20",
-   "url": "https://www.arbeitnow.com/jobs/companies/pennylane/junior-sales-manager-100-inbound-saas-berlin-hybrid-69147",
-   "tags": [
-    "Sales"
-   ],
-   "cat": "other"
-  },
-  {
-   "title": "Paid Marketing Manager (m/w/d) - Germany",
-   "org": "Pennylane",
-   "loc": "Berlin Office",
-   "type": "abroad",
-   "src": "Arbeitnow",
-   "date": "2026-12-20",
-   "url": "https://www.arbeitnow.com/jobs/companies/pennylane/paid-marketing-manager-germany-berlin-395579",
-   "tags": [
-    "Marketing"
-   ],
-   "cat": "other"
-  },
-  {
-   "title": "Junior SDR – Sales Development Representative (m/w/d) – SME / KMU | Berlin (Hybrid)",
-   "org": "Pennylane",
-   "loc": "Berlin Office",
-   "type": "abroad",
-   "src": "Arbeitnow",
-   "date": "2026-12-20",
-   "url": "https://www.arbeitnow.com/jobs/companies/pennylane/junior-sdr-sales-development-representative-sme-kmu-berlin-hybrid-332974",
-   "tags": [
-    "Sales"
-   ],
-   "cat": "other"
-  },
-  {
-   "title": "Filialleiter - gerne Quereinsteiger (m/w/d)",
-   "org": "Tipico",
-   "loc": "Halle (Saale)",
-   "type": "abroad",
-   "src": "Arbeitnow",
-   "date": "2026-12-20",
-   "url": "https://www.arbeitnow.com/jobs/companies/tipico/filialleiter-gerne-quereinsteiger-halle-saale-396927",
-   "tags": [
-    "Management",
-    "Team Leader"
-   ],
-   "cat": "other"
-  },
-  {
-   "title": "Stellvertretende Filialleitung - gerne Quereinsteiger (m/w/d)",
-   "org": "Tipico",
-   "loc": "Hamburg",
-   "type": "abroad",
-   "src": "Arbeitnow",
-   "date": "2026-12-20",
-   "url": "https://www.arbeitnow.com/jobs/companies/tipico/stellvertretende-filialleitung-gerne-quereinsteiger-hamburg-167450",
-   "tags": [
-    "Management",
-    "Team Leader"
-   ],
-   "cat": "other"
-  },
-  {
-   "title": "Operations Lead (m/w/d), Business Operations & Customer Relations",
-   "org": "ProviPanda GmbH",
-   "loc": "Berlin",
-   "type": "abroad",
-   "src": "Arbeitnow",
-   "date": "2026-12-20",
-   "url": "https://www.arbeitnow.com/jobs/companies/provipanda-gmbh/operations-lead-business-operations-customer-relations-berlin-253703",
-   "tags": [
-    "Remote",
-    "Directors",
-    "Chief Executives"
-   ],
-   "cat": "other"
-  },
-  {
-   "title": "Content Marketing Manager / Content Creator (m/w/d) – LinkedIn & Video – 100 % Remote",
-   "org": "neoBIM GmbH",
-   "loc": "Karlsruhe",
-   "type": "abroad",
-   "src": "Arbeitnow",
-   "date": "2026-12-20",
-   "url": "https://www.arbeitnow.com/jobs/companies/neobim-gmbh/content-marketing-manager-content-creator-linkedin-video-100-remote-karlsruhe-486691",
-   "tags": [
-    "Remote",
-    "Social Media Manager"
-   ],
-   "cat": "other"
-  },
-  {
-   "title": "Strategic Alliances Director",
-   "org": "Redwoodsoftware",
-   "loc": "",
-   "type": "abroad",
-   "src": "Arbeitnow",
-   "date": "2026-12-20",
-   "url": "https://www.arbeitnow.com/jobs/companies/redwoodsoftware/strategic-alliances-director-287568",
-   "tags": [
-    "Sales"
+    "Software Engineering",
+    "Full-Time"
    ],
    "cat": "it"
   },
   {
-   "title": "Senior Manager, Corporate Strategy & Development (all genders)",
-   "org": "hellofresh",
-   "loc": "Berlin, Berlin",
-   "type": "abroad",
-   "src": "Arbeitnow",
-   "date": "2026-12-20",
-   "url": "https://www.arbeitnow.com/jobs/companies/hellofresh/senior-manager-corporate-strategy-development-all-genders-berlin-berlin-378650",
+   "title": "Alpheratz Project - Valencia (Spain) Translation Quality Rater",
+   "org": "Welo Global",
+   "loc": "Spain",
+   "type": "remote",
+   "src": "Jobicy",
+   "date": "2026-12-21",
+   "url": "https://jobicy.com/jobs/163593-alpheratz-project-valencia-spain-translation-quality-rater",
    "tags": [
-    "Strategy"
+    "QA & Testing",
+    "Contract"
    ],
    "cat": "other"
   },
   {
-   "title": "Associate Director, Corporate Strategy & Development (all genders)",
-   "org": "hellofresh",
-   "loc": "Berlin, Berlin",
-   "type": "abroad",
-   "src": "Arbeitnow",
-   "date": "2026-12-20",
-   "url": "https://www.arbeitnow.com/jobs/companies/hellofresh/associate-director-corporate-strategy-development-all-genders-berlin-berlin-309233",
+   "title": "Alpheratz Project - Polish (Poland) Translation Quality Rater",
+   "org": "Welo Global",
+   "loc": "Poland",
+   "type": "remote",
+   "src": "Jobicy",
+   "date": "2026-12-21",
+   "url": "https://jobicy.com/jobs/163591-alpheratz-project-polish-poland-translation-quality-rater",
    "tags": [
-    "Strategy"
+    "QA & Testing",
+    "Contract"
    ],
    "cat": "other"
   },
   {
-   "title": "Lead Solutions Architect",
-   "org": "databricks",
-   "loc": "Munich",
-   "type": "abroad",
-   "src": "Arbeitnow",
-   "date": "2026-12-20",
-   "url": "https://www.arbeitnow.com/jobs/companies/databricks/lead-solutions-architect-munich-334634",
+   "title": "Alpheratz Project - Galician (Spain) Translation Quality Rater",
+   "org": "Welo Global",
+   "loc": "Spain",
+   "type": "remote",
+   "src": "Jobicy",
+   "date": "2026-12-21",
+   "url": "https://jobicy.com/jobs/163590-alpheratz-project-galician-spain-translation-quality-rater",
    "tags": [
-    "Field Engineering - Other"
+    "Content & Editorial",
+    "Contract"
+   ],
+   "cat": "other"
+  },
+  {
+   "title": "Alpheratz Project - Catalan (Spain) Translation Quality Rater",
+   "org": "Welo Global",
+   "loc": "Spain",
+   "type": "remote",
+   "src": "Jobicy",
+   "date": "2026-12-21",
+   "url": "https://jobicy.com/jobs/163589-alpheratz-project-catalan-spain-translation-quality-rater",
+   "tags": [
+    "Content & Editorial",
+    "Contract"
+   ],
+   "cat": "other"
+  },
+  {
+   "title": "Ads Quality Rater - Lithuanian (Lithuania)",
+   "org": "Welo Global",
+   "loc": "Lithuania",
+   "type": "remote",
+   "src": "Jobicy",
+   "date": "2026-12-21",
+   "url": "https://jobicy.com/jobs/163588-ads-quality-rater-lithuanian-lithuania-2",
+   "tags": [
+    "QA & Testing",
+    "Contract"
+   ],
+   "cat": "other"
+  },
+  {
+   "title": "Director of Agency Development",
+   "org": "StackAdapt",
+   "loc": "UK",
+   "type": "remote",
+   "src": "Jobicy",
+   "date": "2026-12-21",
+   "url": "https://jobicy.com/jobs/163587-director-of-agency-development",
+   "tags": [
+    "Business Development",
+    "Full-Time"
+   ],
+   "cat": "other"
+  },
+  {
+   "title": "Software Engineer (Go)",
+   "org": "Paddle",
+   "loc": "Ireland, Portugal, UK",
+   "type": "remote",
+   "src": "Jobicy",
+   "date": "2026-12-21",
+   "url": "https://jobicy.com/jobs/163586-software-engineer-go-2",
+   "tags": [
+    "Software Engineering",
+    "Full-Time"
    ],
    "cat": "it"
   },
   {
-   "title": "Tracking & Web Analytics Manager:in (m/w/d) - München",
-   "org": "Onlinebirdsgmbh",
-   "loc": "München, Bavaria",
-   "type": "abroad",
-   "src": "Arbeitnow",
-   "date": "2026-12-20",
-   "url": "https://www.arbeitnow.com/jobs/companies/onlinebirdsgmbh/tracking-web-analytics-managerin-munchen-munchen-bavaria-160329",
+   "title": "Channel Account Manager",
+   "org": "Cobalt",
+   "loc": "UK",
+   "type": "remote",
+   "src": "Jobicy",
+   "date": "2026-12-21",
+   "url": "https://jobicy.com/jobs/163585-channel-account-manager-5",
    "tags": [
-    "SEA/SEO"
+    "Business Development",
+    "Full-Time"
    ],
    "cat": "other"
   },
   {
-   "title": "Senior Technical Project Manager – Databricks Client Projects (m/f/d)",
-   "org": "Ultratendency",
-   "loc": "Magdeburg, Saxony-Anhalt",
-   "type": "abroad",
-   "src": "Arbeitnow",
-   "date": "2026-12-20",
-   "url": "https://www.arbeitnow.com/jobs/companies/ultratendency/senior-technical-project-manager-databricks-client-projects-magdeburg-saxony-anhalt-109587",
+   "title": "External Wholesaler, Life and Annuity Distribution - West Coast Spanish Speaking",
+   "org": "National Life Insurance Company",
+   "loc": "USA",
+   "type": "remote",
+   "src": "Jobicy",
+   "date": "2026-12-21",
+   "url": "https://jobicy.com/jobs/163604-external-wholesaler-life-and-annuity-distribution-west-coast-spanish-speaking",
    "tags": [
-    "Engineering"
-   ],
-   "cat": "it"
-  },
-  {
-   "title": "Data Engineer (m/f/*)",
-   "org": "Ultratendency",
-   "loc": "Magdeburg, Saxony-Anhalt",
-   "type": "abroad",
-   "src": "Arbeitnow",
-   "date": "2026-12-20",
-   "url": "https://www.arbeitnow.com/jobs/companies/ultratendency/data-engineer-m-f-magdeburg-saxony-anhalt-384250",
-   "tags": [
-    "Engineering"
-   ],
-   "cat": "it"
-  },
-  {
-   "title": "Business Development & Alliances Lead – Databricks, EMEA (m/w/*)",
-   "org": "Ultratendency",
-   "loc": "Magdeburg, Saxony-Anhalt",
-   "type": "abroad",
-   "src": "Arbeitnow",
-   "date": "2026-12-20",
-   "url": "https://www.arbeitnow.com/jobs/companies/ultratendency/business-development-alliances-lead-databricks-emea-m-w-magdeburg-saxony-anhalt-297632",
-   "tags": [
-    "Sales"
-   ],
-   "cat": "other"
-  },
-  {
-   "title": "Engineering Manager",
-   "org": "Finom",
-   "loc": "",
-   "type": "abroad",
-   "src": "Arbeitnow",
-   "date": "2026-12-20",
-   "url": "https://www.arbeitnow.com/jobs/companies/finom/engineering-manager-471068",
-   "tags": [
-    "Engineering"
-   ],
-   "cat": "it"
-  },
-  {
-   "title": "Data Platform Lead",
-   "org": "Finom",
-   "loc": "",
-   "type": "abroad",
-   "src": "Arbeitnow",
-   "date": "2026-12-20",
-   "url": "https://www.arbeitnow.com/jobs/companies/finom/data-platform-lead-110310",
-   "tags": [
-    "Data Engineering"
-   ],
-   "cat": "it"
-  },
-  {
-   "title": "Staff Security Engineer, Agentic",
-   "org": "Duck Duck Go",
-   "loc": "Remote",
-   "type": "abroad",
-   "src": "Arbeitnow",
-   "date": "2026-12-20",
-   "url": "https://www.arbeitnow.com/jobs/companies/duck-duck-go/remote-staff-security-engineer-agentic-16398",
-   "tags": [
-    "Engineering"
-   ],
-   "cat": "it"
-  },
-  {
-   "title": "Staff Security Engineer, AppSec",
-   "org": "Duck Duck Go",
-   "loc": "Remote",
-   "type": "abroad",
-   "src": "Arbeitnow",
-   "date": "2026-12-20",
-   "url": "https://www.arbeitnow.com/jobs/companies/duck-duck-go/remote-staff-security-engineer-appsec-5477",
-   "tags": [
-    "Engineering"
-   ],
-   "cat": "it"
-  },
-  {
-   "title": "Senior Product Manager",
-   "org": "Cosuno",
-   "loc": "Berlin/Remote",
-   "type": "abroad",
-   "src": "Arbeitnow",
-   "date": "2026-12-20",
-   "url": "https://www.arbeitnow.com/jobs/companies/cosuno/senior-product-manager-berlin-127444",
-   "tags": [
-    "Tech"
-   ],
-   "cat": "other"
-  },
-  {
-   "title": "Compliance Specialist - Informationssicherheit in Voll- oder Teilzeit (m/w/d)",
-   "org": "cbs Corporate Business Solutions GmbH",
-   "loc": "Heidelberg, Baden-Württemberg, Deutschland",
-   "type": "abroad",
-   "src": "Arbeitnow",
-   "date": "2026-12-20",
-   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/compliance-specialist-informationssicherheit-in-voll-oder-teilzeit-heidelberg-93316",
-   "tags": [
-    "Corporate Development & Contrace Management"
-   ],
-   "cat": "other"
-  },
-  {
-   "title": "Masterarbeit/Werkstudent – Agentic AI & Multi-Agenten-Systeme (m/w/d)",
-   "org": "cbs Corporate Business Solutions GmbH",
-   "loc": "Heidelberg, Baden-Württemberg, Deutschland",
-   "type": "abroad",
-   "src": "Arbeitnow",
-   "date": "2026-12-20",
-   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/masterarbeit-werkstudent-agentic-ai-multi-agenten-systeme-heidelberg-17564",
-   "tags": [
-    "Managed Cloud Services"
-   ],
-   "cat": "other"
-  },
-  {
-   "title": "Fachinformatiker Systemintegration (m/w/d)",
-   "org": "Lamm HR GmbH",
-   "loc": "Zell, Rheinland-Pfalz, Deutschland",
-   "type": "abroad",
-   "src": "Arbeitnow",
-   "date": "2026-12-20",
-   "url": "https://www.arbeitnow.com/jobs/companies/lamm-hr-gmbh/fachinformatiker-systemintegration-zell-183501",
-   "tags": [
-    "IT"
-   ],
-   "cat": "other"
-  },
-  {
-   "title": "SPS-Programmierer (m/w/d) Twincat-3",
-   "org": "Lamm HR GmbH",
-   "loc": "Mannheim, Rheinland-Pfalz, Deutschland",
-   "type": "abroad",
-   "src": "Arbeitnow",
-   "date": "2026-12-20",
-   "url": "https://www.arbeitnow.com/jobs/companies/lamm-hr-gmbh/sps-programmierer-twincat-3-mannheim-222095",
-   "tags": [
-    "IT"
-   ],
-   "cat": "other"
-  },
-  {
-   "title": "Masseur/in (m/w/d) - Super Verdienst !",
-   "org": "Medi Spa GmbH",
-   "loc": "Herne",
-   "type": "abroad",
-   "src": "Arbeitnow",
-   "date": "2026-12-20",
-   "url": "https://www.arbeitnow.com/jobs/companies/medi-spa-gmbh/masseur-in-super-verdienst-herne-294651",
-   "tags": [
-    "Beauty",
-    "Wellness"
-   ],
-   "cat": "other"
-  },
-  {
-   "title": "Sales Manager M&A (m/w/d), remote",
-   "org": "Levaris Capital",
-   "loc": "Berlin",
-   "type": "abroad",
-   "src": "Arbeitnow",
-   "date": "2026-12-20",
-   "url": "https://www.arbeitnow.com/jobs/companies/levaris-capital/sales-manager-ma-remote-berlin-167055",
-   "tags": [
-    "Remote",
-    "Mergers & Acquisitions"
-   ],
-   "cat": "other"
-  },
-  {
-   "title": "Praktikum Sales M&A (m/w/d)",
-   "org": "Levaris Capital",
-   "loc": "Berlin",
-   "type": "abroad",
-   "src": "Arbeitnow",
-   "date": "2026-12-20",
-   "url": "https://www.arbeitnow.com/jobs/companies/levaris-capital/praktikum-sales-ma-berlin-436688",
-   "tags": [
-    "Remote",
-    "Mergers & Acquisitions"
-   ],
-   "cat": "other"
-  },
-  {
-   "title": "Werkstudent Sales M&A (m/w/d), remote",
-   "org": "Levaris Capital",
-   "loc": "Berlin",
-   "type": "abroad",
-   "src": "Arbeitnow",
-   "date": "2026-12-20",
-   "url": "https://www.arbeitnow.com/jobs/companies/levaris-capital/werkstudent-sales-ma-remote-berlin-292797",
-   "tags": [
-    "Remote",
-    "Mergers & Acquisitions"
-   ],
-   "cat": "other"
-  },
-  {
-   "title": "Senior UX Researcher (Mensch)",
-   "org": "Taikonauten GmbH",
-   "loc": "Berlin",
-   "type": "abroad",
-   "src": "Arbeitnow",
-   "date": "2026-12-20",
-   "url": "https://www.arbeitnow.com/jobs/companies/taikonauten-gmbh/senior-ux-researcher-mensch-berlin-25608",
-   "tags": [
-    "Media",
-    "Screen and Web Design"
-   ],
-   "cat": "other"
-  },
-  {
-   "title": "Teamleiter (m/w/d) im Finanzvertrieb (German Speaking)",
-   "org": "Andreas Plumari, Büro für Deutsche Vermögensberatung",
-   "loc": "Donaueschingen",
-   "type": "abroad",
-   "src": "Arbeitnow",
-   "date": "2026-12-20",
-   "url": "https://www.arbeitnow.com/jobs/companies/andreas-plumari-buro-fur-deutsche-vermogensberatung/teamleiter-im-finanzvertrieb-german-speaking-donaueschingen-193826",
-   "tags": [
-    "Finance",
-    "vocational"
+    "Sales",
+    "Full-Time"
    ],
    "cat": "bank"
   },
   {
-   "title": "Senior Consultant Media (Mensch)",
-   "org": "wppmedia",
-   "loc": "Hamburg",
-   "type": "abroad",
-   "src": "Arbeitnow",
-   "date": "2026-12-20",
-   "url": "https://www.arbeitnow.com/jobs/companies/wppmedia/senior-consultant-media-mensch-hamburg-145611",
-   "tags": [
-    "Client Teams"
-   ],
-   "cat": "other"
-  },
-  {
-   "title": "Associate Director Partner Investment (Mensch)",
-   "org": "wppmedia",
-   "loc": "Dusseldorf",
-   "type": "abroad",
-   "src": "Arbeitnow",
-   "date": "2026-12-20",
-   "url": "https://www.arbeitnow.com/jobs/companies/wppmedia/associate-director-partner-investment-mensch-dusseldorf-376915",
-   "tags": [
-    "Media Management & Delivery"
-   ],
-   "cat": "other"
-  },
-  {
-   "title": "Management Berater:in - AI & Data (m/w/d)",
-   "org": "alixpartners",
-   "loc": "",
-   "type": "abroad",
-   "src": "Arbeitnow",
-   "date": "2026-12-20",
-   "url": "https://www.arbeitnow.com/jobs/companies/alixpartners/management-beraterin-ai-data-439367",
-   "tags": [
-    "AI and Data"
-   ],
-   "cat": "it"
-  },
-  {
-   "title": "Co-Founder & CTO | AI & ML Startup",
-   "org": "Founders Factory",
-   "loc": "Berlin",
-   "type": "abroad",
-   "src": "Arbeitnow",
-   "date": "2026-12-20",
-   "url": "https://www.arbeitnow.com/jobs/companies/founders-factory/co-founder-cto-ai-ml-startup-berlin-189973",
-   "tags": [
-    "Berlin Studio"
-   ],
-   "cat": "other"
-  },
-  {
-   "title": "Senior Partner Manager (German speaking)",
-   "org": "Perk",
-   "loc": "Berlin",
-   "type": "abroad",
-   "src": "Arbeitnow",
-   "date": "2026-12-20",
-   "url": "https://www.arbeitnow.com/jobs/companies/perk/senior-partner-manager-german-speaking-berlin-442027",
-   "tags": [
-    "Sales"
-   ],
-   "cat": "other"
-  },
-  {
-   "title": "Founder's Associate (Product & Operations)",
-   "org": "Mercura",
-   "loc": "Munich",
-   "type": "abroad",
-   "src": "Arbeitnow",
-   "date": "2026-12-20",
-   "url": "https://www.arbeitnow.com/jobs/companies/mercura/founders-associate-product-operations-munich-330288",
-   "tags": [
-    "Product & Operations"
-   ],
-   "cat": "other"
-  },
-  {
-   "title": "Founding Talent Recruiter",
-   "org": "Mercura",
-   "loc": "Munich",
-   "type": "abroad",
-   "src": "Arbeitnow",
-   "date": "2026-12-20",
-   "url": "https://www.arbeitnow.com/jobs/companies/mercura/founding-talent-recruiter-munich-473466",
-   "tags": [
-    "Product & Operations"
-   ],
-   "cat": "other"
-  },
-  {
-   "title": "Verkäuferin / Weihnachtsaushilfe (m/w/d) – Pop-up-Store / Teilzeit / Werkstudent",
-   "org": "Gusti Leder GmbH",
-   "loc": "Freiburg im Breisgau, Baden-Württemberg, Deutschland",
-   "type": "abroad",
-   "src": "Arbeitnow",
-   "date": "2026-12-20",
-   "url": "https://www.arbeitnow.com/jobs/companies/gusti-leder-gmbh/verkauferin-weihnachtsaushilfe-pop-up-store-teilzeit-werkstudent-freiburg-im-breisgau-40547",
-   "tags": [
-    "Stores"
-   ],
-   "cat": "other"
-  },
-  {
-   "title": "Hardware Test Engineer (m/f/d)",
-   "org": "Agilerobotsse",
-   "loc": "Munich, Bavaria",
-   "type": "abroad",
-   "src": "Arbeitnow",
-   "date": "2026-12-20",
-   "url": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/hardware-test-engineer-munich-bavaria-330523",
-   "tags": [
-    "Robot Group 2"
-   ],
-   "cat": "it"
-  },
-  {
-   "title": "(Senior) Java Test Automation Engineer (m/f/d)",
-   "org": "ecosio",
-   "loc": "Austria, Spain, UK, Italy, Hungary, Portugal, Croatia - Remote",
-   "type": "abroad",
-   "src": "Arbeitnow",
-   "date": "2026-12-20",
-   "url": "https://www.arbeitnow.com/jobs/companies/ecosio/remote-senior-java-test-automation-engineer-195679",
-   "tags": [
-    "Messaging Development"
-   ],
-   "cat": "it"
-  },
-  {
-   "title": "Regional Sales Director",
-   "org": "gitlab",
-   "loc": "Remote",
-   "type": "abroad",
-   "src": "Arbeitnow",
-   "date": "2026-12-20",
-   "url": "https://www.arbeitnow.com/jobs/companies/gitlab/remote-regional-sales-director-39999",
-   "tags": [
-    "EMEA - Enterprise"
-   ],
-   "cat": "other"
-  },
-  {
-   "title": "Senior Engineering Manager",
-   "org": "FirstPrinciples",
-   "loc": "Anywhere",
-   "type": "remote",
-   "src": "Jobicy",
-   "date": "2026-12-20",
-   "url": "https://jobicy.com/jobs/170195-senior-engineering-manager-4",
-   "tags": [
-    "Software Engineering",
-    "Full-Time"
-   ],
-   "cat": "it"
-  },
-  {
-   "title": "Brand Designer, Marketing (Contract)",
-   "org": "Intro",
+   "title": "B2B & Brand Social Media Senior Manager (US)",
+   "org": "Wellhub",
    "loc": "USA",
    "type": "remote",
    "src": "Jobicy",
-   "date": "2026-12-20",
-   "url": "https://jobicy.com/jobs/170194-brand-designer-marketing-contract",
-   "tags": [
-    "Creative & Design",
-    "Contract"
-   ],
-   "cat": "it"
-  },
-  {
-   "title": "Forward Deployed Engineer, East",
-   "org": "Ent",
-   "loc": "USA",
-   "type": "remote",
-   "src": "Jobicy",
-   "date": "2026-12-20",
-   "url": "https://jobicy.com/jobs/170193-forward-deployed-engineer-east",
-   "tags": [
-    "Cybersecurity",
-    "Full-Time"
-   ],
-   "cat": "it"
-  },
-  {
-   "title": "Digital Customer Success Manager, Corporate",
-   "org": "AlphaSense",
-   "loc": "USA",
-   "type": "remote",
-   "src": "Jobicy",
-   "date": "2026-12-20",
-   "url": "https://jobicy.com/jobs/170192-digital-customer-success-manager-corporate",
-   "tags": [
-    "Customer Support & Success",
-    "Full-Time"
-   ],
-   "cat": "other"
-  },
-  {
-   "title": "Member of Technical Staff, Engineering",
-   "org": "FirstPrinciples",
-   "loc": "Canada",
-   "type": "remote",
-   "src": "Jobicy",
-   "date": "2026-12-20",
-   "url": "https://jobicy.com/jobs/170191-member-of-technical-staff-engineering",
-   "tags": [
-    "Software Engineering",
-    "Full-Time"
-   ],
-   "cat": "it"
-  },
-  {
-   "title": "Sr. Customer Success Executive",
-   "org": "Luma Health",
-   "loc": "USA",
-   "type": "remote",
-   "src": "Jobicy",
-   "date": "2026-12-20",
-   "url": "https://jobicy.com/jobs/170190-sr-customer-success-executive",
-   "tags": [
-    "Customer Support & Success",
-    "Full-Time"
-   ],
-   "cat": "other"
-  },
-  {
-   "title": "Physical Security Systems Administrator",
-   "org": "Bogaard Group International",
-   "loc": "USA",
-   "type": "remote",
-   "src": "Jobicy",
-   "date": "2026-12-20",
-   "url": "https://jobicy.com/jobs/170188-physical-security-systems-administrator",
-   "tags": [
-    "Technical Support",
-    "Full-Time"
-   ],
-   "cat": "other"
-  },
-  {
-   "title": "Video Editor, Social Media (Contract)",
-   "org": "Intro",
-   "loc": "USA",
-   "type": "remote",
-   "src": "Jobicy",
-   "date": "2026-12-20",
-   "url": "https://jobicy.com/jobs/170187-video-editor-social-media-contract",
-   "tags": [
-    "Creative & Design",
-    "Contract"
-   ],
-   "cat": "other"
-  },
-  {
-   "title": "AI Engineer",
-   "org": "Ent",
-   "loc": "Canada, USA",
-   "type": "remote",
-   "src": "Jobicy",
-   "date": "2026-12-20",
-   "url": "https://jobicy.com/jobs/170186-ai-engineer-8",
-   "tags": [
-    "Software Engineering",
-    "Full-Time"
-   ],
-   "cat": "it"
-  },
-  {
-   "title": "Account Director, Corporate (Energy and Industrials)",
-   "org": "AlphaSense",
-   "loc": "USA",
-   "type": "remote",
-   "src": "Jobicy",
-   "date": "2026-12-20",
-   "url": "https://jobicy.com/jobs/170185-account-director-corporate-energy-and-industrials",
-   "tags": [
-    "Customer Support & Success",
-    "Full-Time"
-   ],
-   "cat": "other"
-  },
-  {
-   "title": "Senior Digital Marketing Channel Manager, SEO & AEO",
-   "org": "Headway.co",
-   "loc": "USA",
-   "type": "remote",
-   "src": "Jobicy",
-   "date": "2026-12-20",
-   "url": "https://jobicy.com/jobs/170183-senior-digital-marketing-channel-manager-seo-aeo",
-   "tags": [
-    "SEO",
-    "Full-Time"
-   ],
-   "cat": "other"
-  },
-  {
-   "title": "Litigation Attorney",
-   "org": "Scale LLP",
-   "loc": "USA",
-   "type": "remote",
-   "src": "Jobicy",
-   "date": "2026-12-20",
-   "url": "https://jobicy.com/jobs/170182-litigation-attorney",
-   "tags": [
-    "Legal & Compliance",
-    "Full-Time"
-   ],
-   "cat": "other"
-  },
-  {
-   "title": "Digital Marketing Manager, Emerging Channels",
-   "org": "Headway.co",
-   "loc": "USA",
-   "type": "remote",
-   "src": "Jobicy",
-   "date": "2026-12-20",
-   "url": "https://jobicy.com/jobs/170181-digital-marketing-manager-emerging-channels",
+   "date": "2026-12-21",
+   "url": "https://jobicy.com/jobs/163602-b2b-brand-social-media-senior-manager-us",
    "tags": [
     "Marketing & Sales",
     "Full-Time"
@@ -2641,13 +2622,55 @@
    "cat": "other"
   },
   {
-   "title": "Litigation Associate",
-   "org": "Scale LLP",
+   "title": "External Wholesaler, Life and Annuity Distribution - Mandarin Speaking",
+   "org": "National Life Insurance Company",
    "loc": "USA",
    "type": "remote",
    "src": "Jobicy",
-   "date": "2026-12-20",
-   "url": "https://jobicy.com/jobs/170180-litigation-associate",
+   "date": "2026-12-21",
+   "url": "https://jobicy.com/jobs/163599-external-wholesaler-life-and-annuity-distribution-mandarin-speaking",
+   "tags": [
+    "Sales",
+    "Full-Time"
+   ],
+   "cat": "bank"
+  },
+  {
+   "title": "External Wholesaler (Life and Annuity Distribution)",
+   "org": "National Life Insurance Company",
+   "loc": "USA",
+   "type": "remote",
+   "src": "Jobicy",
+   "date": "2026-12-21",
+   "url": "https://jobicy.com/jobs/163595-external-wholesaler-life-and-annuity-distribution",
+   "tags": [
+    "Sales",
+    "Full-Time"
+   ],
+   "cat": "bank"
+  },
+  {
+   "title": "Enterprise Account Executive, NYC",
+   "org": "Horizon3.ai",
+   "loc": "USA",
+   "type": "remote",
+   "src": "Jobicy",
+   "date": "2026-12-21",
+   "url": "https://jobicy.com/jobs/163557-enterprise-account-executive-nyc-2",
+   "tags": [
+    "Sales",
+    "Full-Time"
+   ],
+   "cat": "other"
+  },
+  {
+   "title": "Manager, Business Risk and AI Automation",
+   "org": "Reddit",
+   "loc": "USA",
+   "type": "remote",
+   "src": "Jobicy",
+   "date": "2026-12-21",
+   "url": "https://jobicy.com/jobs/163556-manager-business-risk-and-ai-automation",
    "tags": [
     "Legal & Compliance",
     "Full-Time"
@@ -2655,83 +2678,27 @@
    "cat": "other"
   },
   {
-   "title": "Digital Marketing Channel Manager, Social & Premium Video",
-   "org": "Headway.co",
+   "title": "Outbound Sales Development Representative",
+   "org": "Fleetio",
    "loc": "USA",
    "type": "remote",
    "src": "Jobicy",
-   "date": "2026-12-20",
-   "url": "https://jobicy.com/jobs/170179-digital-marketing-channel-manager-social-premium-video",
+   "date": "2026-12-21",
+   "url": "https://jobicy.com/jobs/163555-outbound-sales-development-representative-2",
    "tags": [
-    "Marketing & Sales",
+    "Sales",
     "Full-Time"
    ],
    "cat": "other"
   },
   {
-   "title": "Labor & Employment Partner",
-   "org": "Scale LLP",
-   "loc": "USA",
+   "title": "Engineering Manager - Developer Tools (Starcraft)",
+   "org": "Canonical",
+   "loc": "LATAM, Canada, USA",
    "type": "remote",
    "src": "Jobicy",
-   "date": "2026-12-20",
-   "url": "https://jobicy.com/jobs/170178-labor-employment-partner",
-   "tags": [
-    "Legal & Compliance",
-    "Full-Time"
-   ],
-   "cat": "other"
-  },
-  {
-   "title": "Staff Data Scientist, SEO & AEO",
-   "org": "Headway.co",
-   "loc": "USA",
-   "type": "remote",
-   "src": "Jobicy",
-   "date": "2026-12-20",
-   "url": "https://jobicy.com/jobs/170177-staff-data-scientist-seo-aeo",
-   "tags": [
-    "Data Science & Analytics",
-    "Full-Time"
-   ],
-   "cat": "it"
-  },
-  {
-   "title": "Commercial Litigation Associate",
-   "org": "Scale LLP",
-   "loc": "USA",
-   "type": "remote",
-   "src": "Jobicy",
-   "date": "2026-12-20",
-   "url": "https://jobicy.com/jobs/170176-commercial-litigation-associate",
-   "tags": [
-    "Legal & Compliance",
-    "Full-Time"
-   ],
-   "cat": "other"
-  },
-  {
-   "title": "Security Engineer (Detection & Response)",
-   "org": "Headway.co",
-   "loc": "USA",
-   "type": "remote",
-   "src": "Jobicy",
-   "date": "2026-12-20",
-   "url": "https://jobicy.com/jobs/170175-security-engineer-detection-response-2",
-   "tags": [
-    "Cybersecurity",
-    "Full-Time"
-   ],
-   "cat": "it"
-  },
-  {
-   "title": "Senior Software Engineer, Full-Stack",
-   "org": "Flipturn",
-   "loc": "USA",
-   "type": "remote",
-   "src": "Jobicy",
-   "date": "2026-12-20",
-   "url": "https://jobicy.com/jobs/170174-senior-software-engineer-full-stack-4",
+   "date": "2026-12-21",
+   "url": "https://jobicy.com/jobs/163575-engineering-manager-developer-tools-starcraft",
    "tags": [
     "Software Engineering",
     "Full-Time"
@@ -2739,69 +2706,69 @@
    "cat": "it"
   },
   {
-   "title": "Solutions Architect - ESP",
-   "org": "GitLab",
-   "loc": "Spain",
+   "title": "Staff Site Reliability Engineer (Remote in Brazil)",
+   "org": "KnowBe4, Inc.",
+   "loc": "Brazil",
    "type": "remote",
    "src": "Jobicy",
-   "date": "2026-12-20",
-   "url": "https://jobicy.com/jobs/170172-solutions-architect-esp",
+   "date": "2026-12-21",
+   "url": "https://jobicy.com/jobs/163574-staff-site-reliability-engineer-remote-in-brazil",
    "tags": [
-    "Sales",
-    "Full-Time"
-   ],
-   "cat": "other"
-  },
-  {
-   "title": "Senior Solutions Architect (South Korea)",
-   "org": "GitLab",
-   "loc": "South Korea",
-   "type": "remote",
-   "src": "Jobicy",
-   "date": "2026-12-20",
-   "url": "https://jobicy.com/jobs/170171-senior-solutions-architect-south-korea",
-   "tags": [
-    "Sales",
-    "Full-Time"
-   ],
-   "cat": "other"
-  },
-  {
-   "title": "Senior Data Scientist / ML Engineer",
-   "org": "Cloudbeds",
-   "loc": "Europe",
-   "type": "remote",
-   "src": "Jobicy",
-   "date": "2026-12-20",
-   "url": "https://jobicy.com/jobs/170170-senior-data-scientist-ml-engineer",
-   "tags": [
-    "Data Science & Analytics",
+    "DevOps & Infrastructure",
     "Full-Time"
    ],
    "cat": "it"
   },
   {
-   "title": "Senior Insurance Product Manager, UK Market",
-   "org": "Lemonade",
-   "loc": "UK",
+   "title": "Head of MyG Core Workflows",
+   "org": "Geotab",
+   "loc": "USA",
    "type": "remote",
    "src": "Jobicy",
-   "date": "2026-12-20",
-   "url": "https://jobicy.com/jobs/170169-senior-insurance-product-manager-uk-market-2",
+   "date": "2026-12-21",
+   "url": "https://jobicy.com/jobs/163571-head-of-myg-core-workflows",
    "tags": [
     "Product & Operations",
     "Full-Time"
    ],
-   "cat": "bank"
+   "cat": "other"
   },
   {
-   "title": "Senior Accounting Specialist, Onboarding",
-   "org": "Cloudbeds",
-   "loc": "LATAM, Canada, Europe",
+   "title": "Staff Software Engineer, eCommerce",
+   "org": "Liftoff",
+   "loc": "USA",
    "type": "remote",
    "src": "Jobicy",
-   "date": "2026-12-20",
-   "url": "https://jobicy.com/jobs/170168-senior-accounting-specialist-onboarding",
+   "date": "2026-12-21",
+   "url": "https://jobicy.com/jobs/163570-staff-software-engineer-ecommerce",
+   "tags": [
+    "Software Engineering",
+    "Full-Time"
+   ],
+   "cat": "it"
+  },
+  {
+   "title": "Field Hardware Engineer",
+   "org": "Geotab",
+   "loc": "USA",
+   "type": "remote",
+   "src": "Jobicy",
+   "date": "2026-12-21",
+   "url": "https://jobicy.com/jobs/163564-field-hardware-engineer",
+   "tags": [
+    "Technical Support",
+    "Full-Time"
+   ],
+   "cat": "it"
+  },
+  {
+   "title": "Senior Analyst, Financial Reporting",
+   "org": "Liftoff",
+   "loc": "USA",
+   "type": "remote",
+   "src": "Jobicy",
+   "date": "2026-12-21",
+   "url": "https://jobicy.com/jobs/163563-senior-analyst-financial-reporting",
    "tags": [
     "Finance & Accounting",
     "Full-Time"
@@ -2809,13 +2776,13 @@
    "cat": "bank"
   },
   {
-   "title": "Senior Solutions Architect (Japan)",
-   "org": "GitLab",
-   "loc": "Japan",
+   "title": "GTM Lead",
+   "org": "Liftoff",
+   "loc": "USA",
    "type": "remote",
    "src": "Jobicy",
-   "date": "2026-12-20",
-   "url": "https://jobicy.com/jobs/170167-senior-solutions-architect-japan-2",
+   "date": "2026-12-21",
+   "url": "https://jobicy.com/jobs/163558-gtm-lead",
    "tags": [
     "Sales",
     "Full-Time"
@@ -2823,13 +2790,13 @@
    "cat": "other"
   },
   {
-   "title": "Complaints Specialist, UK",
-   "org": "Lemonade",
-   "loc": "UK",
+   "title": "Senior Contracts and Budget Associate/Assoc Contracts Manager",
+   "org": "Precision Medicine Group",
+   "loc": "South Korea",
    "type": "remote",
    "src": "Jobicy",
-   "date": "2026-12-20",
-   "url": "https://jobicy.com/jobs/170166-complaints-specialist-uk-2",
+   "date": "2026-12-21",
+   "url": "https://jobicy.com/jobs/163535-senior-contracts-and-budget-associate-assoc-contracts-manager",
    "tags": [
     "Legal & Compliance",
     "Full-Time"
@@ -2837,13 +2804,181 @@
    "cat": "other"
   },
   {
-   "title": "Product Marketing - Agents",
-   "org": "Elevenlabs",
-   "loc": "Poland, UK, USA",
+   "title": "Android Engineer (APAC Remote)",
+   "org": "Binance",
+   "loc": "APAC",
    "type": "remote",
    "src": "Jobicy",
-   "date": "2026-12-20",
-   "url": "https://jobicy.com/jobs/170165-product-marketing-agents-3",
+   "date": "2026-12-21",
+   "url": "https://jobicy.com/jobs/163534-android-engineer-apac-remote",
+   "tags": [
+    "Software Engineering",
+    "Full-Time"
+   ],
+   "cat": "it"
+  },
+  {
+   "title": "Data Center Construction Manager",
+   "org": "Armada",
+   "loc": "Australia",
+   "type": "remote",
+   "src": "Jobicy",
+   "date": "2026-12-21",
+   "url": "https://jobicy.com/jobs/163533-data-center-construction-manager",
+   "tags": [
+    "Project & Program Management",
+    "Full-Time"
+   ],
+   "cat": "it"
+  },
+  {
+   "title": "Sr. Clinical Research Associate (Australia)",
+   "org": "Alimentiv",
+   "loc": "Australia",
+   "type": "remote",
+   "src": "Jobicy",
+   "date": "2026-12-21",
+   "url": "https://jobicy.com/jobs/163532-sr-clinical-research-associate-australia",
+   "tags": [
+    "Healthcare & Medical",
+    "Full-Time"
+   ],
+   "cat": "other"
+  },
+  {
+   "title": "Account Manager, Scale",
+   "org": "Braze",
+   "loc": "Australia",
+   "type": "remote",
+   "src": "Jobicy",
+   "date": "2026-12-21",
+   "url": "https://jobicy.com/jobs/163531-account-manager-scale",
+   "tags": [
+    "Sales",
+    "Full-Time"
+   ],
+   "cat": "other"
+  },
+  {
+   "title": "Regulatory and Site Start Up Specialist",
+   "org": "Precision Medicine Group",
+   "loc": "South Korea",
+   "type": "remote",
+   "src": "Jobicy",
+   "date": "2026-12-21",
+   "url": "https://jobicy.com/jobs/163530-regulatory-and-site-start-up-specialist-2",
+   "tags": [
+    "Healthcare & Medical",
+    "Full-Time"
+   ],
+   "cat": "other"
+  },
+  {
+   "title": "New Business Account Executive - Nordics",
+   "org": "GitLab",
+   "loc": "Netherlands, Sweden, UK",
+   "type": "remote",
+   "src": "Jobicy",
+   "date": "2026-12-21",
+   "url": "https://jobicy.com/jobs/163526-new-business-account-executive-nordics",
+   "tags": [
+    "Sales",
+    "Full-Time"
+   ],
+   "cat": "other"
+  },
+  {
+   "title": "Senior Accountant",
+   "org": "saas.group",
+   "loc": "Europe",
+   "type": "remote",
+   "src": "Jobicy",
+   "date": "2026-12-21",
+   "url": "https://jobicy.com/jobs/163521-senior-accountant-13",
+   "tags": [
+    "Finance & Accounting",
+    "Full-Time"
+   ],
+   "cat": "bank"
+  },
+  {
+   "title": "Backend Engineer (Ruby), AI Engineering: AI Catalog",
+   "org": "GitLab",
+   "loc": "UK",
+   "type": "remote",
+   "src": "Jobicy",
+   "date": "2026-12-21",
+   "url": "https://jobicy.com/jobs/163519-backend-engineer-ruby-ai-engineering-ai-catalog",
+   "tags": [
+    "Software Engineering",
+    "Full-Time"
+   ],
+   "cat": "it"
+  },
+  {
+   "title": "Senior Back End Engineer",
+   "org": "Horizon3.ai",
+   "loc": "USA",
+   "type": "remote",
+   "src": "Jobicy",
+   "date": "2026-12-21",
+   "url": "https://jobicy.com/jobs/163548-senior-back-end-engineer-2",
+   "tags": [
+    "Software Engineering",
+    "Full-Time"
+   ],
+   "cat": "it"
+  },
+  {
+   "title": "Community Manager – French Speaking (12-Month Contract)",
+   "org": "Reddit",
+   "loc": "Ireland, UK",
+   "type": "remote",
+   "src": "Jobicy",
+   "date": "2026-12-21",
+   "url": "https://jobicy.com/jobs/163547-community-manager-french-speaking-12-month-contract",
+   "tags": [
+    "Marketing & Sales",
+    "Contract"
+   ],
+   "cat": "other"
+  },
+  {
+   "title": "Account Executive, SMB",
+   "org": "Fleetio",
+   "loc": "USA",
+   "type": "remote",
+   "src": "Jobicy",
+   "date": "2026-12-21",
+   "url": "https://jobicy.com/jobs/163546-account-executive-smb-4",
+   "tags": [
+    "Sales",
+    "Full-Time"
+   ],
+   "cat": "other"
+  },
+  {
+   "title": "Senior QA Engineer",
+   "org": "HyperHug",
+   "loc": "Cyprus",
+   "type": "remote",
+   "src": "Jobicy",
+   "date": "2026-12-21",
+   "url": "https://jobicy.com/jobs/163545-senior-qa-engineer-6",
+   "tags": [
+    "QA & Testing",
+    "Full-Time"
+   ],
+   "cat": "it"
+  },
+  {
+   "title": "Growth & Campaign Manager - SEA",
+   "org": "Binance",
+   "loc": "Philippines",
+   "type": "remote",
+   "src": "Jobicy",
+   "date": "2026-12-21",
+   "url": "https://jobicy.com/jobs/163544-growth-campaign-manager-sea",
    "tags": [
     "Marketing & Sales",
     "Full-Time"
@@ -2851,27 +2986,13 @@
    "cat": "other"
   },
   {
-   "title": "Manager, HRBP",
-   "org": "Cloudbeds",
-   "loc": "Canada, Europe, USA",
+   "title": "Binance Accelerator Program - VIP Sales operation",
+   "org": "Binance",
+   "loc": "Hong Kong",
    "type": "remote",
    "src": "Jobicy",
-   "date": "2026-12-20",
-   "url": "https://jobicy.com/jobs/170164-manager-hrbp",
-   "tags": [
-    "HR & Recruiting",
-    "Full-Time"
-   ],
-   "cat": "other"
-  },
-  {
-   "title": "Renewals Manager - DACH",
-   "org": "GitLab",
-   "loc": "Ireland, UK",
-   "type": "remote",
-   "src": "Jobicy",
-   "date": "2026-12-20",
-   "url": "https://jobicy.com/jobs/170163-renewals-manager-dach",
+   "date": "2026-12-21",
+   "url": "https://jobicy.com/jobs/163540-binance-accelerator-program-vip-sales-operation",
    "tags": [
     "Sales",
     "Full-Time"
@@ -2879,13 +3000,69 @@
    "cat": "other"
   },
   {
-   "title": "Claims Experience Advocate, French Market (Netherlands or France remote)",
-   "org": "Lemonade",
-   "loc": "France, Netherlands",
+   "title": "Strategic Account Executive, Mining",
+   "org": "Armada",
+   "loc": "Australia",
    "type": "remote",
    "src": "Jobicy",
-   "date": "2026-12-20",
-   "url": "https://jobicy.com/jobs/170162-claims-experience-advocate-french-market-netherlands-or-france-remote-4",
+   "date": "2026-12-21",
+   "url": "https://jobicy.com/jobs/163537-strategic-account-executive-mining",
+   "tags": [
+    "Sales",
+    "Full-Time"
+   ],
+   "cat": "other"
+  },
+  {
+   "title": "Senior Customer Engineer, AI-Factory",
+   "org": "Armada",
+   "loc": "Australia",
+   "type": "remote",
+   "src": "Jobicy",
+   "date": "2026-12-21",
+   "url": "https://jobicy.com/jobs/163536-senior-customer-engineer-ai-factory",
+   "tags": [
+    "DevOps & Infrastructure",
+    "Full-Time"
+   ],
+   "cat": "it"
+  },
+  {
+   "title": "Product Manager, Data & AI",
+   "org": "Freshpaint",
+   "loc": "USA",
+   "type": "remote",
+   "src": "Jobicy",
+   "date": "2026-12-21",
+   "url": "https://jobicy.com/jobs/163491-product-manager-data-ai",
+   "tags": [
+    "Product & Operations",
+    "Full-Time"
+   ],
+   "cat": "it"
+  },
+  {
+   "title": "Manager, Organic Social",
+   "org": "Wpromote",
+   "loc": "USA",
+   "type": "remote",
+   "src": "Jobicy",
+   "date": "2026-12-21",
+   "url": "https://jobicy.com/jobs/163489-manager-organic-social",
+   "tags": [
+    "Marketing & Sales",
+    "Full-Time"
+   ],
+   "cat": "other"
+  },
+  {
+   "title": "Principal Customer Success Manager",
+   "org": "Fin",
+   "loc": "USA",
+   "type": "remote",
+   "src": "Jobicy",
+   "date": "2026-12-21",
+   "url": "https://jobicy.com/jobs/163511-principal-customer-success-manager",
    "tags": [
     "Customer Support & Success",
     "Full-Time"
@@ -2893,270 +3070,258 @@
    "cat": "other"
   },
   {
-   "title": "Strategic Account Executive",
-   "org": "Twilio",
-   "loc": "Ireland, Spain, UK",
+   "title": "Senior Product Manager (Prediction Markets)",
+   "org": "Phantom",
+   "loc": "USA",
    "type": "remote",
    "src": "Jobicy",
-   "date": "2026-12-20",
-   "url": "https://jobicy.com/jobs/170161-strategic-account-executive-24",
+   "date": "2026-12-21",
+   "url": "https://jobicy.com/jobs/163507-senior-product-manager-prediction-markets",
    "tags": [
-    "Sales",
+    "Product & Operations",
     "Full-Time"
    ],
    "cat": "other"
   },
   {
-   "title": "Full-Stack Engineer - Creative Agents",
-   "org": "Elevenlabs",
+   "title": "Head of Internal Communications",
+   "org": "Phantom",
+   "loc": "USA",
+   "type": "remote",
+   "src": "Jobicy",
+   "date": "2026-12-21",
+   "url": "https://jobicy.com/jobs/163504-head-of-internal-communications",
+   "tags": [
+    "Content & Editorial",
+    "Full-Time"
+   ],
+   "cat": "other"
+  },
+  {
+   "title": "Senior Director, Client Strategy (Media Strategy)",
+   "org": "Wpromote",
+   "loc": "USA",
+   "type": "remote",
+   "src": "Jobicy",
+   "date": "2026-12-21",
+   "url": "https://jobicy.com/jobs/163503-senior-director-client-strategy-media-strategy",
+   "tags": [
+    "Marketing & Sales",
+    "Full-Time"
+   ],
+   "cat": "other"
+  },
+  {
+   "title": "Senior Director, Client Services B2B",
+   "org": "Wpromote",
+   "loc": "USA",
+   "type": "remote",
+   "src": "Jobicy",
+   "date": "2026-12-21",
+   "url": "https://jobicy.com/jobs/163500-senior-director-client-services-b2b",
+   "tags": [
+    "Marketing & Sales",
+    "Full-Time"
+   ],
+   "cat": "other"
+  },
+  {
+   "title": "Senior Director, B2B Media Strategy",
+   "org": "Wpromote",
+   "loc": "USA",
+   "type": "remote",
+   "src": "Jobicy",
+   "date": "2026-12-21",
+   "url": "https://jobicy.com/jobs/163497-senior-director-b2b-media-strategy",
+   "tags": [
+    "Marketing & Sales",
+    "Full-Time"
+   ],
+   "cat": "other"
+  },
+  {
+   "title": "Copywriter",
+   "org": "Phantom",
+   "loc": "USA",
+   "type": "remote",
+   "src": "Jobicy",
+   "date": "2026-12-21",
+   "url": "https://jobicy.com/jobs/163495-copywriter",
+   "tags": [
+    "Content & Editorial",
+    "Full-Time"
+   ],
+   "cat": "other"
+  },
+  {
+   "title": "Sr. Manager of IT & Operations",
+   "org": "Osano",
+   "loc": "USA",
+   "type": "remote",
+   "src": "Jobicy",
+   "date": "2026-12-21",
+   "url": "https://jobicy.com/jobs/163493-sr-manager-of-it-operations",
+   "tags": [
+    "DevOps & Infrastructure",
+    "Full-Time"
+   ],
+   "cat": "it"
+  },
+  {
+   "title": "Senior Specialist Legal Editor, Â Capital Markets & Corporate Governance (Startups)",
+   "org": "Thomson Reuters",
+   "loc": "US Only",
+   "type": "remote",
+   "src": "RemoteOK",
+   "date": "2026-12-20",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-specialist-legal-editor-capital-markets-corporate-governance-startups-thomson-reuters-1139310",
+   "tags": [
+    "other"
+   ],
+   "cat": "other"
+  },
+  {
+   "title": "Senior Specialist Legal Editor, Corp & M&A (Private Equity)",
+   "org": "Thomson Reuters",
+   "loc": "US Only",
+   "type": "remote",
+   "src": "RemoteOK",
+   "date": "2026-12-20",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-specialist-legal-editor-corp-ma-private-equity-thomson-reuters-1139309",
+   "tags": [
+    "other"
+   ],
+   "cat": "other"
+  },
+  {
+   "title": "Assistant General Counsel",
+   "org": "Thomson Reuters",
    "loc": "Europe",
    "type": "remote",
-   "src": "Jobicy",
+   "src": "RemoteOK",
    "date": "2026-12-20",
-   "url": "https://jobicy.com/jobs/170160-full-stack-engineer-creative-agents-2",
+   "url": "https://remoteOK.com/remote-jobs/remote-assistant-general-counsel-thomson-reuters-1139308",
    "tags": [
-    "Software Engineering",
-    "Full-Time"
+    "devops"
    ],
    "cat": "it"
   },
   {
-   "title": "Staff Security Vulnerability Management Engineer",
-   "org": "Mozilla",
-   "loc": "UK",
+   "title": "Senior Full-Stack Software Engineer, Storage Management Platform - DGX Cloud",
+   "org": "NVIDIA",
+   "loc": "US Only",
    "type": "remote",
-   "src": "Jobicy",
+   "src": "RemoteOK",
    "date": "2026-12-20",
-   "url": "https://jobicy.com/jobs/170159-staff-security-vulnerability-management-engineer",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-storage-management-platform-dgx-cloud-nvidia-1139306",
    "tags": [
-    "Cybersecurity",
-    "Full-Time"
+    "programming"
    ],
    "cat": "it"
   },
   {
-   "title": "Manager, Global Talent Acquisition",
-   "org": "Cloudbeds",
-   "loc": "Canada, Europe, USA",
+   "title": "Senior Technical Project Manager, Datacenter",
+   "org": "NVIDIA",
+   "loc": "US Only",
    "type": "remote",
-   "src": "Jobicy",
+   "src": "RemoteOK",
    "date": "2026-12-20",
-   "url": "https://jobicy.com/jobs/170158-manager-global-talent-acquisition-2",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-technical-project-manager-datacenter-nvidia-1139305",
    "tags": [
-    "HR & Recruiting",
-    "Full-Time"
+    "programming"
    ],
    "cat": "other"
   },
   {
-   "title": "Renewals Manager - Benelux",
+   "title": "Regional Sales Manager - Public Sector, QLD (Remote, AUS)",
+   "org": "CrowdStrike",
+   "loc": "Oceania",
+   "type": "remote",
+   "src": "RemoteOK",
+   "date": "2026-12-20",
+   "url": "https://remoteOK.com/remote-jobs/remote-regional-sales-manager-public-sector-qld-remote-aus-crowdstrike-1139303",
+   "tags": [
+    "sales"
+   ],
+   "cat": "other"
+  },
+  {
+   "title": "Director, Strategic Planning",
+   "org": "EVERSANA",
+   "loc": "US Only",
+   "type": "remote",
+   "src": "RemoteOK",
+   "date": "2026-12-20",
+   "url": "https://remoteOK.com/remote-jobs/remote-director-strategic-planning-eversana-1139300",
+   "tags": [
+    "exec"
+   ],
+   "cat": "other"
+  },
+  {
+   "title": "Backend Engineer III, User Safety",
+   "org": "Reddit",
+   "loc": "US Only",
+   "type": "remote",
+   "src": "RemoteOK",
+   "date": "2026-12-20",
+   "url": "https://remoteOK.com/remote-jobs/remote-backend-engineer-iii-user-safety-reddit-1139298",
+   "tags": [
+    "programming"
+   ],
+   "cat": "it"
+  },
+  {
+   "title": "Engineering Manager - Performance & Reliability",
+   "org": "Feedzai",
+   "loc": "UK Only",
+   "type": "remote",
+   "src": "RemoteOK",
+   "date": "2026-12-20",
+   "url": "https://remoteOK.com/remote-jobs/remote-engineering-manager-performance-reliability-feedzai-1139297",
+   "tags": [
+    "programming"
+   ],
+   "cat": "it"
+  },
+  {
+   "title": "Deal Desk Senior Manager",
+   "org": "Airtable",
+   "loc": "US Only",
+   "type": "remote",
+   "src": "RemoteOK",
+   "date": "2026-12-20",
+   "url": "https://remoteOK.com/remote-jobs/remote-deal-desk-senior-manager-airtable-1139296",
+   "tags": [
+    "programming"
+   ],
+   "cat": "other"
+  },
+  {
+   "title": "Senior Engineering Manager, GitLab Delivery",
    "org": "GitLab",
-   "loc": "Ireland, UK",
+   "loc": "North America",
    "type": "remote",
-   "src": "Jobicy",
+   "src": "RemoteOK",
    "date": "2026-12-20",
-   "url": "https://jobicy.com/jobs/170157-renewals-manager-benelux",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-engineering-manager-gitlab-delivery-gitlab-1139295",
    "tags": [
-    "Sales",
-    "Full-Time"
-   ],
-   "cat": "other"
-  },
-  {
-   "title": "Actuary, UK",
-   "org": "Lemonade",
-   "loc": "UK",
-   "type": "remote",
-   "src": "Jobicy",
-   "date": "2026-12-20",
-   "url": "https://jobicy.com/jobs/170156-actuary-uk-8",
-   "tags": [
-    "Finance & Accounting",
-    "Full-Time"
-   ],
-   "cat": "bank"
-  },
-  {
-   "title": "Channel Account Manager, EMEA",
-   "org": "NetBox Labs",
-   "loc": "UK",
-   "type": "remote",
-   "src": "Jobicy",
-   "date": "2026-12-20",
-   "url": "https://jobicy.com/jobs/170155-channel-account-manager-emea",
-   "tags": [
-    "Sales",
-    "Full-Time"
-   ],
-   "cat": "other"
-  },
-  {
-   "title": "Lead Full Stack Engineer",
-   "org": "Aker Systems",
-   "loc": "UK",
-   "type": "remote",
-   "src": "Jobicy",
-   "date": "2026-12-20",
-   "url": "https://jobicy.com/jobs/170154-lead-full-stack-engineer",
-   "tags": [
-    "Software Engineering",
-    "Full-Time"
+    "programming"
    ],
    "cat": "it"
   },
   {
-   "title": "Software Engineer Supernetwork",
-   "org": "Twilio",
-   "loc": "Ireland",
-   "type": "remote",
-   "src": "Jobicy",
-   "date": "2026-12-20",
-   "url": "https://jobicy.com/jobs/170153-software-engineer-supernetwork",
-   "tags": [
-    "Software Engineering",
-    "Full-Time"
-   ],
-   "cat": "it"
-  },
-  {
-   "title": "Product Support Engineer - UK Remote",
-   "org": "Formlabs",
-   "loc": "Ireland, UK",
-   "type": "remote",
-   "src": "Jobicy",
-   "date": "2026-12-20",
-   "url": "https://jobicy.com/jobs/170152-product-support-engineer-uk-remote",
-   "tags": [
-    "Technical Support",
-    "Full-Time"
-   ],
-   "cat": "it"
-  },
-  {
-   "title": "Full-Stack Engineer (Backend Leaning) - Payments Engineering",
-   "org": "Elevenlabs",
-   "loc": "Europe, USA",
-   "type": "remote",
-   "src": "Jobicy",
-   "date": "2026-12-20",
-   "url": "https://jobicy.com/jobs/170151-full-stack-engineer-backend-leaning-payments-engineering-2",
-   "tags": [
-    "Software Engineering",
-    "Full-Time"
-   ],
-   "cat": "it"
-  },
-  {
-   "title": "Senior Software Engineer, DOM LWS",
-   "org": "Mozilla",
-   "loc": "Netherlands",
-   "type": "remote",
-   "src": "Jobicy",
-   "date": "2026-12-20",
-   "url": "https://jobicy.com/jobs/170149-senior-software-engineer-dom-lws",
-   "tags": [
-    "Software Engineering",
-    "Full-Time"
-   ],
-   "cat": "it"
-  },
-  {
-   "title": "Advanced Support Specialist RMS",
-   "org": "Cloudbeds",
-   "loc": "LATAM",
-   "type": "remote",
-   "src": "Jobicy",
-   "date": "2026-12-20",
-   "url": "https://jobicy.com/jobs/170148-advanced-support-specialist-rms",
-   "tags": [
-    "Technical Support",
-    "Full-Time"
-   ],
-   "cat": "other"
-  },
-  {
-   "title": "Sr. Specialist Solutions Architect - Data Engineering & Warehousing UAE",
-   "org": "Databricks",
-   "loc": "UAE",
-   "type": "remote",
-   "src": "Jobicy",
-   "date": "2026-12-20",
-   "url": "https://jobicy.com/jobs/170147-sr-specialist-solutions-architect-data-engineering-warehousing-uae",
-   "tags": [
-    "Sales",
-    "Full-Time"
-   ],
-   "cat": "it"
-  },
-  {
-   "title": "Product Data Scientist - New York",
-   "org": "Conveo.ai",
-   "loc": "Belgium, UK, USA",
-   "type": "remote",
-   "src": "Jobicy",
-   "date": "2026-12-20",
-   "url": "https://jobicy.com/jobs/170146-product-data-scientist-new-york",
-   "tags": [
-    "Data Science & Analytics",
-    "Full-Time"
-   ],
-   "cat": "it"
-  },
-  {
-   "title": "Ecosystem Sales Manager - Benelux",
+   "title": "Staff Backend Engineer (Python), AI Platform: Evaluations",
    "org": "GitLab",
-   "loc": "Netherlands",
+   "loc": "North America",
    "type": "remote",
-   "src": "Jobicy",
+   "src": "RemoteOK",
    "date": "2026-12-20",
-   "url": "https://jobicy.com/jobs/170145-ecosystem-sales-manager-benelux",
+   "url": "https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-python-ai-platform-evaluations-gitlab-1139294",
    "tags": [
-    "Sales",
-    "Full-Time"
+    "programming"
    ],
-   "cat": "other"
-  },
-  {
-   "title": "Actuarial Associate, UK",
-   "org": "Lemonade",
-   "loc": "UK",
-   "type": "remote",
-   "src": "Jobicy",
-   "date": "2026-12-20",
-   "url": "https://jobicy.com/jobs/170144-actuarial-associate-uk-10",
-   "tags": [
-    "Finance & Accounting",
-    "Full-Time"
-   ],
-   "cat": "bank"
-  },
-  {
-   "title": "Account Manager, EMEA Channel - ShareGate",
-   "org": "Workleap",
-   "loc": "UK",
-   "type": "remote",
-   "src": "Jobicy",
-   "date": "2026-12-20",
-   "url": "https://jobicy.com/jobs/170143-account-manager-emea-channel-sharegate",
-   "tags": [
-    "Sales",
-    "Full-Time"
-   ],
-   "cat": "other"
-  },
-  {
-   "title": "Account Director, Central and Eastern Europe / Ukraine",
-   "org": "OpenAI",
-   "loc": "Poland",
-   "type": "remote",
-   "src": "Jobicy",
-   "date": "2026-12-20",
-   "url": "https://jobicy.com/jobs/170141-account-director-central-and-eastern-europe-ukraine",
-   "tags": [
-    "Sales",
-    "Full-Time"
-   ],
-   "cat": "other"
+   "cat": "it"
   },
   {
    "title": "Global Business Process Outsourcing (BPO) Program Manager",
@@ -3259,165 +3424,6 @@
    "url": "https://remoteOK.com/remote-jobs/remote-principal-security-engineer-threat-detection-response-cdw-1139278",
    "tags": [
     "devops"
-   ],
-   "cat": "it"
-  },
-  {
-   "title": "Onboarding Engineer - MEXICO",
-   "org": "CDW",
-   "loc": "North America",
-   "type": "remote",
-   "src": "RemoteOK",
-   "date": "2026-12-19",
-   "url": "https://remoteOK.com/remote-jobs/remote-onboarding-engineer-mexico-cdw-1139277",
-   "tags": [
-    "devops"
-   ],
-   "cat": "it"
-  },
-  {
-   "title": "Software Engineer III - AI SDLC Engineer (Remote)",
-   "org": "CrowdStrike",
-   "loc": "US Only",
-   "type": "remote",
-   "src": "RemoteOK",
-   "date": "2026-12-19",
-   "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-iii-ai-sdlc-engineer-remote-crowdstrike-1139276",
-   "tags": [
-    "devops"
-   ],
-   "cat": "it"
-  },
-  {
-   "title": "Sr. Product Operations Manager, Falcon Complete (Remote)",
-   "org": "CrowdStrike",
-   "loc": "US Only",
-   "type": "remote",
-   "src": "RemoteOK",
-   "date": "2026-12-19",
-   "url": "https://remoteOK.com/remote-jobs/remote-sr-product-operations-manager-falcon-complete-remote-crowdstrike-1139274",
-   "tags": [
-    "product"
-   ],
-   "cat": "other"
-  },
-  {
-   "title": "People Operations Lead",
-   "org": "HighLevel",
-   "loc": "US Only",
-   "type": "remote",
-   "src": "RemoteOK",
-   "date": "2026-12-19",
-   "url": "https://remoteOK.com/remote-jobs/remote-people-operations-lead-highlevel-1139271",
-   "tags": [
-    "programming"
-   ],
-   "cat": "other"
-  },
-  {
-   "title": "AI Solutions Specialist Editor",
-   "org": "Thomson Reuters",
-   "loc": "US Only",
-   "type": "remote",
-   "src": "RemoteOK",
-   "date": "2026-12-19",
-   "url": "https://remoteOK.com/remote-jobs/remote-ai-solutions-specialist-editor-thomson-reuters-1139269",
-   "tags": [
-    "product"
-   ],
-   "cat": "other"
-  },
-  {
-   "title": "Senior Recruiter",
-   "org": "Directive",
-   "loc": "Toronto",
-   "type": "remote",
-   "src": "RemoteOK",
-   "date": "2026-12-19",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-recruiter-directive-1139270",
-   "tags": [
-    "sys admin",
-    "consulting",
-    "recruiter",
-    "customer support"
-   ],
-   "cat": "other"
-  },
-  {
-   "title": "Product Manager",
-   "org": "Super Dispatch",
-   "loc": "Europe",
-   "type": "remote",
-   "src": "RemoteOK",
-   "date": "2026-12-19",
-   "url": "https://remoteOK.com/remote-jobs/remote-product-manager-super-dispatch-1139266",
-   "tags": [
-    "product"
-   ],
-   "cat": "other"
-  },
-  {
-   "title": "Senior Manager, Technical Accounting",
-   "org": "NielsenIQ",
-   "loc": "US Only",
-   "type": "remote",
-   "src": "RemoteOK",
-   "date": "2026-12-19",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-manager-technical-accounting-nielseniq-1139263",
-   "tags": [
-    "finance"
-   ],
-   "cat": "bank"
-  },
-  {
-   "title": "Enterprise Account Executive - United Kingdom",
-   "org": "ClickHouse",
-   "loc": "UK Only",
-   "type": "remote",
-   "src": "RemoteOK",
-   "date": "2026-12-19",
-   "url": "https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-united-kingdom-clickhouse-1139258",
-   "tags": [
-    "sales"
-   ],
-   "cat": "other"
-  },
-  {
-   "title": "Strategic Account Executive - United Kingdom",
-   "org": "ClickHouse",
-   "loc": "UK Only",
-   "type": "remote",
-   "src": "RemoteOK",
-   "date": "2026-12-19",
-   "url": "https://remoteOK.com/remote-jobs/remote-strategic-account-executive-united-kingdom-clickhouse-1139257",
-   "tags": [
-    "sales"
-   ],
-   "cat": "other"
-  },
-  {
-   "title": "Enterprise Account Executive - Netherlands",
-   "org": "ClickHouse",
-   "loc": "Europe",
-   "type": "remote",
-   "src": "RemoteOK",
-   "date": "2026-12-19",
-   "url": "https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-netherlands-clickhouse-1139256",
-   "tags": [
-    "sales"
-   ],
-   "cat": "other"
-  },
-  {
-   "title": "Senior Business Engineer - Ads",
-   "org": "Reddit",
-   "loc": "US Only",
-   "type": "remote",
-   "src": "RemoteOK",
-   "date": "2026-12-19",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-business-engineer-ads-reddit-1139255",
-   "tags": [
-    "programming"
    ],
    "cat": "it"
   }
